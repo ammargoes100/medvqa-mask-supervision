@@ -1,0 +1,463 @@
+\documentclass[10pt,twocolumn,a4paper]{article}
+\usepackage[margin=19mm,columnsep=7mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,tabularx,array,xcolor,hyperref}
+\definecolor{ink}{RGB}{23,76,112}
+\hypersetup{colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,pdftitle={Look Where the Question Points? Sparse Anatomical Supervision for Medical VQA},pdfauthor={Muhammad Ammar}}
+\setlength{\emergencystretch}{3em}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\floatsep}{10pt}
+\setcounter{topnumber}{3}\setcounter{totalnumber}{5}
+\renewcommand{\topfraction}{0.95}\renewcommand{\textfraction}{0.05}\renewcommand{\floatpagefraction}{0.75}
+\newcommand{\KL}{\operatorname{KL}}\newcommand{\softmax}{\operatorname{softmax}}
+\newcommand{\LN}{\operatorname{LN}}\newcommand{\CE}{\operatorname{CE}}
+\newcommand{\smalltable}{\small\setlength{\tabcolsep}{4pt}}
+\makeatletter\@namedef{ver@epstopdf-base.sty}{9999/01/01}\makeatother
+\title{\textbf{Look Where the Question Points?}\\Sparse Anatomical Supervision for Medical Visual Question Answering}
+\author{Muhammad Ammar\\Student ID: a3188874\\Computer Vision and Multimodal Learning}
+\date{18 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Medical visual question answering (Med-VQA) requires integrating an image with a question, but correct answers and plausible attention maps do not necessarily indicate anatomical reasoning. We implement a CLIP-based system with token-level bidirectional cross-attention, predicted open/closed answer routing, and sparse organ-mask supervision. An annotation audit reduces supervision to 71 English SLAKE training questions and 11 eligible test targets. A controlled pooled-query experiment improves mean attention--mask intersection-over-union from 0.0708 to 0.3692 across five seeds, but its answer-accuracy change is small and inconclusive (75.51\% to 75.93\%; paired signed-rank $p=0.375$); a trained uniform-pooling control reaches 78.02\%. We extend evaluation to four unimodal/multimodal baselines, SLAKE-to-VQA-RAD transfer, and image-grouped five-fold cross-validation with three training seeds. The supervised token model obtains 73.17\% pooled out-of-fold accuracy on SLAKE versus 72.73\% without masks, without a reliable paired fold-level gain. Source mask supervision does not improve VQA-RAD transfer. Domain-pretrained PubMedCLIP features improve validation means relative to original CLIP in a separate matched B/32 study. Calibration, attention interventions and split audits expose limitations hidden by accuracy alone. The principal contribution is an implemented, reproducible separation of spatial alignment, answer performance and cross-dataset transfer, including negative findings and explicitly incomplete fine-tuning and published-model reproductions.
+\end{abstract}
+\noindent\textbf{Keywords:} medical VQA; multimodal learning; supervised attention; CLIP; segmentation; reproducibility.
+
+\section{Introduction}\label{sec:intro}
+A radiology image supports questions about anatomy, modality, orientation and abnormalities. An answerer must therefore combine visual evidence with the question rather than return the most frequent answer. Small datasets complicate this objective: rare answers receive little supervision, and linguistic regularities can reward shortcuts. Medical VQA is a useful setting for investigating these issues, but a benchmark classifier is not a clinical decision system.
+
+This project investigates whether existing anatomical masks can teach a model where to attend and whether that spatial supervision also improves its answers. The original proposal envisaged broad mask coverage and transfer of anatomical grounding from SLAKE to mask-free VQA-RAD. The actual annotation audit supports a narrower, measurable question: \emph{what changes when a small, explicitly eligible subset supervises the model's spatial attention?} We distinguish three outcomes: agreement with a supplied region, predictive accuracy, and sensitivity to an intervention on attention. None logically guarantees the other two.
+
+The work contributes (i) an audited image/question/mask pipeline; (ii) custom PyTorch cross-attention, soft routing and sparse alignment loss over public pretrained encoders; (iii) matched no-mask, uniform-pooling and attention-replacement controls; and (iv) two-dataset evaluation with transfer, grouped cross-validation, calibration and explicit provenance. These are implementation and empirical contributions. We do not claim invention of attention supervision, clinical usefulness, or first use of masks in all medical VQA literature.
+
+\paragraph{Research questions.} RQ1 asks whether sparse mask supervision improves spatial alignment and answer accuracy. RQ2 asks whether token-level fusion, routing and image inputs add value beyond simpler controls. RQ3 asks whether source anatomical supervision transfers to VQA-RAD. RQ4 examines robustness to image grouping, domain pretraining, spatial pooling and encoder adaptation. The final report separates completed evidence from unfinished experiments rather than treating a planned feature as a measured result.
+
+\section{Related work}\label{sec:related}
+\paragraph{From task-specific fusion to transferable features.}
+Bilinear Attention Networks (BAN) model interactions between visual and linguistic channels through low-rank bilinear attention \cite{ban}. MEVF combines denoising auto-encoder and meta-learned visual features to address limited medical VQA training data \cite{mevf}. These approaches motivate multimodal fusion and data-efficient representations, but bring their own preprocessing, visual backbones and evaluation conventions. They are not equivalent to a small classifier attached to CLIP.
+
+BERT provides bidirectionally pretrained text representations \cite{bert}; as a question-only baseline it measures how much performance is possible without image evidence. CLIP learns aligned visual and textual representations from large-scale image--text supervision \cite{clip}. Frozen CLIP features make controlled experiments affordable, but general-domain pretraining may poorly represent subtle anatomy. PubMedCLIP adapts CLIP using biomedical image--text material and evaluates downstream medical VQA pipelines \cite{pubmedclip}. Its innovation is domain adaptation; our B/32 experiment isolates that encoder choice while holding our downstream architecture fixed. It does not reproduce the authors' complete MEVF/QCR pipeline.
+
+\paragraph{Supervision and interpretability.}
+HINT aligns gradient-based importance with human cues to encourage reliance on relevant visual regions \cite{hint}. Our loss instead aligns an explicit attention distribution with existing organ-mask coverage: it is cheaper and directly measurable, but does not constrain the same gradient-based causal sensitivity. Attention distributions can differ without corresponding changes in output, as demonstrated in other attention-based tasks \cite{attention}. Accordingly, improved mask IoU is evidence of agreement with a target, not proof that anatomy caused an answer. Temperature scaling addresses a different question: whether probabilities reflect empirical correctness \cite{calibration}. It cannot repair poor localisation or make a model safe for diagnosis.
+
+\paragraph{Modern medical vision--language models.}
+BiomedCLIP scales biomedical contrastive pretraining using scientific image--text pairs \cite{biomedclip}. LLaVA-Med connects visual representations with an instruction-following language model for biomedical conversations \cite{llava}. MedGemma represents a more recent medical multimodal foundation-model direction, including medical image understanding and generative tasks \cite{medgemma}. These are representative leading research directions, not models trained or benchmarked in this project. Their generative answers, pretraining exposure, compute budgets and evaluation rules differ from our fixed-vocabulary classifier. We therefore do not insert their published scores into our experimental comparison or claim a current leaderboard position.
+
+\paragraph{Gap and scope of novelty.}
+The project addresses a bounded empirical gap: whether a conservatively audited, sparse mask signal helps a modest CLIP-based classifier under matched controls and whether its benefit persists after changing dataset or image split. The distinctive combination is the mask eligibility audit, supervised token fusion and predicted routing, together with negative controls and independent result verification. The proposal's absolute statements that all masks are usable or that prior methods never supervise grounding are not retained. Principal drawbacks are sparse anatomical coverage, classifier vocabulary restrictions, contextual patch features and a computationally expensive evaluation suite.
+
+\section{Data and preprocessing}\label{sec:data}
+\subsection{Multimodal datasets and split audit}
+SLAKE supplies medical images, bilingual question--answer pairs and semantic resources \cite{slake}. We use only English questions and the published splits. VQA-RAD supplies clinically generated radiology question--answer data \cite{rad}; we use the official MEVF-distributed 3,064/451 annotation release. Table~\ref{tab:data} reports the files actually processed, rather than approximate counts in the proposal.
+\begin{table}[t]\centering\smalltable
+\begin{tabular}{lrrrr}\toprule
+Split & QA & Images & Open & Closed\\\midrule
+SLAKE train &4,919&450&2,976&1,943\\
+SLAKE val. &1,053&96&631&422\\
+SLAKE test &1,061&96&645&416\\
+RAD train &3,064&314&1,241&1,823\\
+RAD test &451&203&179&272\\\bottomrule
+\end{tabular}
+\caption{Audited split counts. RAD image counts are split-specific: all 203 test image filenames also occur in training.}\label{tab:data}
+\end{table}
+SLAKE's split image paths are disjoint. All 203 RAD test image filenames occur in RAD training; the audit also finds 14 exact image/question/answer overlaps. Its official test score therefore concerns held-out questions under this release, not unseen images. An exact RGB audit finds no overlap between SLAKE source-training images and RAD test images. Neither filenames nor pixel hashes establish patient-level independence. Image-grouped cross-validation provides a complementary evaluation, not a replacement or correction of the official benchmark.
+
+\subsection{Distributions and answer support}
+Answers are lowercased and whitespace-normalised. The training-only vocabularies contain 220 SLAKE and 476 RAD classes, rather than fixed proposal estimates. SLAKE has 58 singleton training answer classes; RAD has 180. Yes/no answers occupy 1,681/4,919 (34.17\%) and 1,713/3,064 (55.91\%) training questions respectively. Mean training question lengths are 7.95 and 6.43 whitespace-separated words. These are descriptive text-length measurements, not CLIP token counts.
+
+Figure~\ref{fig:data} shows answer imbalance and question-length distributions. Figure~\ref{fig:category} includes category frequencies: anatomy-related categories are common, but category membership alone does not establish that an appropriate region mask exists. SLAKE knowledge questions may rely on semantic knowledge rather than an identifiable local region. It would be incorrect to assume that every question requires spatial grounding.
+\begin{figure*}[t]\centering
+\includegraphics[width=.94\textwidth]{figures/dataset.pdf}
+\caption{Training-data characteristics computed from the pinned annotation files: frequent answers, question lengths and long-tailed answer frequencies. The rank plot uses logarithmic axes. The large RAD yes/no concentration and long tail motivate question-only controls, open/closed accuracy and macro-F1.}\label{fig:data}
+\end{figure*}
+Two SLAKE test questions and 47 RAD test questions have answers outside the respective full-training vocabularies (coverage 99.81\% and 89.58\%). They remain in evaluation and count as incorrect. Fold-specific training vocabularies can have lower coverage. A fixed answer classifier cannot generate an unseen answer, making this an explicit task limitation rather than a reason to exclude difficult examples.
+
+\subsection{Mask decoding, eligibility and geometry}
+The repaired decoder accepts two-dimensional label grids, RGB masks only when their channels agree, and RGBA masks only when alpha is opaque. Unknown IDs and size mismatches fail validation. Among 450 SLAKE training images, 284 masks are nonempty, 44 are empty and 122 are excluded as unsupported class-ID grids. These are technical usability counts, not a judgement that excluded images lack clinically relevant anatomy.
+
+Direct-organ question filtering and visual/technical review reduce 76 candidates to 71 provisionally eligible training questions (1.44\% of training QA), of which 56 concern liver. Relational, negated and presence questions are excluded rather than assigned a misleading whole-organ target. Target selection does not use answer text. The fixed rules produce nine validation and eleven test targets; test targets comprise eight liver, two kidney and one stomach question. This is a small automatic/provisionally reviewed subset, not expert-validated pathology localisation. Anatomical left/right refers to the patient, which need not match the viewer's left/right; screen position alone is not sufficient to relabel an annotation.
+
+All main-suite images are converted to RGB and resized directly to $224\times224$ with bilinear interpolation, CLIP normalisation and no centre crop. This preserves field coverage but can distort aspect ratio. The corresponding binary mask uses nearest-neighbour resizing. Average pooling over each $16\times16$ patch produces coverage $g_j$, normalised to $M_j=g_j/\sum_k g_k$. Earlier notebook03 used centre cropping, so its historical scores are not treated as a matched fusion ablation. New baseline runs share the full-frame geometry.
+
+\section{Custom method}\label{sec:method}
+\subsection{Task and representations}
+Given image $I$ and question $q$, the model returns an answer string from a training vocabulary, a probability and a spatial attention map. It is classification, not unrestricted sentence generation. At inference, true answer type, category and segmentation mask are not supplied.
+
+CLIP ViT-B/16 yields $N=196$ contextual visual patch vectors $P\in\mathbb R^{N\times768}$ after removing the class token. The text transformer yields up to $L=77$ token states $T\in\mathbb R^{L\times512}$ and a valid-token mask $m_l$. Valid special tokens participate in pooling; padding is excluded. The 768-dimensional visual hidden states are distinct from CLIP's projected 512-dimensional global image embedding. Global baselines use L2-normalised projected embeddings. Frozen patch/token caches use float16 storage and are converted to float32 for training the head.
+
+\subsection{Token-level bidirectional cross-attention}
+Set $\bar P=\LN(P)$ and $\bar T=\LN(T)$, with attention dimension $h=128$. The first block uses each question token to attend over image patches:
+\begin{align}
+ S_{lj}&=\softmax_j\!\left(\frac{(W_Q\bar T_l)^\top(W_K\bar P_j)}{\sqrt h}\right),\\
+ A_j&=\frac{\sum_l m_l S_{lj}}{\sum_l m_l},\qquad
+ v=\sum_j A_jW_V\bar P_j.
+\end{align}
+Bias terms are omitted in notation but implemented. The second block lets this visual context attend back over valid question tokens:
+\begin{align}
+ b_l&=\softmax_{l:m_l=1}\!\left(\frac{(U_Qv)^\top(U_K\bar T_l)}{\sqrt h}\right),\\
+ t&=\sum_l b_lU_V\bar T_l,\qquad f=\LN([v;t]).
+\end{align}
+The fused vector has 256 dimensions. Each answer head is a 256-unit MLP with ReLU, dropout 0.2 and vocabulary-sized output. Both directional attention blocks, the heads and loss are custom PyTorch code; the pretrained encoders and framework primitives are not implemented from scratch. This distinction matters for the implementation criterion.
+
+\subsection{Predicted soft routing}
+A mean of valid normalised question states predicts open/closed type and content category. Let $g=(g_c,g_o)$ be type probabilities, and let $p_c,p_o$ be answer distributions whose logits are masked to training-supported closed/open classes. The output is
+\begin{equation}
+ p(y\mid I,q)=g_c p_c(y\mid f)+g_o p_o(y\mid f).
+\end{equation}
+Log-softmax and log-add-exp implement this mixture stably. Some answers can occur in both supports. Closed answers are \emph{not} forced into a binary yes/no head because the data contain other short choices. Vocabulary sizes and supports are rebuilt from the training partition, including each CV fold. The no-routing ablation uses a single unrestricted answer head; both type/category auxiliary predictors remain, keeping their supervision common. All heads are constructed for matched initialisation; unused heads are frozen. For full SLAKE training, trainable counts are 541,928 without routing and 664,260 with routing.
+
+\subsection{Sparse anatomical supervision}
+For a minibatch $B$ and its eligible mask subset $E_B$,
+\begin{align}
+\mathcal L={}&\frac{1}{|B|}\sum_{i\in B}\left[-\log p(y_i)+0.3\CE(u_i,a_i)\right.\nonumber\\
+&\left.\hspace{23mm}+0.3\CE(c_i,k_i)\right]
++\lambda\mathcal L_{\mathrm{align}},\\
+\mathcal L_{\mathrm{align}}={}&\frac{1}{|E_B|}\sum_{i\in E_B}\KL(M_i\Vert A_i).
+\end{align}
+Here $u_i,c_i$ are predicted type/category logits and $a_i,k_i$ are their training labels; the alignment term is zero if $E_B$ is empty. Attention is clamped before its logarithm for numerical stability. All QA contribute answer loss; eligible cases are not oversampled. For full SLAKE training all 71 eligible examples are encountered each epoch; CV uses only eligible examples within that fold's training partition. No RAD mask loss is used. KL trains the alignment; IoU, not raw KL, is the principal reported localisation metric.
+
+\subsection{Controlled predecessor and attention interventions}
+Before the token model, a pooled-query head used a normalised 512-dimensional CLIP question vector to attend over patches with the same $h=128$. Its visual context was concatenated with the question, followed by a 256-unit classifier; it had 485,980 trainable parameters. This simpler head underpins the original frozen test and five-seed control experiments. It must not be conflated with the later token/routing architecture.
+
+A uniform-trained control sets patch weights to $1/N$ throughout training, retaining its value projection and question-conditioned classifier while freezing unused query/key parameters. An intervention instead replaces a \emph{trained} model's learned attention by uniform weights only at inference. The former asks whether learning adaptive weighting helps; the latter measures sensitivity to modifying an established computation. Their different outcomes are not contradictory.
+
+\section{Experimental protocol}\label{sec:protocol}
+\subsection{Benchmarks and rationale}
+Four newly trained baselines on both datasets exceed the rubric's three-method comparison threshold in number, without claiming that they fulfil the two missing named proposal benchmarks. Frozen BERT-base CLS features (768 dimensions) plus an MLP test language priors. Frozen CLIP question features (512) separate representation choice from use of images. Projected CLIP image features (512) plus an MLP measure what can be predicted without the question. Concatenation (1,024) tests a simple multimodal alternative to adaptive fusion. All use a 256-unit hidden layer and dropout 0.2. The image-only head is an MLP, not the originally proposed linear classifier. Their importance is diagnostic contrast; we do not claim novelty for these standard baselines. The custom no-mask arm isolates anatomical supervision, while routing-off isolates predicted answer-space separation.
+
+\subsection{Optimisation and data isolation}
+Frozen heads use AdamW, learning rate $10^{-3}$, weight decay 0.01, batch size 32, norm-1 gradient clipping and 30 epochs. Official SLAKE development uses the earliest maximum validation-accuracy checkpoint. RAD uses an image-grouped inner split (2,447/617 QA) to select the epoch budget, then refits all 3,064 training QA for that budget before official test scoring. Its inner validation is not mixed with the final test. Answer/category vocabularies use only the corresponding training subset.
+
+SLAKE-to-RAD transfer compares target-only initialisation with matched-seed SLAKE source models trained at $\lambda=0$ and $0.1$, with routing off/on. Compatible fusion and question-type parameters transfer; final answer projections, answer-support buffers and category head reset to target training data. Thus this is supervised target adaptation, not zero-shot transfer. Eighteen comparisons cover seeds 42--44. Source-state hashes identify each actual transferred checkpoint.
+
+\subsection{Grouped cross-validation}
+Each dataset's official training set is partitioned into five image-disjoint folds with approximate type stratification, using fixed split seed 420. Each method is trained with seeds 42--44 on those \emph{same} folds: 6 methods $\times$ 5 folds $\times$ 3 seeds $=90$ fits per dataset. These are three initialisations, not three independent fold partitions. Each outer test fold is evaluated after a fixed 30-epoch budget; it never selects the checkpoint. Fold-specific vocabularies prevent answer-support leakage. RAD token-model labels $\lambda=0/0.1$ identify source SLAKE supervision, not target masks. Fold grouping has priority over perfect question-type balance.
+
+For each seed, out-of-fold accuracy pools correct counts across the five folds. We report the mean and sample SD of these three pooled accuracies. This avoids equally weighting unequal fold sizes. Fold-level signed-rank comparisons average the paired seeds via their summed correct counts; the analysis does not treat 15 correlated runs as independent observations.
+
+\subsection{Ablations and adaptation studies}
+The validation-only grid study uses $\lambda\in\{0,0.1,0.5,1\}$, grids $7\times7$/$14\times14$, three seeds and routing on (24 runs). The 7-grid averages neighbouring contextual B/16 patches; it is not native B/32 encoding. Mask coverage is pooled and renormalised correspondingly.
+
+The domain study compares original OpenAI and official PubMedCLIP ViT-B/32 encoders with our routed token head, at $\lambda=0/0.1$ and three seeds (12 runs). Both produce native 49-patch grids. Strict checkpoint conversion transposes projections and splits fused query/key/value tensors, rejects extra incompatible keys, and records the source hash. B/32 is used because the available PubMedCLIP checkpoint is B/32; there is no claim of a PubMedCLIP B/16 run.
+
+Online adaptation unfreezes the last two or four transformer blocks in \emph{both} CLIP encoders, with head learning rate $10^{-3}$ and encoder rate $10^{-5}$. It uses routing, $\lambda=0.1$, 14-grid, 30 epochs, microbatch 4 and accumulation to effective batch 32. Raw inputs are re-encoded on every step; frozen caches would be invalid. Alignment is normalised over the eligible examples of the effective batch. Six runs were planned; only three completed before the runtime budget, with a fourth saved after epoch 6. These studies are separate factors, not a full factorial crossing all architectural choices.
+
+\subsection{Chronology and statistical safeguards}
+Notebook07 is the original frozen test comparison of the pooled-query $\lambda$ arms. Notebook08's five-seed controls were designed after observing that test. Token routing, new baselines, transfer and CV are subsequent exploratory studies. Validation selection and grouped CV reduce specific leakage risks but cannot retrospectively make earlier test observations unseen. We retain all completed seeds, disclose failures and do not optimise the report around the most favourable seed.
+
+\section{Metrics and diagnostics}\label{sec:metrics}
+Accuracy is exact match after answer normalisation. Macro-F1 averages per-class F1 over the union of true and predicted classes, retaining unsupported true answers. Open/closed and content-category accuracies complement overall accuracy. Category breakdowns are not evidence that every category requires the same form of visual reasoning.
+
+For localisation, the highest-attention 40 of 196 patches form a predicted region; the target is every patch with positive pooled organ coverage. Forty approximates the proposed top 20\%. For target size $m$, chance selects 40 distinct patches uniformly: if $X\sim\mathrm{Hypergeom}(196,m,40)$,
+\begin{equation}
+\mathbb E[\mathrm{IoU}]=\sum_x\Pr(X=x)\frac{x}{40+m-x}.
+\end{equation}
+We average this exact expectation over the 11 targets, obtaining 0.07277. Uniform attention's arbitrarily resolved ties are not an appropriate chance reference. Target size and the fixed top-40 budget affect this metric. No comparable spatial-IoU claim is made for global baselines without meaningful spatial attention.
+
+Image-cluster bootstrap intervals use 5,000 resamples, preserving questions within an image. Paired image-level sign-flip randomisation uses 10,000 samples; exact McNemar is retained only as a secondary descriptive test because QA from one image are dependent. Exact signed-rank tests enumerate signs of nonzero paired integer differences with averaged tied ranks. With five nonzero pairs, the minimum attainable two-sided $p$ is 0.0625; this limits conventional significance claims. Multiple comparisons are exploratory without family-wise adjustment; overlapping CV training folds and repeated targets further limit independence. A nonsignificant difference is not equivalence.
+
+Calibration fits one scalar temperature on known-vocabulary validation labels using a fixed $[0.5,5]$ grid in 0.05 increments. Ten equal-width bins give expected calibration error (ECE). Test data assess calibration but do not fit temperature. This is applied only when validation/test share the same model and vocabulary; no temperature is transferred from a RAD inner model to its different full-training refit. Correct/incorrect attention examples follow fixed row order rather than selecting the most attractive case. IoU--correctness Spearman correlations are descriptive for just 11 targets.
+
+\section{Results}\label{sec:results}
+\subsection{Controlled alignment experiment}
+The original frozen test comparison yields 789/1,061 correct without masks (74.36\%) and 795/1,061 with masks (74.93\%). Supervision corrects 85 errors but introduces 79: a net gain of 0.57 percentage points, with image-cluster 95\% interval $[-1.72,2.82]$ and randomisation $p=0.691$. Macro-F1 changes from 0.4109 to 0.4306. This does not establish improved answer accuracy.
+
+\begin{table}[t]\centering\smalltable
+\begin{tabular}{lrr}\toprule
+Pooled-query control & Accuracy (\%) & Macro-F1\\\midrule
+Image-only mean patches &18.59$\pm$0.63&0.009\\
+Attention, $\lambda=0$ &75.51$\pm$1.35&0.424\\
+Attention, $\lambda=0.1$ &75.93$\pm$0.88&0.429\\
+Uniform-trained &\textbf{78.02$\pm$0.62}&0.452\\
+Uniform replacement &71.10$\pm$1.65&0.359\\\bottomrule
+\end{tabular}
+\caption{Exploratory SLAKE test controls, five seeds. Replacement changes supervised attention only at inference. These are the pooled-query models, not the later token models.}\label{tab:controls}
+\end{table}
+Across five seeds, the mask/no-mask correct-count differences are $[6,7,5,-7,11]$: mean gain 0.415 points, signed-rank $p=0.375$. Mean IoU changes from $0.07080\pm0.04788$ to $0.36924\pm0.00905$ (Figure~\ref{fig:alignment}). Thus alignment improves strongly on the observed subset without reliable answer improvement. The uniform-trained model is descriptively strongest (Table~\ref{tab:controls}); intervention reduces the supervised model's accuracy by 4.83 points on average. This demonstrates computational sensitivity to the attention intervention, not causal anatomical faithfulness. Uniform training permits adaptation to its pooling rule, whereas substitution perturbs a different trained computation.
+\begin{figure*}[t]\centering\includegraphics[width=.90\textwidth]{figures/alignment.pdf}
+\caption{Alignment and answering separate in the five-seed pooled-query study. Bars show seed means; error bars are sample SD. IoU uses the same 11 targets in every seed, not 55 independent regions.}\label{fig:alignment}
+\end{figure*}
+
+\subsection{New baselines and token routing}
+\begin{table*}[t]\centering\smalltable
+\begin{tabular}{llrrrr}\toprule
+Dataset & New baseline & Accuracy (\%) & Open (\%) & Closed (\%) & Macro-F1\\\midrule
+RAD & BERT question-only & 38.80 $\pm$ 0.80 & 16.57 & 53.43 & 0.060 \\
+RAD & CLIP question-only & 45.53 $\pm$ 0.71 & 28.12 & 56.99 & 0.141 \\
+RAD & Concatenation & 50.33 $\pm$ 2.90 & 29.98 & 63.73 & 0.142 \\
+RAD & Image-only & 27.57 $\pm$ 0.51 & 0.00 & 45.71 & 0.006 \\
+SLAKE & BERT question-only & 54.79 $\pm$ 0.90 & 47.70 & 65.79 & 0.260 \\
+SLAKE & CLIP question-only & 55.39 $\pm$ 0.11 & 48.42 & 66.19 & 0.250 \\
+SLAKE & Concatenation & 72.23 $\pm$ 0.86 & 73.64 & 70.03 & 0.411 \\
+SLAKE & Image-only & 17.28 $\pm$ 0.29 & 2.79 & 39.74 & 0.005 \\
+\bottomrule\end{tabular}
+\caption{Official-test results of the new, full-frame baselines: accuracy mean $\pm$ sample SD over three seeds; other columns are seed means. BERT and CLIP encoders are frozen. RAD is its official shared-image question split. These are not recovered checkpoints from historical notebooks02/03.}\label{tab:baselines}
+\end{table*}
+Image--question concatenation improves substantially over question-only baselines on both official tests (Table~\ref{tab:baselines}). On SLAKE it gains 16.84 points over CLIP text-only; on RAD it gains 4.80 points. Low image-only performance is expected when a model cannot identify which image attribute a question requests; it does not show that images are irrelevant. The early pooled-patch image-only control and the new projected-global-image baseline use different inputs and must not be merged.
+
+\begin{table}[t]\centering\smalltable
+\begin{tabular}{ccrr}\toprule
+Routing & $\lambda$ & Test accuracy (\%) & Test IoU\\\midrule
+Off&0&72.82$\pm$1.84&0.0428$\pm$0.0125\\
+Off&0.1&72.98$\pm$0.42&0.3570$\pm$0.0101\\
+On&0&72.16$\pm$4.67&0.0806$\pm$0.0516\\
+On&0.1&73.96$\pm$1.45&0.3662$\pm$0.0087\\\bottomrule
+\end{tabular}
+\caption{Frozen notebook09 token models, subsequent SLAKE test evaluation, three seeds. IoU remains restricted to 11 targets.}\label{tab:token}
+\end{table}
+The supervised routed model reaches the highest token-model mean in Table~\ref{tab:token}, but the routing/no-mask arm is highly variable. Validation means were 76.86/76.89\% without routing and 75.63/77.27\% with routing for $\lambda=0/0.1$. These validation-selected figures are not test estimates. The token architecture does not surpass the five-seed pooled-query uniform control descriptively; different seed sets and architecture changes prevent attributing the difference to a single design choice. We therefore do not claim that greater model complexity is intrinsically better.
+
+\subsection{Cross-validation on unseen image groups}
+\begin{figure*}[t]\centering\includegraphics[width=.95\textwidth]{figures/cv.pdf}
+\caption{Image-grouped CV. Means and sample SD are computed across three seeds after pooling each seed's five out-of-fold predictions. Axes differ by dataset. RAD token models transfer SLAKE source representations; all RAD baselines are trained on their corresponding RAD fold.}\label{fig:cv}
+\end{figure*}
+\begin{table}[t]\centering\smalltable
+\begin{tabular}{lrr}\toprule
+Method & SLAKE (\%) & RAD (\%)\\\midrule
+BERT question-only&54.75$\pm$0.85&36.53$\pm$0.67\\
+CLIP question-only&54.88$\pm$0.38&36.38$\pm$0.39\\
+Image-only&19.02$\pm$0.36&32.21$\pm$0.62\\
+Concatenation&71.46$\pm$0.36&\textbf{36.74$\pm$0.33}\\
+Token, $\lambda=0$&72.73$\pm$1.46&34.11$\pm$1.48\\
+Token, $\lambda=0.1$&\textbf{73.17$\pm$0.64}&34.23$\pm$1.32\\\bottomrule
+\end{tabular}
+\caption{Grouped CV pooled out-of-fold accuracy. RAD $\lambda$ identifies source supervision. All 180 fits completed.}\label{tab:cv}
+\end{table}
+The SLAKE supervised token model has the highest mean in this CV suite (Table~\ref{tab:cv}); its 0.44-point advantage over the no-mask token model is not significant in the five-fold paired test ($p=0.5$). RAD has only a 0.12-point source-mask difference ($p=1.0$), and the transferred token models trail simpler baselines. These results do not establish a robust accuracy benefit from sparse masks.
+
+RAD concatenation falls from 50.33\% on the official test to 36.74\% in image-grouped CV. This is consistent with a harder image-generalisation problem, but is not a causal estimate of leakage: training fractions, answer support and question distributions also differ. The split audit and CV jointly caution against interpreting official RAD scores as performance on new patients or sites.
+
+\subsection{Transfer to VQA-RAD}
+\begin{table}[t]\centering\smalltable
+\begin{tabular}{lrr}\toprule
+Initialisation & Routing off & Routing on\\\midrule
+Target-only &57.43$\pm$1.55&59.35$\pm$3.03\\
+SLAKE source, $\lambda=0$ &53.14$\pm$2.22&59.94$\pm$1.35\\
+SLAKE source, $\lambda=0.1$ &54.25$\pm$1.51&54.99$\pm$3.66\\\bottomrule
+\end{tabular}
+\caption{Official RAD test accuracy (\%), three seeds, after target adaptation. Source and target-only arms use the same selection/refit procedure.}\label{tab:transfer}
+\end{table}
+The best transferred mean is 59.94\%, just 0.59 points above routed target-only training. Source mask supervision reduces that routed mean to 54.99\%, 4.36 points below target-only. Without routing, both transferred means are below target-only (Table~\ref{tab:transfer}). This does not support the proposed claim that better source alignment improves target answers. Plausible explanations include the narrow organ distribution, differences in questions/answer spaces and an alignment bias that does not match target tasks; these mechanisms were not isolated experimentally. All 18 paired image-cluster comparisons are retained in the reproducibility outputs, including each source arm versus target-only and mask versus no-mask per seed/routing.
+
+\subsection{Grid, domain and partial fine-tuning studies}
+\begin{table}[t]\centering\smalltable
+\begin{tabular}{crr}\toprule
+$\lambda$ & Pooled $7\times7$ & Native B/16 $14\times14$\\\midrule
+0&76.04$\pm$2.28&76.32$\pm$1.69\\
+0.1&76.92$\pm$0.91&76.89$\pm$0.67\\
+0.5&76.13$\pm$0.47&\textbf{77.40$\pm$1.69}\\
+1.0&76.42$\pm$0.31&77.02$\pm$0.94\\\bottomrule
+\end{tabular}
+\caption{SLAKE validation accuracy (\%), routed token model, three seeds. The pooled 7-grid is not a native B/32 encoder.}\label{tab:grid}
+\end{table}
+The highest mean validation score is at grid14/$\lambda=0.5$ (Table~\ref{tab:grid}). It is a selection result with seed variability, not a newly confirmed test improvement. Figure~\ref{fig:learning} shows complete seed42 learning curves rather than only the best epochs. Neither higher $\lambda$ nor a coarser map monotonically improves validation accuracy.
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{figures/learning.pdf}
+\caption{Validation learning curves for the 14-grid study, fixed seed42. All 30 epochs are retained; each arm selects its own earliest maximum.}\label{fig:learning}
+\end{figure}
+\begin{table}[t]\centering\smalltable
+\begin{tabular}{lrr}\toprule
+B/32 encoder & $\lambda=0$ & $\lambda=0.1$\\\midrule
+Original CLIP&75.53$\pm$1.87&76.16$\pm$0.78\\
+PubMedCLIP&77.90$\pm$0.33&77.87$\pm$1.06\\\bottomrule
+\end{tabular}
+\caption{Matched encoder-domain comparison: SLAKE validation accuracy (\%), three seeds, our routed head and native 49-patch features.}\label{tab:domain}
+\end{table}
+PubMedCLIP improves validation means by 2.37 points without masks and 1.71 with masks relative to original B/32 CLIP. Mask supervision does not improve the PubMedCLIP mean (Table~\ref{tab:domain}). Domain-specific representations appear useful in this comparison, while the result remains validation-selected and distinct from the published pipeline.
+
+Three online runs completed 30 epochs: seed42/two blocks reached 80.72\% best validation accuracy; seed42/four blocks 79.49\%; seed43/two blocks 80.25\%. Seed43/four blocks stopped after epoch6 at 75.02\%; both seed44 settings were not started. Completed run times were approximately 78, 93 and 78 minutes. We do not average this incomplete grid into a three-seed comparison or present its best validation score as a test result. The saved epoch6 optimiser/model/RNG state permits continuation, but no resumed result is included here.
+
+\subsection{Calibration, categories and qualitative evidence}
+\begin{figure*}[t]\centering\includegraphics[width=.96\textwidth]{figures/categories.pdf}
+\caption{Left: SLAKE training category counts. Right: official test category accuracy averaged over three seeds for BERT and concatenation. Improvements are category-specific and do not establish a causal measure of image use.}\label{fig:category}
+\end{figure*}
+SLAKE concatenation improves over BERT by 39.81 points on modality (88.89 versus 49.07\%), 21.15 on position (61.29 versus 40.14\%), and 5.33 on abnormality (62.00 versus 56.67\%). This contradicts a blanket assumption that modality questions do not benefit from images. The knowledge category also improves (71.40 versus 56.76\%), suggesting that these category labels are not clean interventions on required reasoning. Rare categories have unstable denominators and should be interpreted descriptively.
+
+For token models, mean raw/scaled test ECE is 0.108/0.049 (routing off, no masks), 0.141/0.044 (off, masks), 0.143/0.051 (on, no masks), and 0.159/0.047 (on, masks). Validation-fitted temperature scaling therefore reduces these observed mean calibration errors without changing argmax answers. It does not validate clinical probabilities or guarantee calibration under distribution shift.
+\begin{figure*}[t]\centering\includegraphics[width=.92\textwidth]{figures/diagnostics.pdf}
+\caption{Fixed seed42 routed mask-supervised model. Left: raw and validation-temperature-scaled reliability; ECE decreases from 0.1191 to 0.0422. Right: confusion counts restricted to true yes/no questions, with all other predictions retained in one column. Full closed-answer matrices are saved separately.}\label{fig:diagnostics}
+\end{figure*}
+\begin{figure*}[t]\centering
+\includegraphics[width=.91\textwidth]{figures/attention_correct.png}\\[2mm]
+\includegraphics[width=.91\textwidth]{figures/attention_incorrect.png}
+\caption{A correct and an incorrect eligible test example from the fixed seed42 routed mask-supervised model, selected by saved row order. Each triplet shows image, automatic target overlay and attention overlay. These illustrate possible behaviour; they are not expert adjudications or evidence of causal faithfulness.}\label{fig:attention}
+\end{figure*}
+Among the same model's eleven eligible targets, IoU--correctness Spearman $\rho=-0.694$ (nominal $p=0.0177$). This small, liver-dominated subset and multiple model-wise checks make it exploratory; the negative association is not a causal harm claim. It does demonstrate why a higher map overlap cannot be presumed to mean a better answer. Repeating the same targets across seeds does not create independent clinical cases.
+
+\section{Implementation, complexity and reproducibility}\label{sec:implementation}
+\subsection{Execution pipeline}
+The project is organised into data/model source, numbered experiment notebooks, immutable run archives, diagnostic artifacts and this report. The implemented sequence is: validate pinned data and splits; decode masks and apply the reviewed allowlist; cache frozen image/text features; construct training-only vocabularies; train matched heads; select only on permitted validation data; export predictions, probabilities, attention and checkpoints; independently recompute metrics. Online adaptation replaces the feature cache with live encoder passes.
+
+The notebook suite uses Kaggle Tesla T4 GPUs. Relevant executed environments report Python 3.13, PyTorch 2.11 and Transformers 4.57.1; CUDA build strings differ between sessions and are recorded where available. Pinned revisions identify SLAKE, RAD and encoders (Appendix~\ref{app:repro}). Dependencies involving preinstalled Gradio/Diffusers produced warnings despite successful relevant runs, so the environment is not represented as a clean lockfile. Core algorithms rely on PyTorch/NumPy/pandas/scikit-learn/SciPy/Matplotlib/Pillow.
+
+\subsection{Computational and memory costs}
+For batch $B$, patches $N$, valid/padded text length $L$ and attention width $h$, the first cross-attention matrix costs $O(BLNh)$ time and $O(BLN)$ activation storage, in addition to projection costs $O(B(Nd_ph+Ld_th))$. Reverse attention adds approximately $O(BLh)$ after its projections. With $N=196$, $L=77$ and $B=32$, one float32 attention tensor alone occupies about 1.84 MiB; gradients and intermediate tensors increase actual usage. A 7-grid reduces this matrix's patch dimension fourfold but does not avoid the original B/16 feature extraction in the pooling study.
+
+Frozen cache storage is approximately $2INd_p+2QLd_t$ bytes for half-precision patch/token arrays over $I$ unique images and $Q$ unique questions, plus global embeddings, BERT features, masks and metadata. Each B/16 image contributes 294 KiB of patch storage and each 77-token question 77 KiB. Caching avoids repeated encoder forward passes across many heads, trading disk/RAM for GPU time. Global baselines avoid the $LN$ interaction matrix and are cheaper downstream.
+
+Unfreezing two/four blocks adds 20,480,512/40,961,024 encoder parameters. In float32, parameters, gradients and two Adam moment arrays alone require roughly 16 bytes per trainable parameter: about 313/625 MiB for these encoder blocks, before activations, frozen weights, the head and temporary buffers. These are analytic estimates, not measured peak GPU memory. Earlier notebook05 measured 690,335,232 bytes peak allocated CUDA memory for its different frozen-head run; that value must not be transferred to online tuning. No complete online peak-memory profile was collected.
+
+The verified new baseline fits total about 28.9 minutes of model training; transfer selection/refits total 25.5 minutes, excluding downloads/features/exports. The consolidated notebook stopped at its configured eight-hour soft budget while online tuning was incomplete. A session budget is not a promise that the full workload fits. Features, optimisation budget, vocabularies and source pretraining differ across studies; runtime comparisons are descriptive, not controlled speed rankings.
+
+\subsection{Failure handling and verification}
+Hash checks verify assets; runtime assertions check finite losses/maps, mask compatibility, complete answer support and expected row counts. A duplicated configuration key in an early notebook09 cell was repaired; the saved runtime protocol and completed runs were checked. Notebook10's initial live session lost its output files, prompting archived recovery and reruns with retained artifacts. Excessive encoded backup output was removed after it froze the browser. Notebook11 accepts intact or extracted asset datasets and writes detailed logs to files. Completed-fit markers are configuration-checked; online epoch checkpoints retain model, encoder updates, optimiser, random states and history. Exports must be preserved outside an ephemeral session.
+
+Independent checks validate 216 completed notebook11 frozen fits and 240 prediction/probability tables, reproduce 24 calibration analyses, 18 paired transfer analyses and 132 target IoUs, and compare 3,415 archived files by SHA-256. These checks support artifact consistency; they are not a second full GPU reproduction. The partial online checkpoint was inspected, but real resumed GPU execution is not claimed. Remaining risks include unavailable upstream downloads, incompatible package updates, interrupted exports, protocol changes invalidating caches and unseen answer classes.
+
+\section{Discussion, limitations and scope changes}\label{sec:discussion}
+The evidence answers RQ1 with a distinction: spatial target agreement improves, but answer accuracy does not reliably improve. RQ2 finds useful image--question combination, while a simple uniform control challenges the need for adaptive weighting in the pooled-query model. Routing is feasible but not uniformly beneficial. RQ3 yields a negative transfer result for source mask supervision. RQ4 finds useful domain-specific features, substantial sensitivity to evaluation split and an incomplete online adaptation study.
+
+The mask subset is sparse and liver-heavy; technically valid organ masks are not necessarily regions needed to diagnose an abnormality. Contextual ViT patch states already mix image-wide information, so highlighting a patch is not equivalent to isolating evidence there. Accuracy and IoU can improve for different reasons. Automatic target association and coarse patch thresholds introduce measurement bias, and language priors remain strong. Grouping by image does not establish grouping by patient. Training-fold answer coverage, source pretraining and historical test exposure complicate comparisons with literature.
+
+The system returns one learned answer string, not a clinically validated explanation. Rare answer classes and unsupported answers constrain recall; resizing can remove detail. ECE and a heatmap are research diagnostics, not medical confidence or justification for treatment. No prospective evaluation, expert safety review, subgroup fairness study or external-site clinical validation was performed.
+
+Compared with the proposal, the project implemented the central token fusion, soft routing, sparse mask loss, transfer and grouped CV, but made explicit adaptations: actual 768-dimensional patch states; data-derived answer supports instead of a binary closed head and fixed 450-class output; only 71 eligible training QA rather than assumed broad coverage; native B/32 for the domain checkpoint; and separate factor studies rather than a complete factorial experiment. Four implemented baselines support comparison, but original MEVF and published PubMedCLIP MEVF/QCR reproductions remain missing. Their published scores are not silently substituted. Fine-tuning is partially complete. These omissions limit proposal fulfilment and the breadth of external benchmarking, without invalidating the completed controlled experiments.
+
+\section{Conclusion}
+Sparse anatomical supervision makes learned attention more consistent with a small set of organ targets, yet does not establish a reliable gain in medical answer accuracy or transfer. Uniform-pooling controls, grouped cross-validation and negative transfer results prevent overstating the benefit of architectural complexity. Domain-specific encoder pretraining improves validation means in a separate matched comparison; temperature scaling improves observed reliability. The completed contribution is a custom multimodal system and an auditable experimental account of where its alignment, prediction and generalisation measures agree or diverge. Future work should prioritise broader expert-reviewed region supervision, truly independent evaluation and the missing published-method reproductions before clinical claims or additional complexity.
+
+\begin{thebibliography}{99}\small
+\bibitem{rad} J.~J. Lau et al. A dataset of clinically generated visual questions and answers about radiology images. \emph{Scientific Data}, 5:180251, 2018. \href{https://doi.org/10.1038/sdata.2018.251}{doi:10.1038/sdata.2018.251}.
+\bibitem{slake} B. Liu et al. SLAKE: A Semantically-Labeled Knowledge-Enhanced Dataset for Medical Visual Question Answering. \emph{ISBI}, 2021. \href{https://arxiv.org/abs/2102.09542}{arXiv:2102.09542}.
+\bibitem{ban} J.-H. Kim, J. Jun and B.-T. Zhang. Bilinear Attention Networks. \emph{NeurIPS}, 2018. \href{https://arxiv.org/abs/1805.07932}{arXiv:1805.07932}.
+\bibitem{mevf} B.~D. Nguyen et al. Overcoming Data Limitation in Medical Visual Question Answering. \emph{MICCAI}, 2019. \href{https://arxiv.org/abs/1909.11867}{arXiv:1909.11867}.
+\bibitem{bert} J. Devlin, M.-W. Chang, K. Lee and K. Toutanova. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. \emph{NAACL-HLT}, pp. 4171--4186, 2019. \href{https://aclanthology.org/N19-1423/}{ACL Anthology}.
+\bibitem{clip} A. Radford et al. Learning Transferable Visual Models From Natural Language Supervision. \emph{ICML}, PMLR 139:8748--8763, 2021. \href{https://proceedings.mlr.press/v139/radford21a.html}{PMLR}.
+\bibitem{pubmedclip} S. Eslami, C. Meinel and G. de Melo. PubMedCLIP: How Much Does CLIP Benefit Visual Question Answering in the Medical Domain? \emph{Findings of EACL}, pp. 1181--1193, 2023. \href{https://aclanthology.org/2023.findings-eacl.88/}{ACL Anthology}.
+\bibitem{hint} R.~R. Selvaraju et al. Taking a HINT: Leveraging Explanations to Make Vision and Language Models More Grounded. \emph{ICCV}, pp. 2591--2600, 2019. \href{https://openaccess.thecvf.com/content_ICCV_2019/html/Selvaraju_Taking_a_HINT_Leveraging_Explanations_to_Make_Vision_and_Language_ICCV_2019_paper.html}{CVF Open Access}.
+\bibitem{attention} S. Jain and B.~C. Wallace. Attention is not Explanation. \emph{NAACL-HLT}, pp. 3543--3556, 2019. \href{https://aclanthology.org/N19-1357/}{ACL Anthology}.
+\bibitem{calibration} C. Guo, G. Pleiss, Y. Sun and K.~Q. Weinberger. On Calibration of Modern Neural Networks. \emph{ICML}, PMLR 70:1321--1330, 2017. \href{https://proceedings.mlr.press/v70/guo17a.html}{PMLR}.
+\bibitem{biomedclip} S. Zhang et al. BiomedCLIP: a multimodal biomedical foundation model pretrained from fifteen million scientific image-text pairs. 2023. \href{https://arxiv.org/abs/2303.00915}{arXiv:2303.00915}.
+\bibitem{llava} C. Li et al. LLaVA-Med: Training a Large Language-and-Vision Assistant for Biomedicine in One Day. \emph{NeurIPS Datasets and Benchmarks}, 2023. \href{https://arxiv.org/abs/2306.00890}{arXiv:2306.00890}.
+\bibitem{medgemma} A. Sellergren et al. MedGemma Technical Report. 2025, revised 2026. \href{https://arxiv.org/abs/2507.05201}{arXiv:2507.05201}.
+\end{thebibliography}
+
+\clearpage\onecolumn\appendix
+\section{Reproduction and evidence map}\label{app:repro}
+The following details supplement the paper without claiming that the report ZIP alone contains the full code, datasets or model archives. The project code and video remain separate required submission artifacts.
+\begin{table}[h]\centering\small
+\begin{tabularx}{\textwidth}{p{.19\textwidth}X p{.22\textwidth}}\toprule
+Stage & Implementation / execution & Evidence or limitation\\\midrule
+Original pooled attention & Notebooks05--07; matched lambda arms, frozen test & Original test comparison retained\\
+Repeated-seed controls & Notebook08; 4 trained methods $\times$ 5 seeds, intervention evaluations & 20 trained models verified\\
+Token fusion/routing & Notebook09; routing off/on $\times$ 2 lambdas $\times$ 3 seeds & 12 validation-selected models; later test diagnostics\\
+Target transfer & Notebook10b; 18 comparisons with selection and full refit & 36 checkpoints, 36 prediction tables\\
+New baselines & Notebook10c; 4 methods $\times$ 2 datasets $\times$ 3 seeds & 24 tests, 36 fits, 48 prediction tables\\
+Completion suite & Notebook11; diagnostics, grid, domain, 2 CV suites & 216 frozen fits and 240 prediction tables checked\\
+Online adaptation & Notebook11; 2/4 blocks $\times$ 3 seeds planned & 3 complete; fourth epoch6; two unstarted\\
+Published model reproductions & Original MEVF and PubMedCLIP MEVF/QCR & Not implemented; no measured scores claimed\\\bottomrule
+\end{tabularx}
+\caption{Experiment lineage. Existing checkpoints are reused for diagnostics; counts across rows should not be interpreted as independent model populations.}
+\end{table}
+
+\subsection{Pinned inputs and implementation locations}
+The source modules are \texttt{src/medvqa/token\_routing.py} and \texttt{src/medvqa/extended/}\allowbreak\texttt{\{data,engine,runner,domain,diagnostics,finetune\}.py}. Notebook11 bundles a finetuning module with added epoch-resume support; its exported code, not an older source copy, defines that execution. Benchmark provenance lives under \texttt{runs/10\_completion/}; the verified eight-hour run is \texttt{runs/11\_remaining/eight\_hour\_run/}. Review documents, hash manifests and verification scripts are kept alongside outputs.
+\begin{table}[h]\centering\small
+\begin{tabular}{ll}\toprule
+Input & Pinned revision\\\midrule
+SLAKE (BoKelvin/SLAKE) &\texttt{a9083ce6c34ac3ffb17671a605962924d8a8f9e9}\\
+RAD (aiozai/MEVF data release)&\texttt{7b3bd1b1ef8965eb35ff61a1f6fada25377765ea}\\
+OpenAI CLIP ViT-B/16&\texttt{57c216476eefef5ab752ec549e440a49ae4ae5f3}\\
+OpenAI CLIP ViT-B/32&\texttt{3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268}\\
+PubMedCLIP checkpoint&\texttt{c5885a5c0ba8ac8d86341e57c8466e49783874c1}\\
+BERT-base uncased&\texttt{86b5e0934494bd15c9632b12f734a8a67f723594}\\\bottomrule
+\end{tabular}
+\caption{Pinned upstream identities. Exported SHA-256 hashes additionally identify downloaded/model files.}
+\end{table}
+\subsection{Execution instructions}
+For the existing project, read the root README and numbered notebook instructions. On Kaggle, enable a T4 GPU and Internet, attach the notebook's companion asset ZIP, then run the notebook through a saved version. Notebook11 uses \texttt{notebook\_11\_assets.zip}; continuation additionally restores the saved progress ZIP (or extracted folder), validates inputs, skips completed stages/fits and restores online state at the next epoch. Download \texttt{11\_remaining\_outputs.zip} and the executed notebook after the final export. A file printed in notebook output is not itself a durable backup. The report's partial online results remain partial even though continuation code exists.
+
+The typed-question demo implemented in the suite loads a saved target model and accepts an image path plus a question string through \texttt{suite.ask(image\_path, question)}. It displays a vocabulary answer, raw model probability and attention. This is an implemented interface, not evidence of a separate user study or a claim that the demo was clinically validated. Models may confidently return an unsuitable class for an out-of-distribution image or question.
+
+\subsection{Algorithm outline}
+\begin{enumerate}
+\item Audit dataset revisions, image identities and answer/category labels; construct development-only or fold-training vocabularies.
+\item Decode eligible SLAKE masks, align full-frame geometry and normalise patch coverage; preserve an explicit eligibility flag.
+\item For frozen experiments, extract and cache label-independent CLIP/BERT features with a configuration-derived cache key.
+\item Initialise the custom fusion/head with a fixed seed; optionally load compatible source representation parameters while resetting target outputs/supports.
+\item For each minibatch, compute multimodal log probabilities, auxiliary type/category losses, and eligible-only alignment loss; backpropagate, clip gradients and update AdamW.
+\item Select earliest maximum validation accuracy where validation is allowed; use fixed epochs in outer CV. Refit RAD full training only for the inner-selected budget.
+\item Export predictions, probabilities, attention, configuration, histories and model states. Independently recompute metrics and check split isolation.
+\item Fit temperature only on the same model's validation predictions; save test reliability, closed-answer confusion, category and localisation summaries.
+\end{enumerate}
+
+\section{Proposal reconciliation and rubric evidence}\label{app:rubric}
+\begin{table}[h]\centering\small
+\begin{tabularx}{\textwidth}{p{.22\textwidth}X}\toprule
+Proposal item & Final implementation and qualification\\\midrule
+Segmentation supervision & Implemented, but limited to 71 eligible training QA and 11 test targets; broad usable-mask assumptions rejected after audit.\\
+Bidirectional token fusion & Implemented; visual hidden states are 768-dimensional, text states 512-dimensional; contextual patches are not independent crops.\\
+Question-type routing & Predicted soft mixture of training-supported open/closed classifiers, not true-label routing or an always-binary closed head. Auxiliary type and category losses each weighted 0.3.\\
+Transfer and both datasets & Completed target-adaptation comparison; official RAD split shares images. Source masks did not improve routed target-test means.\\
+Baselines & Four implemented unimodal/multimodal methods plus no-mask/routing/uniform controls. Original MEVF and published PubMedCLIP pipeline reproductions not completed.\\
+Five folds and three seeds & Completed on each training set, image-grouped with approximate type stratification. Fixed fold partitions across training seeds; outer folds do not select epochs.\\
+Hyperparameter studies & Lambda/grid and native B32 encoder-domain comparisons complete. Encoder-unfreezing study only partly complete. Studies are not a joint factorial search.\\
+Statistical analysis & Paired seed/fold signed-rank and image-cluster uncertainty; descriptive McNemar. No claim of multiple-testing-adjusted superiority.\\
+Interactive output & Typed-question/image interface implemented. Fixed-vocabulary answer and probability, not arbitrary clinical sentences or validated confidence.\\\bottomrule
+\end{tabularx}
+\caption{Explicit changes and omissions relative to the proposal.}
+\end{table}
+\clearpage
+\subsection{Assessment evidence}
+\begin{table}[h]\centering\small
+\begin{tabularx}{\textwidth}{p{.25\textwidth}X}\toprule
+Assessment criterion & Evidence supplied and boundary\\\midrule
+Dataset choice (20\%) & Section~\ref{sec:data}, Table~\ref{tab:data}, Figures~\ref{fig:data} and \ref{fig:category}: two multimodal datasets, class/type/category distributions, lengths, mask coverage and overlap audit.\\
+Machine learning methods (20\%) & Section~\ref{sec:method}: custom fusion, routing and alignment equations; Sections~\ref{sec:protocol} and \ref{sec:discussion}: rationale, benefits and drawbacks.\\
+Literature review (10\%) & Section~\ref{sec:related}: development from BAN/MEVF to CLIP/domain models and medical assistants; bounded gap, contribution and limitations. No unsupported first-ever or leaderboard claim.\\
+Benchmark methods (20\%) & Section~\ref{sec:protocol}, Tables~\ref{tab:controls}--\ref{tab:cv}: four implemented baselines plus controls, with rationale and distinction from missing named reproductions.\\
+Implementation (20\%) & Section~\ref{sec:implementation}, Appendix~\ref{app:repro}: source locations, stepwise execution, custom components, complexity, memory estimates, failures and resume support. Full code must accompany the report; pretrained encoders are not from scratch.\\
+Result analysis (10\%) & Sections~\ref{sec:metrics}--\ref{sec:discussion}: accuracy/F1/type/category metrics, uncertainty/tests, calibration, IoU, visualisations, negative findings and partial-run disclosure.\\\bottomrule
+\end{tabularx}
+\caption{Rubric alignment is an evidence map, not a guarantee of marks. The presentation video and executable code are separate required deliverables.}
+\end{table}
+
+\section{Reporting conventions and reproducibility boundaries}
+All percentages in result tables refer to exact-match accuracy unless explicitly labelled otherwise. ``$\pm$'' denotes sample standard deviation across training seeds, not a confidence interval. For CV, counts are pooled within seed before seed means/SDs; fold-level tests use paired differences rather than treating all 15 runs as independent. Validation-selected grid/domain and partial online scores are not mixed with official test results. The original pooled-query and later token-level systems are separate model families. IoU always refers to the restricted automatic target subset and the fixed patch-selection rule stated in the paper.
+
+The LaTeX package includes generated figures, data-derived summary tables and a README. Full per-run histories, prediction tables, logits and checkpoints remain in the project run archives because including gigabytes of model data in a report ZIP is unnecessary. The report can be compiled with pdfLaTeX twice; the bibliography is embedded, so BibTeX is not required. Before submission, review institutional requirements on authorship and assistance disclosure, and include the code and presentation video requested by the assessment. No missing experiment or deliverable is implied complete by a successful PDF build.
+
+\clearpage
+\section{Detailed paired statistical results}
+\noindent\textbf{Transfer comparisons.} Differences are the first named arm minus the second, in percentage points of official RAD test accuracy. Bootstrap intervals and randomisation tests cluster by image. McNemar is descriptive and assumes independent questions, which is not satisfied here. These are 18 exploratory comparisons without multiplicity correction; a nominally small value is not a corrected, independent confirmation. Negative differences favour the second arm.
+\begin{center}\small
+\begin{tabular}{cclrrrr}\toprule
+Seed & Routing & Comparison & Difference & Cluster CI95 & Cluster $p$ & McNemar $p$\\\midrule
+42 & Off & Source $0.1$ vs source $0$ & +4.43 & [-0.48, +9.38] & 0.1035 & 0.0696 \\
+42 & Off & Source $0$ vs target-only & -4.66 & [-10.50, +1.12] & 0.1405 & 0.1010 \\
+42 & Off & Source $0.1$ vs target-only & -0.22 & [-5.64, +5.20] & 1.0000 & 1.0000 \\
+42 & On & Source $0.1$ vs source $0$ & -1.11 & [-5.65, +3.51] & 0.7097 & 0.7018 \\
+42 & On & Source $0$ vs target-only & -1.77 & [-6.74, +3.05] & 0.5515 & 0.5008 \\
+42 & On & Source $0.1$ vs target-only & -2.88 & [-7.87, +2.05] & 0.2953 & 0.2753 \\
+43 & Off & Source $0.1$ vs source $0$ & -2.88 & [-8.06, +2.42] & 0.3237 & 0.2869 \\
+43 & Off & Source $0$ vs target-only & -2.66 & [-7.67, +2.11] & 0.3256 & 0.3029 \\
+43 & Off & Source $0.1$ vs target-only & -5.54 & [-10.64, -0.23] & 0.0550 & 0.0356 \\
+43 & On & Source $0.1$ vs source $0$ & -7.54 & [-12.80, -2.41] & 0.0054 & 0.0031 \\
+43 & On & Source $0$ vs target-only & -2.00 & [-7.11, +2.95] & 0.5094 & 0.4478 \\
+43 & On & Source $0.1$ vs target-only & -9.53 & [-14.82, -4.34] & 0.0011 & 0.0002 \\
+44 & Off & Source $0.1$ vs source $0$ & +1.77 & [-3.06, +6.46] & 0.5293 & 0.5085 \\
+44 & Off & Source $0$ vs target-only & -5.54 & [-10.56, -0.41] & 0.0468 & 0.0328 \\
+44 & Off & Source $0.1$ vs target-only & -3.77 & [-9.05, +1.54] & 0.1863 & 0.1455 \\
+44 & On & Source $0.1$ vs source $0$ & -6.21 & [-10.97, -1.41] & 0.0161 & 0.0111 \\
+44 & On & Source $0$ vs target-only & +5.54 & [+0.87, +10.27] & 0.0274 & 0.0211 \\
+44 & On & Source $0.1$ vs target-only & -0.67 & [-4.92, +3.86] & 0.8460 & 0.8496 \\
+\bottomrule\end{tabular}
+\end{center}
+\noindent\textbf{Fold-level cross-validation tests.} Each comparison contrasts the token model labelled $\lambda=0.1$ against the listed method. Differences are summed over the three seeds within each fold before exact signed-rank enumeration. There are five paired folds, not fifteen independent observations. Training folds overlap and inference is exploratory.
+\begin{center}\small
+\begin{tabular}{llrr}\toprule
+Dataset & Comparator & Signed-rank statistic & Two-sided $p$\\\midrule
+SLAKE & bert & 0 & 0.0625 \\
+SLAKE & clip\_question & 0 & 0.0625 \\
+SLAKE & concat & 0 & 0.0625 \\
+SLAKE & image\_only & 0 & 0.0625 \\
+SLAKE & token\_lambda0 & 4.5 & 0.5000 \\
+RAD & bert & 0 & 0.0625 \\
+RAD & clip\_question & 0 & 0.0625 \\
+RAD & concat & 0 & 0.0625 \\
+RAD & image\_only & 1 & 0.1250 \\
+RAD & token\_lambda0 & 7 & 1.0000 \\
+\bottomrule\end{tabular}
+\end{center}
+A seed43 routed source-mask comparison is negative with nominal image-cluster $p=0.0054$, while the corresponding seed42 difference has $p=0.7097$. This heterogeneity supports caution about a general transfer benefit, rather than selecting a favourable or unfavourable single seed as the conclusion.
+
+\end{document}

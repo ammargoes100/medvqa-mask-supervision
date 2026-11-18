@@ -1,0 +1,22 @@
+{
+  "config": {
+    "seed": 42,
+    "layers": 2,
+    "spec": {
+      "method": "token",
+      "routing": true,
+      "lambda": 0.1,
+      "grid": 14
+    },
+    "epochs": 30,
+    "encoder_lr": 1e-05,
+    "head_lr": 0.001,
+    "microbatch": 4,
+    "effective_batch": 32,
+    "clip_revision": "57c216476eefef5ab752ec549e440a49ae4ae5f3"
+  },
+  "best_epoch": 17,
+  "validation_accuracy": 0.8072174738841406,
+  "training_seconds": 4678.867324801,
+  "encoder_trainable_parameters": 20480512
+}

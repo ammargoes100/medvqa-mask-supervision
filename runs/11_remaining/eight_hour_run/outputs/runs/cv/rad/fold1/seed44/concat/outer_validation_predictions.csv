@@ -1,0 +1,629 @@
+qid,img_name,image_organ,answer,answer_type,content_type,question,phrase_type,answer_normalized,row_id,prediction,correct,confidence
+2,synpic29265.jpg,CHEST,No,CLOSED,abn,Are the lungs normal appearing?,freeform,no,rad:train:1,no,True,0.7995015978813171
+3,synpic29265.jpg,CHEST,No,CLOSED,pres,Is there evidence of a pneumothorax,freeform,no,rad:train:2,no,True,0.7640458941459656
+5,synpic29265.jpg,CHEST,no,CLOSED,modality,Is this a MRI of the chest?,freeform,no,rad:train:4,yes,False,0.662660539150238
+12,synpic42202.jpg,CHEST,Cardiovascular,OPEN,organ,Which organ system is abnormal in this image?,freeform,cardiovascular,rad:train:10,cardiopulmonary,False,0.08161172270774841
+16,synpic42202.jpg,CHEST,no,CLOSED,pres,Is there a pneumothorax?,freeform,no,rad:train:12,no,True,0.7032766938209534
+19,synpic29265.jpg,CHEST,no,CLOSED,pres,Is there a fracture?,freeform,no,rad:train:15,no,True,0.9811416268348694
+26,synpic29265.jpg,CHEST,No,CLOSED,pres,Is there air under the diaphragm?,freeform,no,rad:train:19,no,True,0.6964547634124756
+27,synpic42202.jpg,CHEST,Chest X-ray,OPEN,modality,What type of image is this?,freeform,chest x-ray,rad:train:20,pa,False,0.3319454491138458
+29,synpic42202.jpg,CHEST,no,CLOSED,plane,Is this an anterior-posterior image,freeform,no,rad:train:22,no,True,0.6087863445281982
+48,synpic34515.jpg,ABD,Yes,CLOSED,"size, pres",Is/Are there thickening in the patient's small bowel wall?,frame,yes,rad:train:33,yes,True,0.8403303027153015
+69,synpic50962.jpg,HEAD,no,CLOSED,pres,Are brain structures shifted across the midline?,para,no,rad:train:53,yes,False,0.8030418157577515
+70,synpic50962.jpg,HEAD,no,CLOSED,pres,Is/Are there midline shift?,frame,no,rad:train:54,yes,False,0.69802325963974
+71,synpic50962.jpg,HEAD,no,CLOSED,pres,is there a midline shift of the cerebral parenchyma?,freeform,no,rad:train:55,yes,False,0.6868818998336792
+72,synpic50962.jpg,HEAD,no,CLOSED,pres,Is/Are there midline shift?,frame,no,rad:train:56,yes,False,0.69802325963974
+73,synpic22967.jpg,ABD,No,CLOSED,size,Is the gallbladder large in size?,para,no,rad:train:57,yes,False,0.8947031497955322
+74,synpic22967.jpg,ABD,No,CLOSED,size,Is/Are the gallbladder large?,frame,no,rad:train:58,yes,False,0.8896059989929199
+75,synpic22967.jpg,ABD,No,CLOSED,size,Is the gallbladder distended?,freeform,no,rad:train:59,yes,False,0.6459644436836243
+76,synpic22967.jpg,ABD,No,CLOSED,size,Is/Are the gallbladder distended?,frame,no,rad:train:60,yes,False,0.7526708841323853
+82,synpic50962.jpg,HEAD,yes,CLOSED,plane,Is this a transverse section?,freeform,yes,rad:train:66,yes,True,0.8027918338775635
+83,synpic34515.jpg,ABD,Yes,CLOSED,other,Is the patient's vertebral body indicative of normal aging?,para,yes,rad:train:67,yes,True,0.7258856296539307
+84,synpic34515.jpg,ABD,no,CLOSED,pres,any observed degenerative changes in the vertebral body?,freeform,no,rad:train:68,yes,False,0.5790147185325623
+85,synpic34515.jpg,ABD,no,CLOSED,pres,Is/Are there degeneration in the patient's vertebral body?,frame,no,rad:train:69,no,True,0.5874632000923157
+89,synpic30324.jpg,ABD,No,CLOSED,pres,Is there evidence of herniation of the small bowel into the abdominal wall?,freeform,no,rad:train:71,no,True,0.7591578960418701
+90,synpic30324.jpg,ABD,No,CLOSED,pres,Is/Are there herniation in the patient's small bowel through the abdominal wall?,frame,no,rad:train:72,no,True,0.7019856572151184
+91,synpic30324.jpg,ABD,No,CLOSED,pres,Is there evidence of an abdominal hernia?,para,no,rad:train:73,no,True,0.8577805757522583
+92,synpic30324.jpg,ABD,No,CLOSED,pres,Is/Are there herniation in the patient's small bowel through the abdominal wall?,frame,no,rad:train:74,no,True,0.7019856572151184
+145,synpic40272.jpg,CHEST,yes,CLOSED,plane,was this chest x ray taken in PA format?,freeform,yes,rad:train:125,yes,True,0.6498348116874695
+146,synpic22967.jpg,ABD,Asymmetric,CLOSED,attrib,Is the stomach thickening regular and uniform or ragged/asymmetrical?,freeform,asymmetric,rad:train:126,yes,False,0.6108779311180115
+147,synpic22967.jpg,ABD,Asymmetric,CLOSED,attrib,How would you describe the stomach wall thickening?,frame,asymmetric,rad:train:127,yes,False,0.45657846331596375
+148,synpic22967.jpg,ABD,Asymmetric,CLOSED,attrib,Is the stomach wall thickening symmetric or asymmetric?,para,asymmetric,rad:train:128,yes,False,0.9679195284843445
+149,synpic22967.jpg,ABD,Asymmetric,CLOSED,attrib,How would you describe the stomach wall thickening?,frame,asymmetric,rad:train:129,yes,False,0.45657846331596375
+159,synpic30324.jpg,ABD,No,CLOSED,pres,Is/Are there air in the patient's peritoneal cavity?,frame,no,rad:train:138,no,True,0.7503140568733215
+161,synpic30324.jpg,ABD,No,CLOSED,pres,Is/Are there air in the patient's peritoneal cavity?,frame,no,rad:train:139,no,True,0.7503140568733215
+187,synpic40272.jpg,CHEST,no,CLOSED,pres,Is there pulmonary edema,frame,no,rad:train:160,no,True,0.831350564956665
+189,synpic40272.jpg,CHEST,no,CLOSED,size,Is/Are the pulmonary vessels enlarged?,frame,no,rad:train:161,no,True,0.7946797013282776
+190,synpic30324.jpg,ABD,No,CLOSED,pres,Is there evidence of fluid in the peritoneal cavity?,para,no,rad:train:162,no,True,0.7211316227912903
+191,synpic30324.jpg,ABD,No,CLOSED,pres,Is/Are there ascites?,frame,no,rad:train:163,no,True,0.7623940706253052
+192,synpic30324.jpg,ABD,No,CLOSED,pres,Is there evidence of ascites?,freeform,no,rad:train:164,no,True,0.782731831073761
+193,synpic30324.jpg,ABD,No,CLOSED,pres,Is/Are there ascites?,frame,no,rad:train:165,no,True,0.7623940706253052
+201,synpic34515.jpg,ABD,yes,CLOSED,pres,Are feces located in the colon?,para,yes,rad:train:171,yes,True,0.9091017246246338
+202,synpic34515.jpg,ABD,yes,CLOSED,pres,Is/Are there stool in the patient's colon?,frame,yes,rad:train:172,yes,True,0.8706866502761841
+203,synpic34515.jpg,ABD,yes,CLOSED,pres,Is there stool in the colon?,freeform,yes,rad:train:173,yes,True,0.9419423341751099
+204,synpic34515.jpg,ABD,yes,CLOSED,pres,Is/Are there stool in the patient's colon?,frame,yes,rad:train:174,yes,True,0.8706866502761841
+209,synpic50962.jpg,HEAD,Yes,CLOSED,modality,Is this a T2 weighted image?,freeform,yes,rad:train:179,yes,True,0.4062587320804596
+214,synpic40272.jpg,CHEST,yes,CLOSED,pres,is it difficult to delineate the left costophrenic angle?,freeform,yes,rad:train:184,no,False,0.9779092073440552
+215,synpic40272.jpg,CHEST,yes,CLOSED,pres,Is/Are there blunting in the patient's left costophrenic angle?,frame,yes,rad:train:185,no,False,0.8773048520088196
+216,synpic40272.jpg,CHEST,yes,CLOSED,pres,Is there blunting of the left costophrenic angle?,para,yes,rad:train:186,no,False,0.9648768901824951
+217,synpic40272.jpg,CHEST,yes,CLOSED,pres,Is/Are there blunting in the patient's left costophrenic angle?,frame,yes,rad:train:187,no,False,0.8773048520088196
+218,synpic50962.jpg,HEAD,yes,CLOSED,pres,Are structures associated with the midbrain located in this image?,para,yes,rad:train:188,yes,True,0.07081086933612823
+219,synpic50962.jpg,HEAD,yes,CLOSED,pres,Is/Are there midbrain structures?,frame,yes,rad:train:189,yes,True,0.6596116423606873
+220,synpic50962.jpg,HEAD,yes,CLOSED,pres,Is the midbrain identified in this section?,freeform,yes,rad:train:190,yes,True,0.6262469291687012
+221,synpic50962.jpg,HEAD,yes,CLOSED,pres,Is/Are there midbrain structures?,frame,yes,rad:train:191,yes,True,0.6596116423606873
+226,synpic22967.jpg,ABD,Yes,CLOSED,count,Are there more than 5 enlarged (>1 cm) lymph nodes around the stomach,freeform,yes,rad:train:194,yes,True,0.8893529176712036
+227,synpic22967.jpg,ABD,Yes,CLOSED,count,Are there >5 of lymph nodes near the stomach?,frame,yes,rad:train:195,yes,True,0.8634871244430542
+228,synpic22967.jpg,ABD,Yes,CLOSED,count,Are there >5 lymph nodes located near the stomach?,para,yes,rad:train:196,yes,True,0.8001320958137512
+229,synpic22967.jpg,ABD,Yes,CLOSED,count,Are there >5 of lymph nodes near the stomach?,frame,yes,rad:train:197,yes,True,0.8634871244430542
+276,synpic40272.jpg,CHEST,yes,CLOSED,color,Is/Are the left lung radioopaque?,frame,yes,rad:train:239,no,False,0.7006373405456543
+278,synpic40272.jpg,CHEST,yes,CLOSED,color,Is/Are the left lung radioopaque?,frame,yes,rad:train:240,no,False,0.7006373405456543
+279,synpic50962.jpg,HEAD,Yes,CLOSED,pres,Is this an image of the right and left temporal lobes?,freeform,yes,rad:train:241,yes,True,0.7528125643730164
+297,synpic40272.jpg,CHEST,yes,CLOSED,organ,are the heart and lungs displayed well in this film,freeform,yes,rad:train:259,yes,True,0.47777917981147766
+324,synpic45162.jpg,ABD,yes,CLOSED,pres,Are there gallstones?,freeform,yes,rad:train:277,yes,True,0.5358419418334961
+325,synpic45162.jpg,ABD,yes,CLOSED,pres,Is/Are there gallstones?,frame,yes,rad:train:278,yes,True,0.5341905951499939
+326,synpic45162.jpg,ABD,yes,CLOSED,pres,Are gallstones present?,para,yes,rad:train:279,no,False,0.5489059686660767
+327,synpic45162.jpg,ABD,yes,CLOSED,pres,Is/Are there gallstones?,frame,yes,rad:train:280,yes,True,0.5341905951499939
+336,synpic57368.jpg,HEAD,Yes,CLOSED,abn,Are there abnormal findings on this image?,para,yes,rad:train:288,no,False,0.34821072220802307
+337,synpic57368.jpg,HEAD,Yes,CLOSED,abn,Is/Are the brain normal?,frame,yes,rad:train:289,no,False,0.6319741010665894
+338,synpic57368.jpg,HEAD,No,CLOSED,abn,Is this brain scan normal?,freeform,no,rad:train:290,no,True,0.5834527611732483
+339,synpic57368.jpg,HEAD,No,CLOSED,abn,Is/Are the brain normal?,frame,no,rad:train:291,no,True,0.6319741010665894
+340,synpic46720.jpg,HEAD,Yes,CLOSED,pres,Is the brain tissue ischemic?,freeform,yes,rad:train:292,no,False,0.7022362351417542
+341,synpic46720.jpg,HEAD,Yes,CLOSED,size,Is there atrophy of the brain?,freeform,yes,rad:train:293,no,False,0.8303759694099426
+371,synpic57368.jpg,HEAD,Bilateral,OPEN,pos,What hemisphere are the lesions located in?,para,bilateral,rad:train:323,ring enhancing lesion,False,0.13322779536247253
+372,synpic57368.jpg,HEAD,Bilateral,OPEN,pos,Where are the abnormalities?,freeform,bilateral,rad:train:324,anterior cerebrum,False,0.08148270100355148
+404,synpic45115.jpg,ABD,extraluminal air and small fluid collection,OPEN,abn,What is most alarming about the appendix?,freeform,extraluminal air and small fluid collection,rad:train:353,no,False,0.7888357043266296
+428,synpic57368.jpg,HEAD,Ring-enhancing lesions,OPEN,attrib,How would you describe the abnormalities?,frame,ring-enhancing lesions,rad:train:370,abnormal hyperintensity in the right occipital lobe,False,0.10866930335760117
+430,synpic57368.jpg,HEAD,Yes,CLOSED,"attrib, pres",Is/Are the lesions ring enhancing ?,frame,yes,rad:train:371,no,False,0.5188072919845581
+439,synpic45162.jpg,ABD,Gallstones,OPEN,pres,What abnormalities are in the right upper quadrant?,para,gallstones,rad:train:378,left kidney,False,0.13448753952980042
+440,synpic45162.jpg,ABD,Gallstones,OPEN,pres,What is/are the abnormalities near/in the right upper quadrant?,frame,gallstones,rad:train:379,left kidney,False,0.13143250346183777
+441,synpic45162.jpg,ABD,Gallstones,OPEN,pres,What is in the right upper quadrant?,freeform,gallstones,rad:train:380,ribs,False,0.19027192890644073
+442,synpic45162.jpg,ABD,Gallstones,OPEN,pres,What is/are the abnormalities near/in the right upper quadrant?,frame,gallstones,rad:train:381,left kidney,False,0.13143250346183777
+454,synpic45162.jpg,ABD,Yes,CLOSED,pres,Did the patient have a cholecystectomy?,freeform,yes,rad:train:393,yes,True,0.662632942199707
+455,synpic45162.jpg,ABD,Yes,CLOSED,pres,Is/Are there cholescystectomy,frame,yes,rad:train:394,yes,True,0.8713989853858948
+456,synpic45162.jpg,ABD,Yes,CLOSED,pres,Has the gallbladder been removed?,para,yes,rad:train:395,yes,True,0.7643190026283264
+457,synpic45162.jpg,ABD,Yes,CLOSED,pres,Is/Are there gallbladder removed?,frame,yes,rad:train:396,yes,True,0.7590448260307312
+474,synpic45115.jpg,ABD,"enlarged, fluid-filled",OPEN,attrib,Describe the appendix,freeform,"enlarged, fluid-filled",rad:train:408,no,False,0.235707625746727
+489,synpic46720.jpg,HEAD,Right hemisphere,OPEN,pos,Which hemisphere is the ischemia located?,para,right hemisphere,rad:train:420,right parietal,False,0.10337471961975098
+490,synpic46720.jpg,HEAD,Right hemisphere,OPEN,pos,Where is/are the abnormality located?,frame,right hemisphere,rad:train:421,right convexity,False,0.23804175853729248
+491,synpic46720.jpg,HEAD,Right PCA,OPEN,pos,Where is the abnormality?,freeform,right pca,rad:train:422,right convexity,False,0.16143368184566498
+492,synpic46720.jpg,HEAD,Right PCA,OPEN,pos,Where is/are the abnormality located?,frame,right pca,rad:train:423,right convexity,False,0.23804175853729248
+511,synpic46720.jpg,HEAD,Ischemia,OPEN,other,What does the abnormality suggest?,freeform,ischemia,rad:train:439,diffuse,False,0.08521778136491776
+512,synpic46720.jpg,HEAD,Ischemia,OPEN,other,What causes the hyperintensity?,para,ischemia,rad:train:440,hyperintense,False,0.11107603460550308
+514,synpic45115.jpg,ABD,Yes,CLOSED,pres,Is there fat stranding?,freeform,yes,rad:train:441,no,False,0.8251791596412659
+527,synpic57520.jpg,HEAD,Above,OPEN,plane,Where is this plane relative to the eyes?,freeform,above,rad:train:452,axial,False,0.8208497166633606
+534,synpic17664.jpg,CHEST,Yes,CLOSED,pres,Do the lung markings extend to the periphery?,para,yes,rad:train:457,yes,True,0.4677107334136963
+535,synpic17664.jpg,CHEST,No,CLOSED,pres,Is a pneumothorax present in this image?,freeform,no,rad:train:458,no,True,0.8387475609779358
+544,synpic45557.jpg,CHEST,No,CLOSED,pres,Are nodular calcifications present in the lungs?,freeform,no,rad:train:467,no,True,0.5847469568252563
+545,synpic45557.jpg,CHEST,None,OPEN,pres,What lesions are present in the lungs?,para,none,rad:train:468,no,False,0.23610857129096985
+546,synpic21604.jpg,ABD,5 cm,OPEN,size,How big is the liver lesion?,para,5 cm,rad:train:469,no,False,0.32070091366767883
+547,synpic21604.jpg,ABD,5 cm,OPEN,size,How big is/are the liver lesion? -open,frame,5 cm,rad:train:470,no,False,0.1667940616607666
+548,synpic21604.jpg,ABD,5 cm,OPEN,size,What is the size of the mass lesion?,freeform,5 cm,rad:train:471,one,False,0.3918829560279846
+549,synpic21604.jpg,ABD,5 cm,OPEN,size,How big is/are the liver lesion? -open,frame,5 cm,rad:train:472,no,False,0.1667940616607666
+550,synpic21604.jpg,ABD,CT,OPEN,modality,What is the modality by which the image was taken?,freeform,ct,rad:train:473,ct,True,0.08376628905534744
+551,synpic34449.jpg,CHEST,Superior,CLOSED,pos,Are the calcifications superior or inferior to the diaphragm?,para,superior,rad:train:474,no,False,0.5906435251235962
+552,synpic34449.jpg,CHEST,High on the image,OPEN,pos,Where in the image are the calcifications located?,freeform,high on the image,rad:train:475,retrocardiac,False,0.0570455901324749
+553,synpic31962.jpg,CHEST,Right side,OPEN,pos,Where is the aortic arch?,para,right side,rad:train:476,it is enlarged with prominence of the aortic knob,False,0.43090346455574036
+554,synpic31962.jpg,CHEST,Right side,OPEN,pos,Where is/are the aortic arch located?,frame,right side,rad:train:477,it is enlarged with prominence of the aortic knob,False,0.5324594378471375
+555,synpic31962.jpg,CHEST,Right side,OPEN,pos,Which side of the image is the aortic arch visualized?,freeform,right side,rad:train:478,right sided aortic arch,False,0.22588375210762024
+556,synpic31962.jpg,CHEST,Right side,OPEN,pos,Where is/are the aortic arch located?,frame,right side,rad:train:479,it is enlarged with prominence of the aortic knob,False,0.5324594378471375
+562,synpic45557.jpg,CHEST,yes,CLOSED,modality,Do bones appear lighter on this image's modality?,freeform,yes,rad:train:484,no,False,0.47085586190223694
+593,synpic34836.jpg,HEAD,Left side,CLOSED,pos,Is the lesion on the patient's right or left side?,para,left side,rad:train:513,no,False,0.19217683374881744
+594,synpic34836.jpg,HEAD,Left temporal lobe,OPEN,pos,Where on the image is the lesion?,freeform,left temporal lobe,rad:train:514,ring-enhancing lesion,False,0.13139817118644714
+597,synpic34449.jpg,CHEST,Heart 	lungs,OPEN,organ,What are the two major organs present in this image?,freeform,heart lungs,rad:train:515,cardiopulmonary,False,0.13567732274532318
+599,synpic17664.jpg,CHEST,Yes,CLOSED,pres,Is/Are the diaphragm visualized?,frame,yes,rad:train:516,no,False,0.6904807090759277
+601,synpic17664.jpg,CHEST,No,CLOSED,pres,Is/Are the diaphragm obscured?,frame,no,rad:train:517,no,True,0.8362479209899902
+620,synpic57520.jpg,HEAD,less dense,CLOSED,color,Is the primary abnormality more or less dense than surrounding matter?,freeform,less dense,rad:train:532,yes,False,0.3892950415611267
+621,synpic57520.jpg,HEAD,surrounding tissue,CLOSED,color,"What is denser, the mass or the surrounding brain tissue?",para,surrounding tissue,rad:train:533,calcification,False,0.14158107340335846
+624,synpic57520.jpg,HEAD,no,CLOSED,modality,Was contrast applied?,freeform,no,rad:train:536,yes,False,0.8769453763961792
+625,synpic34449.jpg,CHEST,no,CLOSED,plane,Is this an AP image?,freeform,no,rad:train:537,pa,False,0.4389480948448181
+635,synpic21604.jpg,ABD,Gastrointestinal,OPEN,organ,What is the organ system visualized?,freeform,gastrointestinal,rad:train:543,spleen,False,0.1642375886440277
+659,synpic57520.jpg,HEAD,No,CLOSED,pres,Is there evidence of hematoma?,freeform,no,rad:train:565,no,True,0.4199889004230499
+660,synpic57520.jpg,HEAD,No,CLOSED,pres,Is/Are there a hematoma present?,frame,no,rad:train:566,no,True,0.554137110710144
+661,synpic57520.jpg,HEAD,No,CLOSED,pres,Is there blood present?,para,no,rad:train:567,no,True,0.49272826313972473
+662,synpic57520.jpg,HEAD,No,CLOSED,pres,Is/Are there blood present?,frame,no,rad:train:568,no,True,0.5493068099021912
+681,synpic57520.jpg,HEAD,Left,OPEN,pos,Which side is the lateral ventricle visible on?,freeform,left,rad:train:586,yes,False,0.4038955271244049
+682,synpic57520.jpg,HEAD,Left,OPEN,pos,Where is/are the lateral ventricle located?,frame,left,rad:train:587,yes,False,0.2472848743200302
+683,synpic57520.jpg,HEAD,left hemisphere,OPEN,pos,Where is the lateral ventricle?,para,left hemisphere,rad:train:588,yes,False,0.5141476988792419
+684,synpic57520.jpg,HEAD,left hemisphere,OPEN,pos,Where is/are the lateral ventricle located?,frame,left hemisphere,rad:train:589,yes,False,0.2472848743200302
+685,synpic21604.jpg,ABD,Right lobe,OPEN,pos,Where is the lesion located?,para,right lobe,rad:train:590,left kidney,False,0.37446293234825134
+686,synpic21604.jpg,ABD,Right lobe,OPEN,pos,Where is/are the lesion located?,frame,right lobe,rad:train:591,left kidney,False,0.4453575015068054
+687,synpic21604.jpg,ABD,Right lobe,OPEN,pos,Which liver lobe is the lesion in?,freeform,right lobe,rad:train:592,no,False,0.4481818377971649
+688,synpic21604.jpg,ABD,Right lobe,OPEN,pos,Where is/are the lesion located?,frame,right lobe,rad:train:593,left kidney,False,0.4453575015068054
+697,synpic31962.jpg,CHEST,No,CLOSED,pres,Is there a fracture on the left 5th rib?,freeform,no,rad:train:602,no,True,0.9133284091949463
+698,synpic31962.jpg,CHEST,No,CLOSED,pres,Is/Are there fracture in the patient's 5th rib?,frame,no,rad:train:603,no,True,0.9432429671287537
+699,synpic31962.jpg,CHEST,No,CLOSED,pres,Is the left fifth rib broken?,para,no,rad:train:604,no,True,0.7669768929481506
+700,synpic31962.jpg,CHEST,No,CLOSED,pres,Is/Are there fracture in the patient's 5th rib?,frame,no,rad:train:605,no,True,0.9432429671287537
+705,synpic45557.jpg,CHEST,No,CLOSED,pres,Are any ribs in the image fractured?,freeform,no,rad:train:610,no,True,0.9256417751312256
+706,synpic45557.jpg,CHEST,No,CLOSED,pres,Is/Are there fracture in the patient's  ribs?,frame,no,rad:train:611,no,True,0.9810541868209839
+707,synpic45557.jpg,CHEST,No,CLOSED,pres,Are there any fractures present?,para,no,rad:train:612,no,True,0.9785141348838806
+708,synpic45557.jpg,CHEST,No,CLOSED,pres,Is/Are there any fractures present?,frame,no,rad:train:613,no,True,0.9874561429023743
+710,synpic34449.jpg,CHEST,On the right shoulder.,OPEN,pos,Where is/are the subcutaneous air collection? ,frame,on the right shoulder.,rad:train:614,no,False,0.47478243708610535
+712,synpic34449.jpg,CHEST,Yes,CLOSED,pres,Is/Are there subcutaneous air present in the patient's right neck?,frame,yes,rad:train:615,no,False,0.9168214201927185
+725,synpic34449.jpg,CHEST,X-ray,OPEN,modality,How was this image taken?,freeform,x-ray,rad:train:623,pa,False,0.3261536657810211
+736,synpic31962.jpg,CHEST,No,CLOSED,pres,Is there any inappropriate air collection in subcutaneous tissue?,freeform,no,rad:train:629,no,True,0.7356975078582764
+737,synpic31962.jpg,CHEST,No,CLOSED,pres,Is/Are there subcutaneous air present?,frame,no,rad:train:630,no,True,0.854523777961731
+738,synpic31962.jpg,CHEST,No,CLOSED,pres,Is subcutaneous air present?,para,no,rad:train:631,no,True,0.8269035220146179
+739,synpic31962.jpg,CHEST,No,CLOSED,pres,Is/Are there subcutaneous air present?,frame,no,rad:train:632,no,True,0.854523777961731
+740,synpic45557.jpg,CHEST,Right lung base,OPEN,pos,Where on the image is most obscured?,freeform,right lung base,rad:train:633,pa,False,0.25293418765068054
+741,synpic45557.jpg,CHEST,Yes,CLOSED,"pres, attrib",Is the costophrenic angle blunted?,para,yes,rad:train:634,no,False,0.8895357847213745
+742,synpic45557.jpg,CHEST,Yes,CLOSED,"pres, attrib",Is/Are the costophrenic angle blunted? -yes/no,frame,yes,rad:train:635,no,False,0.7610251307487488
+745,synpic21902.jpg,ABD,Calcifications,OPEN,pres,What are those densities in the wall of the aorta?,freeform,calcifications,rad:train:638,yes,False,0.4490402638912201
+749,synpic21902.jpg,ABD,No,CLOSED,size,Is the liver normal in size?,freeform,no,rad:train:642,yes,False,0.5952609777450562
+760,synpic19118.jpg,CHEST,No,CLOSED,pres,Are these small opacities in the right lung calcifications?,freeform,no,rad:train:648,no,True,0.30398988723754883
+765,synpic47737.jpg,HEAD,No,CLOSED,pres,Is there swelling around the lesion?,freeform,no,rad:train:652,no,True,0.4716871976852417
+770,synpic53978.jpg,HEAD,Yes,CLOSED,size,Is the medulla swollen?,freeform,yes,rad:train:657,no,False,0.9258959293365479
+788,synpic21410.jpg,ABD,No,CLOSED,pres,Is there fluid in the anterior abdominal wall?,freeform,no,rad:train:672,yes,False,0.5631975531578064
+791,synpic19118.jpg,CHEST,No,CLOSED,pos,Is this a cyst in the left lung?,freeform,no,rad:train:674,no,True,0.7496417760848999
+802,synpic21410.jpg,ABD,The liver,OPEN,pres,What is this mass to the left of the patient?,freeform,the liver,rad:train:683,left kidney,False,0.13506323099136353
+803,synpic53978.jpg,HEAD,No,CLOSED,other,Is there lesion to other structures besides the medulla?,freeform,no,rad:train:684,no,True,0.8725363612174988
+810,synpic21902.jpg,ABD,Fat accumulations,OPEN,pres,What are these hypodensities in the liver?,freeform,fat accumulations,rad:train:690,yes,False,0.2968214154243469
+815,synpic47737.jpg,HEAD,No,CLOSED,pres,Is it possible to see the cerebellum?,freeform,no,rad:train:692,no,True,0.5659016370773315
+816,synpic53978.jpg,HEAD,No,CLOSED,modality,Is this a CT image?,freeform,no,rad:train:693,no,True,0.7789398431777954
+823,synpic53978.jpg,HEAD,No,CLOSED,pres,Is there any lesion to bone structures?,freeform,no,rad:train:699,no,True,0.9667529463768005
+831,synpic42307.jpg,HEAD,lateral ventricles,OPEN,pres,What is/are the bright white structures near/in the center that form an X?,frame,lateral ventricles,rad:train:706,yes,False,0.39775800704956055
+833,synpic42307.jpg,HEAD,lateral ventricles,OPEN,pres,What is/are the bright white structures near/in the center that form an X?,frame,lateral ventricles,rad:train:707,yes,False,0.39775800704956055
+836,synpic16810.jpg,CHEST,yes,CLOSED,plane,Is this in the PA plane?,freeform,yes,rad:train:710,pa,False,0.32516586780548096
+847,synpic40096.jpg,HEAD,no,CLOSED,pres,Is the cerebellum present in the image?,freeform,no,rad:train:718,no,True,0.5484736561775208
+870,synpic40096.jpg,HEAD,No,CLOSED,pres,Is there a fracture?,para,no,rad:train:741,no,True,0.9613503813743591
+871,synpic40096.jpg,HEAD,No,CLOSED,pres,Is/Are there a fracture?,frame,no,rad:train:742,no,True,0.9669089317321777
+872,synpic40096.jpg,HEAD,No,CLOSED,pres,Is a fracture present?,freeform,no,rad:train:743,no,True,0.9629023671150208
+873,synpic40096.jpg,HEAD,No,CLOSED,pres,Is/Are there a fracture?,frame,no,rad:train:744,no,True,0.9669089317321777
+877,synpic42307.jpg,HEAD,Abscess,OPEN,other,Would you suspect abcess or cancer for this finding?,freeform,abscess,rad:train:747,no,False,0.38167446851730347
+878,synpic42307.jpg,HEAD,Abscess,CLOSED,other,Is this an abscess or cancer?,para,abscess,rad:train:748,no,False,0.6160508394241333
+887,synpic16810.jpg,CHEST,No,CLOSED,pres,Do you see a pleural effusion?,freeform,no,rad:train:757,no,True,0.6970482468605042
+888,synpic16810.jpg,CHEST,No,CLOSED,pres,Is/Are there a Pleural effusion?,frame,no,rad:train:758,no,True,0.9791669845581055
+889,synpic16810.jpg,CHEST,No,CLOSED,pres,Is a pleural effusion present?,para,no,rad:train:759,no,True,0.9676734209060669
+890,synpic16810.jpg,CHEST,No,CLOSED,pres,Is/Are there a Pleural effusion?,frame,no,rad:train:760,no,True,0.9791669845581055
+905,synpic16810.jpg,CHEST,No,CLOSED,pres,Can you evaluate the kidneys 	bladde r	or ureters in this image?,freeform,no,rad:train:774,right subclavian vein,False,0.07655102759599686
+919,synpic47196.jpg,ABD,fat,OPEN,pres,What is/are the hypoattenuated tissue near/in the skin?,frame,fat,rad:train:783,yes,False,0.24240228533744812
+921,synpic47196.jpg,ABD,fat,OPEN,pres,What is/are the hypoattenuated tissue near/in the skin?,frame,fat,rad:train:784,yes,False,0.24240228533744812
+956,synpic47196.jpg,ABD,No,CLOSED,other,Can a diagnosis of appendicitis be made from this image?,freeform,no,rad:train:813,no,True,0.4430049955844879
+957,synpic47196.jpg,ABD,No,CLOSED,other,Is this confirmed appendicitis?,para,no,rad:train:814,no,True,0.6312984228134155
+959,synpic40096.jpg,HEAD,No,CLOSED,pres,Can you visualize the 4th ventricle?,para,no,rad:train:816,lateral and third ventricular hydrocephalus,False,0.09831783920526505
+960,synpic40096.jpg,HEAD,No,CLOSED,pres,Is/Are there 4th ventricle present?,frame,no,rad:train:817,no,True,0.6106857061386108
+961,synpic40096.jpg,HEAD,No,CLOSED,pres,Is the 4th ventricle present in this image?,freeform,no,rad:train:818,no,True,0.4825391471385956
+962,synpic40096.jpg,HEAD,No,CLOSED,pres,Is/Are there 4th ventricle present?,frame,no,rad:train:819,no,True,0.6106857061386108
+980,synpic32962.jpg,CHEST,yes,CLOSED,pres,Is/Are there hylar lymphadenopathy?,frame,yes,rad:train:834,yes,True,0.4489361047744751
+982,synpic32962.jpg,CHEST,yes,CLOSED,pres,Is/Are there hylar lymphadenopathy?,frame,yes,rad:train:835,yes,True,0.4489361047744751
+984,synpic32962.jpg,CHEST,Yes,CLOSED,size,Is/Are there a widened mediastinum?,frame,yes,rad:train:836,no,False,0.6804367899894714
+986,synpic32962.jpg,CHEST,Yes,CLOSED,size,Is/Are there a widened mediastinum?,frame,yes,rad:train:837,no,False,0.6804367899894714
+987,synpic18651.jpg,CHEST,yes,CLOSED,other,Does this image show heart failure?,para,yes,rad:train:838,no,False,0.7213317155838013
+988,synpic18651.jpg,CHEST,yes,CLOSED,other,is this heart failure,freeform,yes,rad:train:839,no,False,0.572125256061554
+990,synpic18651.jpg,CHEST,yes,CLOSED,size,Is/Are the heart enlarged?,frame,yes,rad:train:840,no,False,0.8059699535369873
+992,synpic18651.jpg,CHEST,yes,CLOSED,size,Is/Are the heart enlarged?,frame,yes,rad:train:841,no,False,0.8059699535369873
+993,synpic46976.jpg,CHEST,yes,CLOSED,size,is the heart enlarged?,freeform,yes,rad:train:842,no,False,0.694510817527771
+994,synpic46976.jpg,CHEST,yes,CLOSED,size,Is/Are the heart enlarged?,frame,yes,rad:train:843,no,False,0.6811416149139404
+995,synpic46976.jpg,CHEST,yes,CLOSED,size,Is there cardiomegaly?,para,yes,rad:train:844,yes,True,0.5404273271560669
+996,synpic46976.jpg,CHEST,yes,CLOSED,size,Is/Are the heart enlarged?,frame,yes,rad:train:845,no,False,0.6811416149139404
+997,synpic32962.jpg,CHEST,yes,CLOSED,plane,Is this coronal plane?,freeform,yes,rad:train:846,no,False,0.5817033648490906
+1008,synpic46539.jpg,CHEST,yes,CLOSED,pres,Is/Are there a pleural effusion?,frame,yes,rad:train:856,no,False,0.9739522933959961
+1010,synpic46539.jpg,CHEST,yes,CLOSED,pres,Is/Are there a pleural effusion?,frame,yes,rad:train:857,no,False,0.9739522933959961
+1019,synpic43433.jpg,ABD,yes,CLOSED,pres,is there a bowel obstrution,freeform,yes,rad:train:864,yes,True,0.7037298679351807
+1020,synpic43433.jpg,ABD,yes,CLOSED,pres,Is/Are there obstruction in the patient's bowel?,frame,yes,rad:train:865,yes,True,0.4636813700199127
+1021,synpic43433.jpg,ABD,yes,CLOSED,pres,Is the bowel obstructed?,para,yes,rad:train:866,yes,True,0.6419694423675537
+1022,synpic43433.jpg,ABD,yes,CLOSED,pres,Is/Are there obstruction in the patient's bowel?,frame,yes,rad:train:867,yes,True,0.4636813700199127
+1051,synpic18651.jpg,CHEST,cardiomegaly with pulmonary edema,OPEN,abn,What is abnormal in this image?,frame,cardiomegaly with pulmonary edema,rad:train:892,left lobe mass 1.5 x 1.8 cm,False,0.20835943520069122
+1053,synpic18651.jpg,CHEST,cardiomegaly with pulmonary edema,OPEN,abn,What is abnormal in this image?,frame,cardiomegaly with pulmonary edema,rad:train:893,left lobe mass 1.5 x 1.8 cm,False,0.20835943520069122
+1064,synpic43433.jpg,ABD,cecum,OPEN,pos,what is the location of the mass?,freeform,cecum,rad:train:904,pancreas,False,0.18505197763442993
+1065,synpic43433.jpg,ABD,cecum,OPEN,pos,Where is/are the mass located?,frame,cecum,rad:train:905,anterior to the transverse colon,False,0.20310619473457336
+1066,synpic43433.jpg,ABD,cecum,OPEN,pos,Where is the mass?,para,cecum,rad:train:906,yes,False,0.1410108506679535
+1067,synpic43433.jpg,ABD,cecum,OPEN,pos,Where is/are the mass located?,frame,cecum,rad:train:907,anterior to the transverse colon,False,0.20310619473457336
+1068,synpic46539.jpg,CHEST,no,CLOSED,pres,Is this lesion loculated,freeform,no,rad:train:908,no,True,0.7232799530029297
+1069,synpic46539.jpg,CHEST,no,CLOSED,pres,Is/Are the lesion loculated? -yes/no,frame,no,rad:train:909,no,True,0.7100229263305664
+1070,synpic46539.jpg,CHEST,no,CLOSED,pres,Is there loculation of this lesion?,para,no,rad:train:910,no,True,0.29025521874427795
+1071,synpic46539.jpg,CHEST,no,CLOSED,pres,Is/Are the lesion loculated? -yes/no,frame,no,rad:train:911,no,True,0.7100229263305664
+1079,synpic32962.jpg,CHEST,CXR,OPEN,modality,What is the modality?,freeform,cxr,rad:train:918,left lobe mass 1.5 x 1.8 cm,False,0.06585394591093063
+1117,synpic46976.jpg,CHEST,yes,CLOSED,pres,Is/Are there increased vascular markings? ,frame,yes,rad:train:951,yes,True,0.8049426078796387
+1119,synpic46976.jpg,CHEST,yes,CLOSED,pres,Is/Are the vascular markings increased?,frame,yes,rad:train:952,yes,True,0.8475480675697327
+1120,synpic43433.jpg,ABD,yes,CLOSED,size,Is the bowel dilated?,freeform,yes,rad:train:953,yes,True,0.7473637461662292
+1121,synpic43433.jpg,ABD,yes,CLOSED,size,Is/Are there dilation in the patient's bowel?,frame,yes,rad:train:954,yes,True,0.6793249845504761
+1122,synpic43433.jpg,ABD,yes,CLOSED,size,is there dilation of the bowel?,para,yes,rad:train:955,yes,True,0.6489829421043396
+1123,synpic43433.jpg,ABD,yes,CLOSED,size,Is/Are there dilation in the patient's bowel?,frame,yes,rad:train:956,yes,True,0.6793249845504761
+1133,synpic32962.jpg,CHEST,yes,CLOSED,pres,Doe this image depict an interstitial lung process?,para,yes,rad:train:965,yes,True,0.27677851915359497
+1134,synpic32962.jpg,CHEST,yes,CLOSED,pres,Is/Are there interstitial process in the patient's lungs?,frame,yes,rad:train:966,no,False,0.7731277942657471
+1135,synpic32962.jpg,CHEST,yes,CLOSED,pres,Is there an interstitial lung process?,freeform,yes,rad:train:967,no,False,0.7951807975769043
+1136,synpic32962.jpg,CHEST,yes,CLOSED,pres,Is/Are there interstitial process in the patient's lungs?,frame,yes,rad:train:968,no,False,0.7731277942657471
+1157,synpic46976.jpg,CHEST,cardiomegaly,OPEN,abn,What is the pathology in this image?,para,cardiomegaly,rad:train:989,left apical pneumothorax,False,0.11176251620054245
+1158,synpic46976.jpg,CHEST,cardiomegaly,OPEN,abn,What is/are the pathology near/in the image?,frame,cardiomegaly,rad:train:990,left apical pneumothorax,False,0.09488312155008316
+1159,synpic46976.jpg,CHEST,cardiomegaly,OPEN,abn,what pathology is demonstrated?,freeform,cardiomegaly,rad:train:991,left apical pneumothorax,False,0.10831043869256973
+1160,synpic46976.jpg,CHEST,cardiomegaly,OPEN,abn,What is/are the pathology near/in the image?,frame,cardiomegaly,rad:train:992,left apical pneumothorax,False,0.09488312155008316
+1200,synpic53635.jpg,ABD,No,CLOSED,abn,Does this image show a normal gallbladder?,freeform,no,rad:train:1027,yes,False,0.7339915633201599
+1203,synpic51282.jpg,HEAD,Ring enhancing lesion in the right frontal lobe,OPEN,attrib,How would you describe this lesion?,freeform,ring enhancing lesion in the right frontal lobe,rad:train:1030,ring-enhancing,False,0.16823403537273407
+1212,synpic53635.jpg,ABD,yes,CLOSED,plane,Is this an axial image?,freeform,yes,rad:train:1036,yes,True,0.856023371219635
+1217,synpic48122.jpg,ABD,Air,OPEN,pres,What is represented by the black parts of the image within the large intestine?,freeform,air,rad:train:1041,yes,False,0.44627663493156433
+1222,synpic53635.jpg,ABD,The left kidney,OPEN,pres,"What organ is seen in the Left posterior portion of this image, to the left of the spinal column?",freeform,the left kidney,rad:train:1046,l2,False,0.1000051200389862
+1228,synpic53635.jpg,ABD,Yes,CLOSED,pres,Is there fat stranding shown in this image?,freeform,yes,rad:train:1052,yes,True,0.4955989718437195
+1239,synpic51282.jpg,HEAD,The right frontal lobe,OPEN,pos,What lobe of the brain is the lesion found in?,freeform,the right frontal lobe,rad:train:1061,ring enhancing lesion,False,0.09919901192188263
+1254,synpic53635.jpg,ABD,CT with GI and IV contrast,OPEN,modality,What imaging modality is seen here?,freeform,ct with gi and iv contrast,rad:train:1076,ct,False,0.530000627040863
+1255,synpic48122.jpg,ABD,No,CLOSED,pres,Can you see intraperitoneal bleeding in this CT?,freeform,no,rad:train:1077,no,True,0.5680916905403137
+1281,synpic26248.jpg,CHEST,Right,OPEN,pos,Where is/are the diaphragm elevation located?,frame,right,rad:train:1095,right,True,0.4107223451137543
+1283,synpic26248.jpg,CHEST,Right,OPEN,pos,Where is/are the diaphragm elevation located?,frame,right,rad:train:1096,right,True,0.4107223451137543
+1285,synpic41119.jpg,ABD,IVC,OPEN,pres,What is the connection of the left renal vein?,frame,ivc,rad:train:1097,yes,False,0.39886918663978577
+1287,synpic41119.jpg,ABD,IVC,OPEN,pres,What is the drainage of the left renal vein?,frame,ivc,rad:train:1098,yes,False,0.23217901587486267
+1289,synpic17848.jpg,CHEST,Chest xray,OPEN,modality,What type of image is this?,freeform,chest xray,rad:train:1100,pa,False,0.26171672344207764
+1290,synpic17848.jpg,CHEST,No,CLOSED,pres,Is there evidence of pneumothorax?,freeform,no,rad:train:1101,no,True,0.8876280784606934
+1291,synpic17848.jpg,CHEST,No,CLOSED,pres,Is/Are there pneumothorax?,frame,no,rad:train:1102,no,True,0.781689465045929
+1292,synpic17848.jpg,CHEST,No,CLOSED,pres,Is there a pneumothorax?,para,no,rad:train:1103,no,True,0.7577980756759644
+1293,synpic17848.jpg,CHEST,No,CLOSED,pres,Is/Are there pneumothorax?,frame,no,rad:train:1104,no,True,0.781689465045929
+1302,synpic35191.jpg,HEAD,yes,CLOSED,modality,Is this an mri?,freeform,yes,rad:train:1113,no,False,0.5841189622879028
+1314,synpic35191.jpg,HEAD,yes,CLOSED,pos,Are the lesions in the cerebellum?,freeform,yes,rad:train:1121,no,False,0.7588057518005371
+1315,synpic22097.jpg,CHEST,chest x Ray,OPEN,modality,What kind of image is this?,freeform,chest x ray,rad:train:1122,pa,False,0.2833614945411682
+1316,synpic22097.jpg,CHEST,chest x Ray,OPEN,modality,What modality is this?,para,chest x ray,rad:train:1123,no,False,0.1199902668595314
+1317,synpic17848.jpg,CHEST,No,CLOSED,abn,Are the findings normal?,para,no,rad:train:1124,no,True,0.8490573763847351
+1318,synpic17848.jpg,CHEST,No,CLOSED,abn,Is this image normal?,frame,no,rad:train:1125,no,True,0.8122942447662354
+1319,synpic17848.jpg,CHEST,No,CLOSED,abn,Is this a normal image?,freeform,no,rad:train:1126,no,True,0.7227044105529785
+1320,synpic17848.jpg,CHEST,No,CLOSED,abn,Is this image normal?,frame,no,rad:train:1127,no,True,0.8122942447662354
+1344,synpic26248.jpg,CHEST,Cardiac region,OPEN,pos,The air fluid level is in which location?,para,cardiac region,rad:train:1150,yes,False,0.16798774898052216
+1345,synpic26248.jpg,CHEST,Cardiac region,OPEN,pos,Where is/are the air fluid level located?,frame,cardiac region,rad:train:1151,no,False,0.4605669379234314
+1346,synpic26248.jpg,CHEST,Cardiac region,OPEN,pos,Where is there an air fluid level?,freeform,cardiac region,rad:train:1152,no,False,0.7692834138870239
+1347,synpic26248.jpg,CHEST,Cardiac region,OPEN,pos,Where is/are the air fluid level located?,frame,cardiac region,rad:train:1153,no,False,0.4605669379234314
+1367,synpic41119.jpg,ABD,Left,OPEN,pos,What side of the abdomen is the aorta on?,freeform,left,rad:train:1171,yes,False,0.40645524859428406
+1368,synpic41119.jpg,ABD,Left,OPEN,pos,Where is/are the aorta located?,frame,left,rad:train:1172,horsehoe kidney,False,0.12381451576948166
+1369,synpic41119.jpg,ABD,Left,OPEN,pos,Where is the aorta located relative to the midline?,para,left,rad:train:1173,atherosclerotic calcification,False,0.21333660185337067
+1370,synpic41119.jpg,ABD,Left,OPEN,pos,Where is/are the aorta located?,frame,left,rad:train:1174,horsehoe kidney,False,0.12381451576948166
+1371,synpic22097.jpg,CHEST,Left,OPEN,pos,Which side is abnormal?,para,left,rad:train:1175,right,False,0.14505043625831604
+1372,synpic22097.jpg,CHEST,Left,OPEN,pos,Where is/are the defect located?,frame,left,rad:train:1176,no,False,0.2673828899860382
+1373,synpic22097.jpg,CHEST,Left,OPEN,pos,Which lung has a defect?,freeform,left,rad:train:1177,no,False,0.08066745847463608
+1374,synpic22097.jpg,CHEST,Left,OPEN,pos,Where is/are the defect located?,frame,left,rad:train:1178,no,False,0.2673828899860382
+1392,synpic17848.jpg,CHEST,Respiratory 	cardia c	musculoskeletal,OPEN,organ,What organ systems can be evaluated with this image?,freeform,respiratory cardia c musculoskeletal,rad:train:1191,no,False,0.10250744223594666
+1408,synpic17848.jpg,CHEST,no,CLOSED,plane,Is this image best taken on expiration?,freeform,no,rad:train:1205,yes,False,0.4842264652252197
+1420,synpic41119.jpg,ABD,Axial,OPEN,plane,What plane is this image in?,freeform,axial,rad:train:1215,axial,True,0.8590317964553833
+1421,synpic41119.jpg,ABD,Axial,OPEN,plane,Which plane is the image shown in?,para,axial,rad:train:1216,axial,True,0.6042721271514893
+1422,synpic35191.jpg,HEAD,bilateral cerebellum,OPEN,pos,Where are the lesions located?,freeform,bilateral cerebellum,rad:train:1217,loculated,False,0.10731260478496552
+1423,synpic35191.jpg,HEAD,bilateral cerebellum,OPEN,pos,Where is/are the lesions located?,frame,bilateral cerebellum,rad:train:1218,bilateral frontal lobes,False,0.09819333255290985
+1424,synpic35191.jpg,HEAD,bilateral cerebellum,OPEN,pos,Where are the lesions located?,para,bilateral cerebellum,rad:train:1219,loculated,False,0.10731260478496552
+1425,synpic35191.jpg,HEAD,bilateral cerebellum,OPEN,pos,Where is/are the lesions located?,frame,bilateral cerebellum,rad:train:1220,bilateral frontal lobes,False,0.09819333255290985
+1426,synpic22097.jpg,CHEST,Yes,CLOSED,pres,Do you see fluid in the left lung?,para,yes,rad:train:1221,no,False,0.2934000492095947
+1427,synpic22097.jpg,CHEST,Yes,CLOSED,pres,Is/Are there fluid in the patient's left lung?,frame,yes,rad:train:1222,no,False,0.7356023192405701
+1428,synpic22097.jpg,CHEST,Yes,CLOSED,pres,Is there fluid in the left lung?,freeform,yes,rad:train:1223,no,False,0.7550197243690491
+1429,synpic22097.jpg,CHEST,Yes,CLOSED,pres,Is/Are there fluid in the patient's left lung?,frame,yes,rad:train:1224,no,False,0.7356023192405701
+1440,synpic26248.jpg,CHEST,Sternal wires,OPEN,pres,What are the hyperdense findings in the mediastinum?,freeform,sternal wires,rad:train:1235,no,False,0.11332021653652191
+1441,synpic26248.jpg,CHEST,Sternal wires,OPEN,pres,What is/are the hyperdensities near/in the mediastinum?,frame,sternal wires,rad:train:1236,yes,False,0.0780688226222992
+1442,synpic26248.jpg,CHEST,Sternal wires,OPEN,pres,What are seen as hyperdense in the mediastinum of this image?,para,sternal wires,rad:train:1237,yes,False,0.17572121322155
+1443,synpic26248.jpg,CHEST,Sternal wires,OPEN,pres,What is/are the hyperdensities near/in the mediastinum?,frame,sternal wires,rad:train:1238,yes,False,0.0780688226222992
+1457,synpic23631.jpg,HEAD,cerebellum,OPEN,pres,Brain structure shown in this image?,para,cerebellum,rad:train:1251,lateral ventricles,False,0.1358046531677246
+1458,synpic23631.jpg,HEAD,cerebellum,OPEN,pres,What is/are the brain structure  near/in the image shown ?,frame,cerebellum,rad:train:1252,lateral ventricles,False,0.18221420049667358
+1459,synpic23631.jpg,HEAD,cerebellum,OPEN,pres,What part of the brain is seen in this image?,freeform,cerebellum,rad:train:1253,lateral ventricles,False,0.1487617939710617
+1460,synpic23631.jpg,HEAD,cerebellum,OPEN,pres,What is/are the brain structure  near/in the image shown ?,frame,cerebellum,rad:train:1254,lateral ventricles,False,0.18221420049667358
+1462,synpic37605.jpg,HEAD,Right frontal lobe,OPEN,pos,What lobe of the brain is the lesion located in?,freeform,right frontal lobe,rad:train:1255,basal ganglia (caudate and putamen),False,0.09256963431835175
+1463,synpic37605.jpg,HEAD,Right frontal lobe,OPEN,pos,Where is/are the brain lesion  located?,frame,right frontal lobe,rad:train:1256,white matter,False,0.14559923112392426
+1464,synpic37605.jpg,HEAD,Right frontal lobe,OPEN,pos,Where is the brain lesion located?,para,right frontal lobe,rad:train:1257,white matter,False,0.12100756168365479
+1465,synpic37605.jpg,HEAD,Right frontal lobe,OPEN,pos,Where is/are the brain lesion  located?,frame,right frontal lobe,rad:train:1258,white matter,False,0.14559923112392426
+1488,synpic46062.jpg,HEAD,sella and suprasellar cistern,OPEN,pos,What is the location of the mass?,para,sella and suprasellar cistern,rad:train:1275,suprasellar,False,0.44109413027763367
+1489,synpic46062.jpg,HEAD,sella and suprasellar cistern,OPEN,pos,Where is/are the mass located?,frame,sella and suprasellar cistern,rad:train:1276,suprasellar,False,0.603585958480835
+1490,synpic46062.jpg,HEAD,sella and suprasellar cistern,OPEN,pos,Where is the mass located?,freeform,sella and suprasellar cistern,rad:train:1277,suprasellar,False,0.5988032221794128
+1491,synpic46062.jpg,HEAD,sella and suprasellar cistern,OPEN,pos,Where is/are the mass located?,frame,sella and suprasellar cistern,rad:train:1278,suprasellar,False,0.603585958480835
+1504,synpic46062.jpg,HEAD,Brain,OPEN,organ,What organ system is shown in the above image?,freeform,brain,rad:train:1287,brain,True,0.4453561007976532
+1505,synpic46062.jpg,HEAD,Brain,OPEN,organ,What is the organ system in this image?,para,brain,rad:train:1288,brain,True,0.5263234972953796
+1533,synpic37605.jpg,HEAD,T2 weighted,OPEN,modality,What MRI imaging sequence is shown above?,para,t2 weighted,rad:train:1310,t2 weighted,True,0.1236361712217331
+1534,synpic37605.jpg,HEAD,T2 weighted,OPEN,modality,What type of MRI is shown in the above image?,freeform,t2 weighted,rad:train:1311,t2 weighted,True,0.11223340779542923
+1538,synpic27576.jpg,ABD,Yes,CLOSED,modality,Did the patient ingest contrast prior to taking this image?,freeform,yes,rad:train:1315,yes,True,0.8491640686988831
+1539,synpic27576.jpg,ABD,Yes,CLOSED,modality,Was contrast used in this image?,para,yes,rad:train:1316,yes,True,0.3933810591697693
+1541,synpic27576.jpg,ABD,No,CLOSED,pres,Is/Are there there hemorrhage  in the patient's kidneys ?,frame,no,rad:train:1317,yes,False,0.48651260137557983
+1543,synpic27576.jpg,ABD,No,CLOSED,pres,Is/Are there there hemorrhage  in the patient's kidneys ?,frame,no,rad:train:1318,yes,False,0.48651260137557983
+1544,synpic37605.jpg,HEAD,No,CLOSED,color,Does the lesion above enhance?,freeform,no,rad:train:1319,yes,False,0.7686820030212402
+1545,synpic37605.jpg,HEAD,No,CLOSED,color,Is the lesion enchanced?,frame,no,rad:train:1320,yes,False,0.5158212184906006
+1546,synpic37605.jpg,HEAD,No,CLOSED,color,Is there enhancement of the lesion?,para,no,rad:train:1321,yes,False,0.5237452983856201
+1547,synpic37605.jpg,HEAD,No,CLOSED,color,Is the lesion enchanced?,frame,no,rad:train:1322,yes,False,0.5158212184906006
+1565,synpic23631.jpg,HEAD,yes,CLOSED,modality,Is this a noncontrast CT?,freeform,yes,rad:train:1337,yes,True,0.6241061687469482
+1587,synpic27576.jpg,ABD,Kidneys,OPEN,pres,What organ contains multiple lesions in the above image?,freeform,kidneys,rad:train:1357,left kidney,False,0.2517411410808563
+1588,synpic27576.jpg,ABD,Kidneys,OPEN,pres,What is the organ that contains multiple lesions?,frame,kidneys,rad:train:1358,left kidney,False,0.17155590653419495
+1589,synpic27576.jpg,ABD,Kidneys,OPEN,pres,Which organ has multiple lesions?,para,kidneys,rad:train:1359,left kidney,False,0.21439655125141144
+1590,synpic27576.jpg,ABD,Kidneys,OPEN,pres,What is the organ that contains multiple lesions?,frame,kidneys,rad:train:1360,left kidney,False,0.17155590653419495
+1620,synpic23631.jpg,HEAD,axial,OPEN,plane,In what plane is this image taken?,freeform,axial,rad:train:1384,axial,True,0.9580005407333374
+1653,synpic23631.jpg,HEAD,Right posteroinferior cerebellum,OPEN,pos,Where is the abnormality located?,frame,right posteroinferior cerebellum,rad:train:1408,right cerebellum,False,0.39156660437583923
+1655,synpic23631.jpg,HEAD,bleeding in the right posteroinferior cerebellum,OPEN,pres,What is abnormal  in this image?,frame,bleeding in the right posteroinferior cerebellum,rad:train:1409,lateral ventricles,False,0.1210559532046318
+1666,synpic29771.jpg,ABD,No,CLOSED,color,Is the lesion in the image enhancing?,para,no,rad:train:1420,yes,False,0.8256521821022034
+1667,synpic29771.jpg,ABD,No,CLOSED,color,Is/Are the lesion enhancing? -yes/no,frame,no,rad:train:1421,yes,False,0.9254179000854492
+1668,synpic29771.jpg,ABD,No,CLOSED,color,Is the mass contrast-enhancing?,freeform,no,rad:train:1422,yes,False,0.9353927969932556
+1669,synpic29771.jpg,ABD,No,CLOSED,color,Is/Are the lesion enhancing? -yes/no,frame,no,rad:train:1423,yes,False,0.9254179000854492
+1674,synpic46764.jpg,HEAD,No,CLOSED,size,Is the cortex atrophied?,para,no,rad:train:1428,yes,False,0.5861506462097168
+1675,synpic46764.jpg,HEAD,No,CLOSED,size,Is/Are the cortex atrophied?,frame,no,rad:train:1429,yes,False,0.590465247631073
+1676,synpic46764.jpg,HEAD,No,CLOSED,size,Is there cortical atrophy?,freeform,no,rad:train:1430,no,True,0.7655575275421143
+1677,synpic46764.jpg,HEAD,No,CLOSED,size,Is/Are the cortex atrophied?,frame,no,rad:train:1431,yes,False,0.590465247631073
+1692,synpic33429.jpg,CHEST,No,CLOSED,pres,Is there free air under the diaphragm?,freeform,no,rad:train:1441,no,True,0.8262454271316528
+1693,synpic33429.jpg,CHEST,No,CLOSED,pres,Is/Are there air in the abdomen?,frame,no,rad:train:1442,no,True,0.8042458295822144
+1694,synpic33429.jpg,CHEST,No,CLOSED,pres,Is there air in the abdominal cavity?,para,no,rad:train:1443,no,True,0.7645421028137207
+1695,synpic33429.jpg,CHEST,No,CLOSED,pres,Is/Are there air in the abdomen?,frame,no,rad:train:1444,no,True,0.8042458295822144
+1717,synpic33302.jpg,CHEST,No,CLOSED,pres,Are there any consolidations present in the lungs?,freeform,no,rad:train:1464,no,True,0.741447925567627
+1718,synpic33302.jpg,CHEST,No,CLOSED,pres,Is/Are there pulmonary consolidations?,frame,no,rad:train:1465,no,True,0.6885442733764648
+1719,synpic33302.jpg,CHEST,No,CLOSED,pres,Are there any pulmonary consolidations?,para,no,rad:train:1466,no,True,0.7093248963356018
+1720,synpic33302.jpg,CHEST,No,CLOSED,pres,Is/Are there pulmonary consolidations?,frame,no,rad:train:1467,no,True,0.6885442733764648
+1747,synpic29771.jpg,ABD,No,CLOSED,pres,Is the bowel perforated?,freeform,no,rad:train:1490,yes,False,0.8772910833358765
+1748,synpic29771.jpg,ABD,No,CLOSED,pres,Is/Are there bowel perforation?,frame,no,rad:train:1491,yes,False,0.8179267644882202
+1749,synpic29771.jpg,ABD,No,CLOSED,pres,Is there bowel perforation present?,para,no,rad:train:1492,yes,False,0.7647327184677124
+1750,synpic29771.jpg,ABD,No,CLOSED,pres,Is/Are there bowel perforation?,frame,no,rad:train:1493,yes,False,0.8179267644882202
+1751,synpic46764.jpg,HEAD,Yes,CLOSED,color,Can the white and gray matter be differentiated?,para,yes,rad:train:1494,yes,True,0.4720040559768677
+1752,synpic46764.jpg,HEAD,Yes,CLOSED,color,Is there good gray-white matter differentiation?,freeform,yes,rad:train:1495,no,False,0.5547085404396057
+1754,synpic33429.jpg,CHEST,No,CLOSED,pres,What is/are the free air near/in the thorax?,frame,no,rad:train:1496,no,True,0.7947338223457336
+1756,synpic33429.jpg,CHEST,No,CLOSED,pres,What is/are the free air near/in the thorax?,frame,no,rad:train:1497,no,True,0.7947338223457336
+1777,synpic33302.jpg,CHEST,Stomach bubble,OPEN,pres,What is the air under the left hemidiaphragm?,freeform,stomach bubble,rad:train:1516,no,False,0.5583204627037048
+1778,synpic33302.jpg,CHEST,Stomach bubble,OPEN,pres,What is the air under the patient's left hemidiaphragm?,frame,stomach bubble,rad:train:1517,no,False,0.6621369123458862
+1779,synpic33302.jpg,CHEST,Stomach bubble,OPEN,pres,What is hyperdensity under the diaphragm on the left?,para,stomach bubble,rad:train:1518,yes,False,0.261459082365036
+1780,synpic33302.jpg,CHEST,Stomach bubble,OPEN,pres,What is the air under the patient's left hemidiaphragm?,frame,stomach bubble,rad:train:1519,no,False,0.6621369123458862
+1815,synpic46764.jpg,HEAD,Left occipital lobe,OPEN,pos,Where is the lesion located?,freeform,left occipital lobe,rad:train:1549,left parietal lobe,False,0.2373122274875641
+1816,synpic46764.jpg,HEAD,Left occipital lobe,OPEN,pos,Where is the lesion located?,frame,left occipital lobe,rad:train:1550,left parietal lobe,False,0.2373122274875641
+1817,synpic46764.jpg,HEAD,Left occipital lobe,OPEN,pos,Which lobe is the lesion in?,para,left occipital lobe,rad:train:1551,ring enhancing lesion,False,0.23557396233081818
+1818,synpic46764.jpg,HEAD,Left occipital lobe,OPEN,pos,Where is the lesion located?,frame,left occipital lobe,rad:train:1552,left parietal lobe,False,0.2373122274875641
+1852,synpic29771.jpg,ABD,No,CLOSED,pres,Is/Are there skeletal joints?,frame,no,rad:train:1584,yes,False,0.8535794019699097
+1854,synpic29771.jpg,ABD,Sacroiliac joint,OPEN,pres,What are the skeletal joints in this image?,frame,sacroiliac joint,rad:train:1585,yes,False,0.3013133406639099
+1911,synpic33302.jpg,CHEST,No,CLOSED,pres,Is/Are there pneumothorax?,frame,no,rad:train:1631,no,True,0.7569601535797119
+1913,synpic33302.jpg,CHEST,No,CLOSED,pres,Is/Are there pneumothorax?,frame,no,rad:train:1632,no,True,0.7569601535797119
+1914,synpic26413.jpg,CHEST,No,CLOSED,pres,Are the clavicles fractured?,freeform,no,rad:train:1633,no,True,0.9682140946388245
+1915,synpic26413.jpg,CHEST,No,CLOSED,pres,Is/Are there clavicular fracture?,frame,no,rad:train:1634,no,True,0.9962751865386963
+1916,synpic26413.jpg,CHEST,No,CLOSED,pres,Is a clavicular fracture present?,para,no,rad:train:1635,no,True,0.996299684047699
+1917,synpic26413.jpg,CHEST,No,CLOSED,pres,Is/Are there clavicular fracture?,frame,no,rad:train:1636,no,True,0.9962751865386963
+1978,synpic32081.jpg,CHEST,Right side of the trachea,OPEN,pos,What is the location of the abnormality?,para,right side of the trachea,rad:train:1691,retrocardiac,False,0.21211060881614685
+1979,synpic32081.jpg,CHEST,Right side of the trachea,OPEN,pos,Where is/are the abnormality located?,frame,right side of the trachea,rad:train:1692,right lung,False,0.2863031327724457
+1980,synpic32081.jpg,CHEST,Right side of the trachea,OPEN,pos,Where is the abnormality?,freeform,right side of the trachea,rad:train:1693,right lung,False,0.2507079243659973
+1981,synpic32081.jpg,CHEST,Right side of the trachea,OPEN,pos,Where is/are the abnormality located?,frame,right side of the trachea,rad:train:1694,right lung,False,0.2863031327724457
+2028,synpic32081.jpg,CHEST,Yes,CLOSED,abn,Is anything wrong in the image?,para,yes,rad:train:1735,no,False,0.5247456431388855
+2029,synpic32081.jpg,CHEST,Yes,CLOSED,abn,Is this image normal?,frame,yes,rad:train:1736,no,False,0.7776460647583008
+2030,synpic32081.jpg,CHEST,Yes,CLOSED,abn,Is there an abnormality?,freeform,yes,rad:train:1737,no,False,0.20376121997833252
+2031,synpic32081.jpg,CHEST,Yes,CLOSED,abn,Is this image normal?,frame,yes,rad:train:1738,no,False,0.7776460647583008
+2036,synpic34054.jpg,ABD,No,CLOSED,pres,Is/Are there free air?,frame,no,rad:train:1742,no,True,0.7817912101745605
+2038,synpic34054.jpg,ABD,No,CLOSED,pres,Is/Are there free air?,frame,no,rad:train:1743,no,True,0.7817912101745605
+2039,synpic34054.jpg,ABD,Blind loop syndrome,OPEN,abn,What is the condition of the patient,para,blind loop syndrome,rad:train:1744,no,False,0.30942007899284363
+2040,synpic34054.jpg,ABD,Blind loop syndrome,OPEN,abn,What is abnormal in this image?,frame,blind loop syndrome,rad:train:1745,soft tissue mass in the region of the terminal ileum with mesenteric lymphadenopathy,False,0.15907543897628784
+2041,synpic34054.jpg,ABD,Blind-ending loop of bowel arising from the cecum,OPEN,abn,What abnormality is seen?,freeform,blind-ending loop of bowel arising from the cecum,rad:train:1746,right,False,0.13208162784576416
+2042,synpic34054.jpg,ABD,Blind-ending loop of bowel arising from the cecum,OPEN,abn,What is abnormal in this image?,frame,blind-ending loop of bowel arising from the cecum,rad:train:1747,soft tissue mass in the region of the terminal ileum with mesenteric lymphadenopathy,False,0.15907543897628784
+2090,synpic34054.jpg,ABD,Yes,CLOSED,pres,Is there evidence of inflammation?,freeform,yes,rad:train:1791,yes,True,0.5040076375007629
+2091,synpic34054.jpg,ABD,Yes,CLOSED,pres,Is/Are there inflammation?,frame,yes,rad:train:1792,no,False,0.5088916420936584
+2092,synpic34054.jpg,ABD,Yes,CLOSED,pres,Is any structure inflamed?,para,yes,rad:train:1793,yes,True,0.5458331108093262
+2093,synpic34054.jpg,ABD,Yes,CLOSED,pres,Is/Are there inflammation?,frame,yes,rad:train:1794,no,False,0.5088916420936584
+2122,synpic54391.jpg,HEAD,bilateral frontal lobes and body of corpus callosum,OPEN,pos,What are the locations of the hyperintensities?,para,bilateral frontal lobes and body of corpus callosum,rad:train:1820,cortical ribbon of right occipital lobe with extension into right posterior temporal lobe,False,0.34941351413726807
+2123,synpic54391.jpg,HEAD,bilateral frontal lobes and body of corpus callosum,OPEN,pos,Where is/are the hyperintensities  located?,frame,bilateral frontal lobes and body of corpus callosum,rad:train:1821,cortical ribbon of right occipital lobe with extension into right posterior temporal lobe,False,0.218178391456604
+2124,synpic54391.jpg,HEAD,bilateral frontal lobes and body of corpus callosum,OPEN,pos,Where are the hyperintensities located?,freeform,bilateral frontal lobes and body of corpus callosum,rad:train:1822,cortical ribbon of right occipital lobe with extension into right posterior temporal lobe,False,0.24136921763420105
+2125,synpic54391.jpg,HEAD,bilateral frontal lobes and body of corpus callosum,OPEN,pos,Where is/are the hyperintensities  located?,frame,bilateral frontal lobes and body of corpus callosum,rad:train:1823,cortical ribbon of right occipital lobe with extension into right posterior temporal lobe,False,0.218178391456604
+2132,synpic56344.jpg,HEAD,distal basilar artery,OPEN,other,What artery is the embolus from?,freeform,distal basilar artery,rad:train:1830,short section irregular contour,False,0.0634714886546135
+2133,synpic56344.jpg,HEAD,distal basilar artery,OPEN,pos,Where is the embolus located?,para,distal basilar artery,rad:train:1831,bilateral,False,0.07765419036149979
+2134,synpic56344.jpg,HEAD,distal basilar artery,OPEN,pos,Where is/are the embolus  located?,frame,distal basilar artery,rad:train:1832,bilateral,False,0.08534613996744156
+2136,synpic52988.jpg,CHEST,Yes,CLOSED,size,Is/Are there cardiomegaly ?,frame,yes,rad:train:1833,yes,True,0.5658881068229675
+2138,synpic52988.jpg,CHEST,Yes,CLOSED,size,Is/Are there cardiomegaly ?,frame,yes,rad:train:1834,yes,True,0.5658881068229675
+2145,synpic54391.jpg,HEAD,MRI/FLAIR,OPEN,modality,The imaging modality is...?,para,mri/flair,rad:train:1839,yes,False,0.13354884088039398
+2146,synpic54391.jpg,HEAD,MRI/FLAIR,OPEN,modality,What is the image modality?,freeform,mri/flair,rad:train:1840,mri,False,0.0698336586356163
+2162,synpic52988.jpg,CHEST,Yes,CLOSED,pres,Are patchy infiltrates depicted?,para,yes,rad:train:1854,yes,True,0.3697811961174011
+2163,synpic52988.jpg,CHEST,Yes,CLOSED,pres,Is/Are there patchy infiltrates?,frame,yes,rad:train:1855,no,False,0.5728070139884949
+2164,synpic52988.jpg,CHEST,Yes,CLOSED,pres,Are there patchy infiltrates present?,freeform,yes,rad:train:1856,no,False,0.6112784743309021
+2165,synpic52988.jpg,CHEST,Yes,CLOSED,pres,Is/Are there patchy infiltrates?,frame,yes,rad:train:1857,no,False,0.5728070139884949
+2174,synpic23008.jpg,ABD,yes,CLOSED,plane,Is this an axial plane,freeform,yes,rad:train:1864,yes,True,0.9510636925697327
+2186,synpic52248.jpg,HEAD,brain,OPEN,abn,What organs is affected in this image?,frame,brain,rad:train:1875,brain,True,0.27231499552726746
+2188,synpic52248.jpg,HEAD,"Caudate, putamen, left parietal",OPEN,abn,What is involved in this image?,frame,"caudate, putamen, left parietal",rad:train:1876,mri,False,0.11758968234062195
+2207,synpic52248.jpg,HEAD,axial,OPEN,plane,What imaging plane is depicted here?,para,axial,rad:train:1893,axial,True,0.23434069752693176
+2208,synpic52248.jpg,HEAD,axial,OPEN,plane,What is the plane?,freeform,axial,rad:train:1894,axial,True,0.8042254447937012
+2218,synpic54391.jpg,HEAD,Hemorrhage,OPEN,pres,What do the hyperintensities likely represent?,para,hemorrhage,rad:train:1904,hyperintense,False,0.1417514830827713
+2219,synpic54391.jpg,HEAD,Hemorrhage,OPEN,pres,What are the hyperintensities in the image?,frame,hemorrhage,rad:train:1905,yes,False,0.16690970957279205
+2220,synpic54391.jpg,HEAD,Hemorrhage,OPEN,pres,What are the hyperintensities signaling?,freeform,hemorrhage,rad:train:1906,yes,False,0.16480030119419098
+2221,synpic54391.jpg,HEAD,Hemorrhage,OPEN,pres,What are the hyperintensities in the image?,frame,hemorrhage,rad:train:1907,yes,False,0.16690970957279205
+2230,synpic23008.jpg,ABD,With contrast,OPEN,modality,How was this image taken?,freeform,with contrast,rad:train:1912,yes,False,0.33983173966407776
+2278,synpic56344.jpg,HEAD,"thalami, left occipital lobe, brainstem and left cerebellum",OPEN,pos,Where are the hyperlucencies located?,para,"thalami, left occipital lobe, brainstem and left cerebellum",rad:train:1952,cortical ribbon of right occipital lobe with extension into right posterior temporal lobe,False,0.11665857583284378
+2279,synpic56344.jpg,HEAD,"thalami, left occipital lobe, brainstem and left cerebellum",OPEN,pos,Where is/are the hyperlucencies  located?,frame,"thalami, left occipital lobe, brainstem and left cerebellum",rad:train:1953,cortical ribbon of right occipital lobe with extension into right posterior temporal lobe,False,0.11667545884847641
+2280,synpic56344.jpg,HEAD,"thalami, left occipital lobe, brainstem and left cerebellum",OPEN,pos,Which areas are lighting up?,freeform,"thalami, left occipital lobe, brainstem and left cerebellum",rad:train:1954,yes,False,0.1341944932937622
+2281,synpic56344.jpg,HEAD,"thalami, left occipital lobe, brainstem and left cerebellum",OPEN,pos,Where is/are the hyperlucencies  located?,frame,"thalami, left occipital lobe, brainstem and left cerebellum",rad:train:1955,cortical ribbon of right occipital lobe with extension into right posterior temporal lobe,False,0.11667545884847641
+2296,synpic52248.jpg,HEAD,MR - Flair,OPEN,modality,What imaging modality was used?,para,mr - flair,rad:train:1970,flair,False,0.12766747176647186
+2297,synpic52248.jpg,HEAD,MR - Flair,OPEN,modality,What type of image modality is this?,freeform,mr - flair,rad:train:1971,yes,False,0.19624297320842743
+2315,synpic52988.jpg,CHEST,pleural effusion,OPEN,other,Blunting of the costophrenic angles indicate what condition?,para,pleural effusion,rad:train:1986,yes,False,0.4289567172527313
+2316,synpic52988.jpg,CHEST,pleural effusion,OPEN,other,What does the blunting of the costophrenic angles indicate?,freeform,pleural effusion,rad:train:1987,no,False,0.3409295678138733
+2317,synpic23008.jpg,ABD,Hip bones,OPEN,pres,What are the two bright images on either side,freeform,hip bones,rad:train:1988,yes,False,0.48937901854515076
+2319,synpic23008.jpg,ABD,No,CLOSED,pres,Is/Are there air outside the bowel walls?,frame,no,rad:train:1989,yes,False,0.9171441793441772
+2321,synpic23008.jpg,ABD,No,CLOSED,pres,Is/Are there a pneumoperitoneum?,frame,no,rad:train:1990,yes,False,0.8323115706443787
+2324,synpic52988.jpg,CHEST,Yes,CLOSED,other,Is the ET tube properly placed?,freeform,yes,rad:train:1993,yes,True,0.7031059265136719
+2334,synpic31962.jpg,CHEST,No,CLOSED,abn,Is/Are the air under the diaphragm pathologic?,frame,no,rad:train:2001,no,True,0.7819947600364685
+2336,synpic31962.jpg,CHEST,No,CLOSED,pres,Is there free air under the patient's diaphragm?,frame,no,rad:train:2002,no,True,0.8768245577812195
+2337,synpic46062.jpg,HEAD,No,CLOSED,pres,Are the sulci visible in this image?,freeform,no,rad:train:2003,yes,False,0.362047016620636
+2338,synpic46062.jpg,HEAD,No,CLOSED,pres,Is/Are there sulci visible in this image?,frame,no,rad:train:2004,yes,False,0.504426121711731
+2340,synpic17664.jpg,CHEST,Yes,CLOSED,pres,Is the trachea midline?,freeform,yes,rad:train:2006,yes,True,0.7080119848251343
+2341,synpic17664.jpg,CHEST,Yes,CLOSED,pres,Is/Are the trachea in a normal position?,frame,yes,rad:train:2007,no,False,0.7421308159828186
+2344,synpic22967.jpg,ABD,Yes,CLOSED,modality,Was the patient given IV contrast?,freeform,yes,rad:train:2010,yes,True,0.5194949507713318
+2345,synpic22967.jpg,ABD,Yes,CLOSED,pres,Is there contrast in the patient's vasculature?,freeform,yes,rad:train:2011,yes,True,0.6624038815498352
+2346,synpic22967.jpg,ABD,Yes,CLOSED,pres,Is/Are there contrast in the patient's vasculature?,frame,yes,rad:train:2012,yes,True,0.7253092527389526
+2354,synpic54391.jpg,HEAD,yes,CLOSED,pres,Is this process bilateral?,freeform,yes,rad:train:2018,yes,True,0.2869102954864502
+2355,synpic54391.jpg,HEAD,yes,CLOSED,pres,Is/Are the hyperintensities  located near/in the right and left hemispheres?,frame,yes,rad:train:2019,yes,True,0.28197699785232544
+2356,synpic42157.jpg,ABD,Yes,CLOSED,pres,Is the sigmoid colon visualized at this axial section?,freeform,yes,rad:train:2020,yes,True,0.9658019542694092
+2359,synpic46720.jpg,HEAD,Yes,CLOSED,color,Is the abnormality hyper intense?,freeform,yes,rad:train:2023,yes,True,0.215299591422081
+2360,synpic46720.jpg,HEAD,Yes,CLOSED,color,Is/Are the lesion hyperintense?,frame,yes,rad:train:2024,yes,True,0.5081351399421692
+2361,synpic42307.jpg,HEAD,Yes,CLOSED,pres,Is there ring-enhancement?,freeform,yes,rad:train:2025,no,False,0.9203189611434937
+2362,synpic42307.jpg,HEAD,Yes,CLOSED,pres,Is/Are there a ring-enhancing lesion?,frame,yes,rad:train:2026,no,False,0.7996441125869751
+2392,synpic45162.jpg,ABD,4,OPEN,count,How many gallstones are identified?,freeform,4,rad:train:2049,yes,False,0.2998572587966919
+2393,synpic45162.jpg,ABD,4,OPEN,count,How many gallstones are present/visualized in the image?,frame,4,rad:train:2050,yes,False,0.4794127345085144
+2394,synpic60543.jpg,HEAD,acute stroke,OPEN,other,What would be the most probably diagnosis for this patient?,freeform,acute stroke,rad:train:2051,moderate edema,False,0.08018665760755539
+2402,synpic57368.jpg,HEAD,No,CLOSED,pres,Is there an brain bleed?,freeform,no,rad:train:2059,no,True,0.6227340698242188
+2403,synpic57368.jpg,HEAD,No,CLOSED,pres,Is/Are there a hematoma in the patient's brain?,frame,no,rad:train:2060,no,True,0.6974475383758545
+2404,synpic23631.jpg,HEAD,right vertebral artery sign,OPEN,pres,What is the term for the sign in this image?,freeform,right vertebral artery sign,rad:train:2061,axial,False,0.18601882457733154
+2405,synpic23631.jpg,HEAD,right vertebral artery sign,OPEN,pres,What is/are the the term for the sign  near/in the image?,frame,right vertebral artery sign,rad:train:2062,lateral ventricles,False,0.245231494307518
+2418,synpic46976.jpg,CHEST,no,CLOSED,pres,Is there pneumoperitoneum?,freeform,no,rad:train:2071,no,True,0.5960820317268372
+2419,synpic46976.jpg,CHEST,no,CLOSED,pres,Is/Are there free air in the patient's abdomen?,frame,no,rad:train:2072,no,True,0.8328737616539001
+2421,synpic34515.jpg,ABD,Yes,CLOSED,pres,Is/Are there contrast in the patient's small bowel?,frame,yes,rad:train:2073,yes,True,0.6079320907592773
+2466,synpic23008.jpg,ABD,yes,CLOSED,pres,Is/Are there pneumo intestinalis?,frame,yes,rad:train:2111,yes,True,0.9597102999687195
+2469,synpic50962.jpg,HEAD,Pons,OPEN,pres,What structures is identified in the middle of this image?,freeform,pons,rad:train:2114,brain,False,0.18160676956176758
+2470,synpic50962.jpg,HEAD,Pons,OPEN,pres,What is/are the structure near/in the middle of the brain?,frame,pons,rad:train:2115,yes,False,0.16373881697654724
+2476,synpic52248.jpg,HEAD,Yes,CLOSED,abn,Is this image abnormal?,frame,yes,rad:train:2120,yes,True,0.5376249551773071
+2480,synpic34836.jpg,HEAD,Necrotic tissue,OPEN,pres,Is there an acute bleed present?,freeform,necrotic tissue,rad:train:2123,no,False,0.6483618021011353
+2489,synpic24729.jpg,ABD,No,CLOSED,pres,Is there evidence of free peritoneal fluid?,freeform,no,rad:train:2131,no,True,0.5786535143852234
+2493,synpic27576.jpg,ABD,fat,OPEN,pres,What do the masses contain?,freeform,fat,rad:train:2135,yes,False,0.14863283932209015
+2502,synpic33302.jpg,CHEST,No,CLOSED,pres,Is there a calcification on the upper left lobe?,freeform,no,rad:train:2144,no,True,0.8042882084846497
+2503,synpic33302.jpg,CHEST,No,CLOSED,pres,Is/Are there calcification in the patient's upper left lobe?,frame,no,rad:train:2145,no,True,0.8776919841766357
+2530,synpic21604.jpg,ABD,Black,OPEN,color,What does the black area signify?,freeform,black,rad:train:2168,left kidney,False,0.0937223806977272
+2531,synpic21604.jpg,ABD,Black,OPEN,color,What is/are the color of the lungs?,frame,black,rad:train:2169,yes,False,0.4258824586868286
+2544,synpic32081.jpg,CHEST,Man,OPEN,other,What is the gender of this patient?,freeform,man,rad:train:2181,air,False,0.06017569079995155
+2548,synpic18651.jpg,CHEST,yes,CLOSED,size,Is the heart greater than 50% of the chest diameter,freeform,yes,rad:train:2183,yes,True,0.647133469581604
+2549,synpic18651.jpg,CHEST,yes,CLOSED,size,Is/Are the heart >50% of chest diameter?,frame,yes,rad:train:2184,yes,True,0.7076179385185242
+2560,synpic26248.jpg,CHEST,PA,OPEN,plane,Which orientation is the image acquired?,freeform,pa,rad:train:2193,pa,True,0.1883906126022339
+2569,synpic29771.jpg,ABD,No,CLOSED,pres,Is/Are the free air located near/in the abdomen?,frame,no,rad:train:2200,yes,False,0.6931177973747253
+2588,synpic26413.jpg,CHEST,No,CLOSED,pres,Is the stomach visualized here?,freeform,no,rad:train:2217,no,True,0.26918211579322815
+2589,synpic26413.jpg,CHEST,No,CLOSED,pres,Is/Are there stomach visualized?,frame,no,rad:train:2218,no,True,0.43124717473983765
+2595,synpic17848.jpg,CHEST,Yes,CLOSED,attrib,Is/Are the nodules well circumscribed? -yes/no,frame,yes,rad:train:2222,no,False,0.6984706521034241
+2615,synpic40096.jpg,HEAD,Chronic sinusitis vs. hemorrhage,OPEN,other,What is on the differential?,freeform,chronic sinusitis vs. hemorrhage,rad:train:2236,yes,False,0.08823759108781815
+2618,synpic46764.jpg,HEAD,Yes,CLOSED,attrib,Is the lesion ring enhancing?,freeform,yes,rad:train:2238,yes,True,0.4913393259048462
+2625,synpic34449.jpg,CHEST,Yes,CLOSED,pres,Are there rib fractures present?,freeform,yes,rad:train:2244,no,False,0.972091019153595
+2626,synpic34449.jpg,CHEST,Yes,CLOSED,pres,Is/Are the right ribs fractured?,frame,yes,rad:train:2245,no,False,0.9725033640861511
+2629,synpic30324.jpg,ABD,Yes,CLOSED,pres,Is there air-fluid levels?,freeform,yes,rad:train:2247,no,False,0.5294207334518433
+2630,synpic30324.jpg,ABD,Yes,CLOSED,pres,Is/Are there air-fluid levels in the patient's bowel?,frame,yes,rad:train:2248,yes,True,0.5723046660423279
+2635,synpic53574.jpg,HEAD,axial,OPEN,plane,In what plane is the above image?,freeform,axial,rad:train:2252,axial,True,0.5574759244918823
+2643,synpic47196.jpg,ABD,No,CLOSED,pres,Is/Are there fat stranding?,frame,no,rad:train:2259,no,True,0.7004019618034363
+2647,synpic57520.jpg,HEAD,No,CLOSED,pres,Is the skull fractured?,freeform,no,rad:train:2263,no,True,0.9787165522575378
+2648,synpic57520.jpg,HEAD,No,CLOSED,pres,Is/Are there fractures in the skull?,frame,no,rad:train:2264,no,True,0.9680012464523315
+2658,synpic43433.jpg,ABD,Yes,CLOSED,pres,Are there air fluid levels?,freeform,yes,rad:train:2271,yes,True,0.5885335206985474
+2659,synpic43433.jpg,ABD,Yes,CLOSED,pres,Is/Are there air fluid levels?,frame,yes,rad:train:2272,yes,True,0.5132061839103699
+2661,synpic16810.jpg,CHEST,No,CLOSED,pres,Is/Are there hilar adenopathy?,frame,no,rad:train:2273,yes,False,0.6175575852394104
+2672,synpic46539.jpg,CHEST,No,CLOSED,pres,Is there a fracture of the clavicle?,freeform,no,rad:train:2283,no,True,0.9882848262786865
+2673,synpic46539.jpg,CHEST,No,CLOSED,pres,Is/Are there a fracture in the patient's clavicle?,frame,no,rad:train:2284,no,True,0.9823319315910339
+2675,synpic37605.jpg,HEAD,No,CLOSED,pres,Is there mass effect from the lesion?,freeform,no,rad:train:2286,yes,False,0.7348573207855225
+2676,synpic37605.jpg,HEAD,No,CLOSED,pres,Is/Are the lesion causing mass effect? -yes/no,frame,no,rad:train:2287,yes,False,0.6834246516227722
+2684,synpic22097.jpg,CHEST,hydropneumothorax,OPEN,abn,What does this represent?,freeform,hydropneumothorax,rad:train:2294,pa,False,0.21691393852233887
+2685,synpic22097.jpg,CHEST,hydropneumothorax,OPEN,abn,What is abnormal in this image?,frame,hydropneumothorax,rad:train:2295,left lobe mass 1.5 x 1.8 cm,False,0.2059827297925949
+2686,synpic40272.jpg,CHEST,Yes,CLOSED,pres,Does the patient have a central line placed?,freeform,yes,rad:train:2296,no,False,0.6841512322425842
+2687,synpic40272.jpg,CHEST,Yes,CLOSED,pres,Is/Are there central line in the patient's heart?,frame,yes,rad:train:2297,no,False,0.6962302923202515
+2688,synpic35191.jpg,HEAD,Yes,CLOSED,color,Does the L sided lesion enhance?,freeform,yes,rad:train:2298,no,False,0.5764313340187073
+2689,synpic35191.jpg,HEAD,Yes,CLOSED,color,Is/Are the L sided lesion enhancing? -yes/no,frame,yes,rad:train:2299,no,False,0.5077081322669983
+2694,synpic41119.jpg,ABD,Yes,CLOSED,abn,Are the findings normal?,freeform,yes,rad:train:2303,yes,True,0.758309543132782
+2695,synpic41119.jpg,ABD,Yes,CLOSED,abn,Is this image normal?,frame,yes,rad:train:2304,yes,True,0.850593090057373
+2697,synpic33429.jpg,CHEST,No,CLOSED,size,Is the heart too big?,freeform,no,rad:train:2306,yes,False,0.5143652558326721
+2698,synpic33429.jpg,CHEST,No,CLOSED,size,Is/Are the heart too big?,frame,no,rad:train:2307,no,True,0.5834879279136658
+2742,synpic32962.jpg,CHEST,"Right of the midline, superior to the right hilum",OPEN,pos,Where is/are the opacity located?,frame,"right of the midline, superior to the right hilum",rad:train:2341,no,False,0.3688858151435852
+2748,synpic45557.jpg,CHEST,In the midline,OPEN,pres,Is the trachea midline?,freeform,in the midline,rad:train:2346,yes,False,0.8345996737480164
+2750,synpic19114.jpg,CHEST,No,CLOSED,abn,Are the findings normal?,freeform,no,rad:train:2348,no,True,0.7770464420318604
+2751,synpic19114.jpg,CHEST,No,CLOSED,abn,Is this image normal?,frame,no,rad:train:2349,no,True,0.7430081963539124
+2758,synpic31232.jpg,ABD,Yes,CLOSED,modality,Did this patient receive IV contrast?,para,yes,rad:train:2355,no,False,0.6171120405197144
+2759,synpic31232.jpg,ABD,Yes,CLOSED,modality,Was IV contrast given to the patient?,freeform,yes,rad:train:2356,no,False,0.5378849506378174
+2769,synpic31232.jpg,ABD,no,CLOSED,modality,Was this image taken via MRI?,freeform,no,rad:train:2366,yes,False,0.27675825357437134
+2783,synpic31232.jpg,ABD,yes,CLOSED,pres,Are the air fluid levels located in colon?,freeform,yes,rad:train:2378,yes,True,0.9461407661437988
+2789,synpic31232.jpg,ABD,Yes,CLOSED,size,Is the appendix non-enlarged?,frame,yes,rad:train:2383,yes,True,0.51121586561203
+2791,synpic31232.jpg,ABD,Yes,CLOSED,size,Is the appendix normal size?,frame,yes,rad:train:2384,no,False,0.6512762904167175
+2858,synpic24729.jpg,ABD,Normal,CLOSED,abn,Does the appendix appear normal or abnormal?,para,normal,rad:train:2443,no,False,0.5747154355049133
+2859,synpic24729.jpg,ABD,Normal,CLOSED,abn,Is there appendix normal or abnormal in appearance?,freeform,normal,rad:train:2444,no,False,0.6117766499519348
+2867,synpic42157.jpg,ABD,Oral and IV,OPEN,modality,What form of contrast did the patient receive?,para,oral and iv,rad:train:2452,no,False,0.1473090648651123
+2868,synpic42157.jpg,ABD,Oral and IV,OPEN,modality,What types of contrast did this patient have?,freeform,oral and iv,rad:train:2453,left kidney,False,0.11881577968597412
+2873,synpic31232.jpg,ABD,Axial,OPEN,plane,What cut of the body is this image?,freeform,axial,rad:train:2458,no,False,0.21509510278701782
+2882,synpic42157.jpg,ABD,Diverticuli,OPEN,pres,What is located in the sigmoid colon?,freeform,diverticuli,rad:train:2465,air fluid level,False,0.12403714656829834
+2883,synpic42157.jpg,ABD,Diverticuli,OPEN,pres,What is the findings located in the sigmoid colon?,frame,diverticuli,rad:train:2466,yes,False,0.16390398144721985
+2884,synpic42157.jpg,ABD,Diverticuli,OPEN,pres,What are the findings in the sigmoid colon?,para,diverticuli,rad:train:2467,yes,False,0.6411420106887817
+2885,synpic42157.jpg,ABD,Diverticuli,OPEN,pres,What is the findings located in the sigmoid colon?,frame,diverticuli,rad:train:2468,yes,False,0.16390398144721985
+2890,synpic24729.jpg,ABD,Axial,OPEN,plane,What type of plane is this image of?,freeform,axial,rad:train:2473,axial,True,0.8887146711349487
+2891,synpic24729.jpg,ABD,Axial,OPEN,plane,What plane was this image taken in?,para,axial,rad:train:2474,axial,True,0.8534409999847412
+2919,synpic24729.jpg,ABD,Oral and IV,OPEN,modality,What contrast was administered to this patient?,para,oral and iv,rad:train:2498,left kidney,False,0.127348393201828
+2920,synpic24729.jpg,ABD,Oral and IV,OPEN,modality,What types of contrast does this patient have?,freeform,oral and iv,rad:train:2499,left kidney,False,0.1535618007183075
+2944,synpic42157.jpg,ABD,Cystic,OPEN,attrib,What are the internal morphologic features of this mass?,para,cystic,rad:train:2519,pancreas,False,0.1437492072582245
+2945,synpic42157.jpg,ABD,Cystic,OPEN,attrib,How would you describe the internal morphologic features of this mass?,frame,cystic,rad:train:2520,pancreas,False,0.14544835686683655
+2946,synpic42157.jpg,ABD,Cystic,CLOSED,attrib,Is this a cystic or solid mass?,freeform,cystic,rad:train:2521,yes,False,0.8938159346580505
+2971,synpic27198.jpg,ABD,right lobe of the liver,OPEN,pos,The lesion is located where in this image?,para,right lobe of the liver,rad:train:2539,left kidney,False,0.43884140253067017
+2972,synpic27198.jpg,ABD,right lobe of the liver,OPEN,pos,Where are the lesions located?,frame,right lobe of the liver,rad:train:2540,left kidney,False,0.14544326066970825
+2973,synpic27198.jpg,ABD,right lobe of the liver,OPEN,pos,Where is the lesion located in this image?,freeform,right lobe of the liver,rad:train:2541,left kidney,False,0.5706720948219299
+2974,synpic27198.jpg,ABD,right lobe of the liver,OPEN,pos,Where are the lesions located?,frame,right lobe of the liver,rad:train:2542,left kidney,False,0.14544326066970825
+2994,synpic53574.jpg,HEAD,punctate,OPEN,attrib,The infarcts seen are most likely what type?,para,punctate,rad:train:2560,yes,False,0.21342995762825012
+2995,synpic53574.jpg,HEAD,punctate,OPEN,attrib,How would you describe the infarcts?,frame,punctate,rad:train:2561,bilateral,False,0.1224098801612854
+2996,synpic53574.jpg,HEAD,punctate,OPEN,attrib,What types of infarcts are these most likely?,freeform,punctate,rad:train:2562,ring enhancing lesion in the left occipital lobe,False,0.06695602834224701
+2997,synpic53574.jpg,HEAD,punctate,OPEN,attrib,How would you describe the infarcts?,frame,punctate,rad:train:2563,bilateral,False,0.1224098801612854
+2998,synpic25587.jpg,CHEST,pleural effusion,CLOSED,pres,Is this a pneumonia vs. pleural effusion?,freeform,pleural effusion,rad:train:2564,no,False,0.886445164680481
+2999,synpic25587.jpg,CHEST,pleural effusion,CLOSED,pres,Is a pneumonia or pleural effusion seen in this image?,para,pleural effusion,rad:train:2565,no,False,0.7796198129653931
+3002,synpic53574.jpg,HEAD,No,CLOSED,abn,Is/Are the sulci abnormal?,frame,no,rad:train:2567,no,True,0.7095047235488892
+3004,synpic53574.jpg,HEAD,No,CLOSED,abn,Is/Are the sulci abnormal?,frame,no,rad:train:2568,no,True,0.7095047235488892
+3005,synpic25587.jpg,CHEST,right sided pleural effusion,OPEN,abn,"On what side of the body is there pathology, and what is it?",para,right sided pleural effusion,rad:train:2569,no,False,0.3241908550262451
+3006,synpic25587.jpg,CHEST,right sided pleural effusion,OPEN,abn,What is the pathology?,para,right sided pleural effusion,rad:train:2570,no,False,0.09212789684534073
+3007,synpic25587.jpg,CHEST,right sided pleural effusion,OPEN,abn,What is the pathology in the image?,frame,right sided pleural effusion,rad:train:2571,air,False,0.09747030586004257
+3008,synpic25587.jpg,CHEST,right sided pleural effusion,OPEN,abn,What pathology is seen int his image? ,para,right sided pleural effusion,rad:train:2572,no,False,0.11311617493629456
+3009,synpic25587.jpg,CHEST,right sided pleural effusion,OPEN,abn,What is the pathology in the image?,frame,right sided pleural effusion,rad:train:2573,air,False,0.09747030586004257
+3010,synpic25587.jpg,CHEST,right sided pleural effusion,OPEN,"abn, pos",What pathology is seen int his image? What side?,freeform,right sided pleural effusion,rad:train:2574,no,False,0.08333251625299454
+3011,synpic25587.jpg,CHEST,right sided pleural effusion,OPEN,pos,On what side of the body is there pathology?,freeform,right sided pleural effusion,rad:train:2575,no,False,0.47472116351127625
+3012,synpic25587.jpg,CHEST,right sided pleural effusion,OPEN,pos,Where is the pathology?,frame,right sided pleural effusion,rad:train:2576,no,False,0.16731789708137512
+3013,synpic25587.jpg,CHEST,right sided pleural effusion,OPEN,pos,What side is the pathology?,freeform,right sided pleural effusion,rad:train:2577,no,False,0.261843204498291
+3014,synpic25587.jpg,CHEST,right sided pleural effusion,OPEN,pos,Where is the pathology?,frame,right sided pleural effusion,rad:train:2578,no,False,0.16731789708137512
+3016,synpic60543.jpg,HEAD,cavum vergae,OPEN,pres,What is incidentally found?,frame,cavum vergae,rad:train:2579,bilateral,False,0.08117236942052841
+3018,synpic60543.jpg,HEAD,cavum vergae,OPEN,pres,What is incidentally found?,frame,cavum vergae,rad:train:2580,bilateral,False,0.08117236942052841
+3031,synpic27198.jpg,ABD,calcifications,OPEN,pres,The contrast is enhancing what inside the lesion?,para,calcifications,rad:train:2590,left kidney,False,0.2612970173358917
+3032,synpic27198.jpg,ABD,calcifications,OPEN,pres,What is the enhancement in the lesion?,frame,calcifications,rad:train:2591,yes,False,0.28839123249053955
+3033,synpic27198.jpg,ABD,calcifications,OPEN,pres,What is enhanced by contrast in the lesion?,freeform,calcifications,rad:train:2592,left kidney,False,0.20313145220279694
+3034,synpic27198.jpg,ABD,calcifications,OPEN,pres,What is the enhancement in the lesion?,frame,calcifications,rad:train:2593,yes,False,0.28839123249053955
+3035,synpic27198.jpg,ABD,"5.6cm focal, predominantly hypodense",OPEN,color,Describe the density of this lesion?,freeform,"5.6cm focal, predominantly hypodense",rad:train:2594,left kidney,False,0.19666051864624023
+3036,synpic27198.jpg,ABD,"5.6cm focal, predominantly hypodense",OPEN,color,What is the density of the lesion?,para,"5.6cm focal, predominantly hypodense",rad:train:2595,one,False,0.14603061974048615
+3037,synpic27198.jpg,ABD,"5.6cm focal, predominantly hypodense",OPEN,size,Describe the size of this lesion?,para,"5.6cm focal, predominantly hypodense",rad:train:2596,left kidney,False,0.2874205708503723
+3038,synpic27198.jpg,ABD,"5.6cm focal, predominantly hypodense",OPEN,size,What is the size of the lesion?,freeform,"5.6cm focal, predominantly hypodense",rad:train:2597,left kidney,False,0.3525269329547882
+3039,synpic27198.jpg,ABD,"5.6cm focal, predominantly hypodense",OPEN,"size, color",Describe the size and density of this lesion?,freeform,"5.6cm focal, predominantly hypodense",rad:train:2598,left kidney,False,0.21712705492973328
+3040,synpic27198.jpg,ABD,"5.6cm focal, predominantly hypodense",OPEN,"size, color",What is the size and density of the lesion?,para,"5.6cm focal, predominantly hypodense",rad:train:2599,left kidney,False,0.17772869765758514
+3060,synpic25587.jpg,CHEST,No,CLOSED,pres,Is there tracheal deviation?,frame,no,rad:train:2616,no,True,0.8034310936927795
+3062,synpic25587.jpg,CHEST,No,CLOSED,pres,Is there tracheal deviation?,frame,no,rad:train:2617,no,True,0.8034310936927795
+3105,synpic676.jpg,CHEST,No,CLOSED,pres,Are the costophrenic angles blunted?,para,no,rad:train:2656,no,True,0.7446441650390625
+3106,synpic676.jpg,CHEST,No,CLOSED,pres,Is there any blunting of the costophrenic angle(s)?,freeform,no,rad:train:2657,no,True,0.8928342461585999
+3109,synpic53574.jpg,HEAD,all three vascular distributions,OPEN,pos,What is the vascular distribution of these infarcts?,freeform,all three vascular distributions,rad:train:2660,yes,False,0.32284343242645264
+3110,synpic53574.jpg,HEAD,all three vascular distributions,OPEN,pos,Where is/are the infarcts located?,frame,all three vascular distributions,rad:train:2661,bilateral,False,0.16627369821071625
+3111,synpic53574.jpg,HEAD,diffuse,OPEN,pos,Where are the infarcts located?,para,diffuse,rad:train:2662,bilateral,False,0.1928587257862091
+3112,synpic53574.jpg,HEAD,diffuse,OPEN,pos,Where is/are the infarcts located?,frame,diffuse,rad:train:2663,bilateral,False,0.16627369821071625
+3137,synpic676.jpg,CHEST,No,CLOSED,size,Is the heart enlarged?,frame,no,rad:train:2686,no,True,0.8564532995223999
+3139,synpic676.jpg,CHEST,No,CLOSED,size,Is the heart enlarged?,frame,no,rad:train:2687,no,True,0.8564532995223999
+3149,synpic60543.jpg,HEAD,hyperintensity of the left basal ganglia,OPEN,pos,The image above shows an abnormality where?,para,hyperintensity of the left basal ganglia,rad:train:2697,no,False,0.13375286757946014
+3150,synpic60543.jpg,HEAD,hyperintensity of the left basal ganglia,OPEN,pos,Where is/are the abnormality located?,frame,hyperintensity of the left basal ganglia,rad:train:2698,right convexity,False,0.12408468127250671
+3151,synpic60543.jpg,HEAD,hyperintensity of the left basal ganglia,OPEN,pos,Where is the abnormality in this image?,freeform,hyperintensity of the left basal ganglia,rad:train:2699,no,False,0.12582480907440186
+3152,synpic60543.jpg,HEAD,hyperintensity of the left basal ganglia,OPEN,pos,Where is/are the abnormality located?,frame,hyperintensity of the left basal ganglia,rad:train:2700,right convexity,False,0.12408468127250671
+3156,synpic50962.jpg,HEAD,Yes,CLOSED,pres,Is the grey/white matter border well differentiated?,freeform,yes,rad:train:2704,yes,True,0.8469593524932861
+3193,synpic34836.jpg,HEAD,necrosis,OPEN,pres,What does the brighter outer ring of the lesion represent?,freeform,necrosis,rad:train:2741,right,False,0.07286759465932846
+3194,synpic34836.jpg,HEAD,necrosis,OPEN,pres,What is indicated by the bright ring around the lesion?,para,necrosis,rad:train:2742,ring-enhancing,False,0.10332296788692474
+3199,synpic34836.jpg,HEAD,Yes,CLOSED,pres,Are any ventricles visualized on this image?,freeform,yes,rad:train:2747,yes,True,0.7674039602279663
+3200,synpic34836.jpg,HEAD,Yes,CLOSED,pres,Can you see ventricles?,para,yes,rad:train:2748,no,False,0.4262189567089081
+3201,synpic21604.jpg,ABD,YES,CLOSED,pres,Are there any other organs visualized in this image?,freeform,yes,rad:train:2749,large bowel,False,0.05369124934077263
+3202,synpic21604.jpg,ABD,The lungs,OPEN,pres,What other organs are present?,freeform,the lungs,rad:train:2750,no,False,0.19329041242599487
+3203,synpic17664.jpg,CHEST,Right lung,OPEN,pos,Which lung are more markings present in?,freeform,right lung,rad:train:2751,no,False,0.12050168961286545
+3204,synpic17664.jpg,CHEST,Right lung,OPEN,pos,Where is/are the most lung markings located?,frame,right lung,rad:train:2752,no,False,0.13999488949775696
+3205,synpic17664.jpg,CHEST,Right lung,OPEN,pos,Where are the most lung markings?,para,right lung,rad:train:2753,no,False,0.3068843185901642
+3206,synpic17664.jpg,CHEST,Right lung,OPEN,pos,Where is/are the most lung markings located?,frame,right lung,rad:train:2754,no,False,0.13999488949775696
+3223,synpic47196.jpg,ABD,Psoas muscles,OPEN,pres,What are the hypoattenuated round structures surrounding the veterbral column?,freeform,psoas muscles,rad:train:2771,intestine,False,0.10536675900220871
+3224,synpic47196.jpg,ABD,Psoas muscles,OPEN,pres,What is/are the hypointense structures near/in the vertebral column?,frame,psoas muscles,rad:train:2772,yes,False,0.10715319961309433
+3225,synpic47196.jpg,ABD,Psoas muscles,OPEN,pres,What are the structures near the vertebral column?,para,psoas muscles,rad:train:2773,pancreas,False,0.1543763130903244
+3226,synpic47196.jpg,ABD,Psoas muscles,OPEN,pres,What is/are the hypointense structures near/in the vertebral column?,frame,psoas muscles,rad:train:2774,yes,False,0.10715319961309433
+3229,synpic42307.jpg,HEAD,viral,OPEN,other,Do you favor a viral process or parasitic process or other?,freeform,viral,rad:train:2777,no,False,0.15938648581504822
+3230,synpic42307.jpg,HEAD,Parasitic,OPEN,other,Is this a viral or parasitic process?,freeform,parasitic,rad:train:2778,no,False,0.5922591686248779
+3233,synpic16810.jpg,CHEST,If the heart diameter is greater than half the diameter of the thoracic cavity.,OPEN,other,How do you determine cardiomegaly?,freeform,if the heart diameter is greater than half the diameter of the thoracic cavity.,rad:train:2781,no,False,0.4666643440723419
+3234,synpic16810.jpg,CHEST,C-T ratio,OPEN,other,How do you determine if the heart is enlarged?,freeform,c-t ratio,rad:train:2782,no,False,0.4468364417552948
+3249,synpic40096.jpg,HEAD,Yes,CLOSED,pres,Is mass effect obvious?,freeform,yes,rad:train:2797,yes,True,0.7338476181030273
+3250,synpic40096.jpg,HEAD,Yes,CLOSED,pres,Is/Are there Mass effect?,frame,yes,rad:train:2798,yes,True,0.6553745269775391
+3251,synpic40096.jpg,HEAD,Yes,CLOSED,pres,Does there seem to be a mass effect?,para,yes,rad:train:2799,yes,True,0.5922628045082092
+3252,synpic40096.jpg,HEAD,Yes,CLOSED,pres,Is/Are there Mass effect?,frame,yes,rad:train:2800,yes,True,0.6553745269775391
+3257,synpic16810.jpg,CHEST,No,CLOSED,pres,Is there a midline shift?,freeform,no,rad:train:2805,no,True,0.7114832997322083
+3258,synpic16810.jpg,CHEST,No,CLOSED,pres,Is/Are there midline shift?,frame,no,rad:train:2806,no,True,0.7494411468505859
+3259,synpic16810.jpg,CHEST,No,CLOSED,pres,Is the trachea shifted?,para,no,rad:train:2807,no,True,0.6670516729354858
+3260,synpic16810.jpg,CHEST,No,CLOSED,pres,Is/Are there midline shift?,frame,no,rad:train:2808,no,True,0.7494411468505859
+3279,synpic46539.jpg,CHEST,hydropneumothorax,OPEN,abn,what is the pathology?,freeform,hydropneumothorax,rad:train:2827,left apical pneumothorax,False,0.13733701407909393
+3280,synpic46539.jpg,CHEST,hydropneumothorax,OPEN,abn,What is abnormal in this image?,frame,hydropneumothorax,rad:train:2828,left lobe mass 1.5 x 1.8 cm,False,0.23091645538806915
+3281,synpic46539.jpg,CHEST,hydropneumothorax,OPEN,abn,What is abnormal in this image?,para,hydropneumothorax,rad:train:2829,left lobe mass 1.5 x 1.8 cm,False,0.23091645538806915
+3282,synpic46539.jpg,CHEST,hydropneumothorax,OPEN,abn,What is abnormal in this image?,frame,hydropneumothorax,rad:train:2830,left lobe mass 1.5 x 1.8 cm,False,0.23091645538806915
+3333,synpic19114.jpg,CHEST,Not sure,CLOSED,other,Would you expect pleural plaques on other pleural surfaces vs just the hemithoraces?,freeform,not sure,rad:train:2881,yes,False,0.2948765158653259
+3334,synpic19114.jpg,CHEST,Maybe,CLOSED,other,Do you expect the patient to have plaques on other pleura as well?,freeform,maybe,rad:train:2882,no,False,0.4083731472492218
+3341,synpic19114.jpg,CHEST,pleural plaques,OPEN,pres,What are the densities in both mid-lung fields?,freeform,pleural plaques,rad:train:2889,pulmonary nodules,False,0.04936537146568298
+3342,synpic19114.jpg,CHEST,pleural plaques,OPEN,pres,What is/are the densities near/in the lung fields?,frame,pleural plaques,rad:train:2890,yes,False,0.1738516092300415
+3343,synpic19114.jpg,CHEST,pleural plaques,OPEN,pres,What do the densities in the lung fields represent?,para,pleural plaques,rad:train:2891,right upper lobe,False,0.07405639439821243
+3344,synpic19114.jpg,CHEST,pleural plaques,OPEN,pres,What is/are the densities near/in the lung fields?,frame,pleural plaques,rad:train:2892,yes,False,0.1738516092300415
+3353,synpic17848.jpg,CHEST,Bilateral lungs,OPEN,pos,What lung are the pulmonary nodules in?,freeform,bilateral lungs,rad:train:2901,no,False,0.252350389957428
+3354,synpic17848.jpg,CHEST,Bilateral lungs,OPEN,pos,Where is/are the nodules located?,frame,bilateral lungs,rad:train:2902,right lung,False,0.1607714593410492
+3355,synpic17848.jpg,CHEST,Bilateral lungs,OPEN,pos,Where are the nodules located?,para,bilateral lungs,rad:train:2903,right lung,False,0.23306281864643097
+3356,synpic17848.jpg,CHEST,Bilateral lungs,OPEN,pos,Where is/are the nodules located?,frame,bilateral lungs,rad:train:2904,right lung,False,0.1607714593410492
+3361,synpic19114.jpg,CHEST,No,CLOSED,abn,Are there any abnormalities with the shape of the aortic arch?,freeform,no,rad:train:2909,it is enlarged with prominence of the aortic knob,False,0.4003793001174927
+3362,synpic19114.jpg,CHEST,No,CLOSED,abn,Is/Are the aortic arch normal?,frame,no,rad:train:2910,no,True,0.8471227884292603
+3363,synpic19114.jpg,CHEST,No,CLOSED,abn,Is the aortic arch shape abnormal?,para,no,rad:train:2911,no,True,0.6693341135978699
+3364,synpic19114.jpg,CHEST,No,CLOSED,abn,Is/Are the aortic arch normal?,frame,no,rad:train:2912,no,True,0.8471227884292603
+3365,synpic35191.jpg,HEAD,More acute means more inflammation-leading to enhancement?,OPEN,other,Why does less enhancement mean less acute?,freeform,more acute means more inflammation-leading to enhancement?,rad:train:2913,no,False,0.5982179641723633
+3366,synpic35191.jpg,HEAD,Less enhancement,OPEN,other,What makes a lesion less acute?,freeform,less enhancement,rad:train:2914,no,False,0.13471005856990814
+3371,synpic35191.jpg,HEAD,Maybe,CLOSED,other,Is this an infectious process?,freeform,maybe,rad:train:2919,no,False,0.753934383392334
+3372,synpic35191.jpg,HEAD,Yes,CLOSED,other,Does this represent infectious process?,freeform,yes,rad:train:2920,no,False,0.41377100348472595
+3390,synpic23631.jpg,HEAD,No,CLOSED,pres,Is there any bleeding in this patient's brain?,freeform,no,rad:train:2938,no,True,0.590695321559906
+3391,synpic23631.jpg,HEAD,No,CLOSED,pres,Is/Are the there bleeding  located near/in the patient's brain ?,frame,no,rad:train:2939,no,True,0.5660485625267029
+3392,synpic23631.jpg,HEAD,No,CLOSED,pres,Is there bleeding present in this patient's brain?,para,no,rad:train:2940,no,True,0.45517709851264954
+3393,synpic23631.jpg,HEAD,No,CLOSED,pres,Is/Are the there bleeding  located near/in the patient's brain ?,frame,no,rad:train:2941,no,True,0.5660485625267029
+3437,synpic26413.jpg,CHEST,Exterior,CLOSED,pos,Are the lines seen on the exterior or interior of the patient?,freeform,exterior,rad:train:2985,no,False,0.08116849511861801
+3438,synpic26413.jpg,CHEST,Outside,CLOSED,pos,Are the lines in the image inside or outside of the patient?,para,outside,rad:train:2986,no,False,0.3939169645309448
+3439,synpic26413.jpg,CHEST,"blunting of the costophrenic angle, loss of the right hemidiaphragm and right heart border",OPEN,other,What indicates there is a consolidation in the right lung?,freeform,"blunting of the costophrenic angle, loss of the right hemidiaphragm and right heart border",rad:train:2987,no,False,0.3677522838115692
+3440,synpic26413.jpg,CHEST,"blunting of the costophrenic angle, loss of the right hemidiaphragm and right heart border",OPEN,other,What is the observed sign of pulmonary consolidation on the right side?,para,"blunting of the costophrenic angle, loss of the right hemidiaphragm and right heart border",rad:train:2988,no,False,0.1254579722881317
+3445,synpic32081.jpg,CHEST,Right paratracheal mass lesion,OPEN,abn,What is the abnormality?,freeform,right paratracheal mass lesion,rad:train:2993,right lung,False,0.2557474672794342
+3446,synpic32081.jpg,CHEST,Right paratracheal mass lesion,OPEN,abn,What is abnormal in this image?,frame,right paratracheal mass lesion,rad:train:2994,left lobe mass 1.5 x 1.8 cm,False,0.23717908561229706
+3447,synpic32081.jpg,CHEST,Right paratracheal mass lesion,OPEN,abn,What is wrong in this image?,para,right paratracheal mass lesion,rad:train:2995,no,False,0.1443375200033188
+3448,synpic32081.jpg,CHEST,Right paratracheal mass lesion,OPEN,abn,What is abnormal in this image?,frame,right paratracheal mass lesion,rad:train:2996,left lobe mass 1.5 x 1.8 cm,False,0.23717908561229706
+3455,synpic23008.jpg,ABD,No,CLOSED,pres,Is there fat stranding?,freeform,no,rad:train:3003,yes,False,0.68537837266922
+3456,synpic23008.jpg,ABD,No,CLOSED,pres,Is/Are there fat stranding?,frame,no,rad:train:3004,yes,False,0.7292542457580566
+3457,synpic23008.jpg,ABD,No,CLOSED,prse,Is fat stranding present?,para,no,rad:train:3005,yes,False,0.5475160479545593
+3458,synpic23008.jpg,ABD,No,CLOSED,prse,Is/Are there fat stranding?,frame,no,rad:train:3006,yes,False,0.7292542457580566
+3474,synpic56344.jpg,HEAD,Infarcts,OPEN,other,What does the hyperlucency indicate?,freeform,infarcts,rad:train:3022,yes,False,0.2878130078315735
+3475,synpic56344.jpg,HEAD,embolus,OPEN,other,What pathology does the hyperlucency represent?,para,embolus,rad:train:3023,ring enhancing lesion in the left occipital lobe,False,0.059778518974781036
+3476,synpic23008.jpg,ABD,No,CLOSED,size,Is the bowel distended?,freeform,no,rad:train:3024,yes,False,0.7339927554130554
+3477,synpic23008.jpg,ABD,No,CLOSED,size,Is/Are there bowel distension?,frame,no,rad:train:3025,yes,False,0.7505703568458557
+3478,synpic23008.jpg,ABD,No,CLOSED,size,Is bowel distension present?,para,no,rad:train:3026,yes,False,0.570206880569458
+3479,synpic23008.jpg,ABD,No,CLOSED,size,Is/Are there bowel distension?,frame,no,rad:train:3027,yes,False,0.7505703568458557
+3514,synpic31232.jpg,ABD,Nucleus Pulposus,OPEN,pres,What is the hypodensity located inside the vertebrae?,freeform,nucleus pulposus,rad:train:3062,psoas major muscle,False,0.11791756749153137
+3515,synpic31232.jpg,ABD,Nucleus Pulposus,OPEN,pres,What is the hypo-dense area seen in the vertebrae?,para,nucleus pulposus,rad:train:3063,no,False,0.13803896307945251

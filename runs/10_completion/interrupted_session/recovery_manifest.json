@@ -1,0 +1,49 @@
+{
+  "source": "/Users/ammarkhalil/Downloads/10-vqarad-transfer-and-completion-2.ipynb",
+  "sha256": "d5777707d798b8b5d7d7f43dd835ac3cb697ab5966cc3d9ca3b5beb3f18b46c8",
+  "stages": {
+    "audit": "export logged; file not recovered",
+    "features": "export logged; file not recovered",
+    "transfer": "export logged; file not recovered",
+    "benchmarks": "export logged; file not recovered",
+    "diagnostics": "export logged; file not recovered",
+    "grid": "export logged; file not recovered",
+    "domain": "export logged; file not recovered",
+    "slake_cv": "export logged; file not recovered",
+    "rad_cv": "export logged; file not recovered",
+    "online": "started"
+  },
+  "tables": [
+    {
+      "stage": "transfer",
+      "rows": 18,
+      "file": "transfer_displayed_table.csv"
+    },
+    {
+      "stage": "benchmarks",
+      "rows": 20,
+      "file": "benchmarks_displayed_table.csv"
+    },
+    {
+      "stage": "grid",
+      "rows": 8,
+      "file": "grid_displayed_table.csv"
+    },
+    {
+      "stage": "domain",
+      "rows": 12,
+      "file": "domain_displayed_table.csv"
+    },
+    {
+      "stage": "slake_cv",
+      "rows": 20,
+      "file": "slake_cv_displayed_table.csv"
+    },
+    {
+      "stage": "rad_cv",
+      "rows": 20,
+      "file": "rad_cv_displayed_table.csv"
+    }
+  ],
+  "limitation": "Only rendered notebook output recovered. Printed head(20) tables are incomplete for benchmarks/CV. No trained weights, full prediction tables, full histories or ZIP recovered; no independent metric verification possible."
+}

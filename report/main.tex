@@ -1,0 +1,140 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,tabularx,hyperref}
+
+\setlength{\emergencystretch}{2em}
+\hypersetup{colorlinks=true,urlcolor=blue,citecolor=blue,linkcolor=blue}
+\title{Better Alignment Does Not Guarantee Better Answers:\\Sparse Mask Supervision for Medical Visual Question Answering}
+\author{Muhammad Ammar\\Student ID: a3188874\\Computer Vision and Multimodal Learning}
+\date{November 2026}
+\makeatletter
+\@namedef{ver@epstopdf-base.sty}{9999/01/01}
+\makeatother
+\begin{document}
+\maketitle
+\begin{abstract}
+Medical visual question answering requires combining images with questions, but answer accuracy alone does not establish anatomically meaningful attention. We investigate sparse organ-mask supervision for a custom question-guided attention head over frozen CLIP features on the English SLAKE dataset. A mask audit yields only 71 provisionally reviewed training examples suitable for direct supervision. In the original frozen test evaluation, mask supervision increases accuracy from 74.36\% to 74.93\%, with an image-cluster bootstrap interval for the difference spanning zero. An exploratory five-seed follow-up gives 75.51\% versus 75.93\% accuracy (paired signed-rank $p=0.375$), while mean attention--mask IoU increases from 0.0708 to 0.3692 on 11 eligible test questions; random top-40 patch selection has expected IoU 0.0728. However, a uniform-pooling control trained from the start achieves 78.02\% mean accuracy. Replacing supervised attention with uniform weights after training reduces accuracy, demonstrating sensitivity to that intervention rather than anatomical faithfulness. These findings separate spatial alignment, answer performance and intervention sensitivity, and favour cautious interpretation of attention as an explanation.
+\end{abstract}
+
+\section{Introduction}
+A radiology image may support several questions about modality, anatomy or position. A useful medical visual question answering (Med-VQA) system must therefore condition its answer on both inputs. Nevertheless, linguistic regularities can support good answers without adequate visual evidence. Conversely, a visually plausible attention map does not establish that the highlighted region caused an answer.
+
+This project asks whether anatomical masks can improve question-guided attention and answer prediction in a small-data setting. The contribution is an audited, reproducible experiment using existing masks, a custom PyTorch attention head, matched supervised and unsupervised arms, and controls that distinguish training with uniform pooling from replacing attention after training. We do not claim that supervised attention is a new general technique or that this is the first medical application.
+
+\section{Related work and research question}
+CLIP learns transferable visual representations using image--text supervision at scale \cite{clip}. Its pretrained encoders make inexpensive downstream experimentation possible, but general-domain pretraining does not guarantee medical understanding. PubMedCLIP adapts CLIP to medical image--text material and evaluates medical VQA \cite{pubmedclip}. This motivates domain-specific representations, but the present implementation uses original OpenAI CLIP, not PubMedCLIP.
+
+SLAKE provides bilingual questions, semantic labels and medical knowledge resources \cite{slake}. These annotations permit more structured evaluation than overall answer accuracy alone. Our use of its masks requires additional technical and question-level filtering: an available annotation is not automatically an appropriate attention target.
+
+More recent biomedical assistants such as LLaVA-Med extend image--language modelling toward instruction-following and conversational outputs \cite{llava}. Such systems represent a broader direction than our fixed-vocabulary classifier. They require different training resources and evaluation assumptions; their published scores are not inserted into our experimental tables. This paper does not establish a current state-of-the-art ranking.
+
+The specific empirical gap addressed here is whether a small, conservatively selected mask subset improves a frozen-encoder model, and whether any improvement survives a matched uniform-pooling control. This is a bounded course-project contribution rather than a claim of new field-wide methodology.
+
+\section{Dataset and mask audit}
+We use the official English SLAKE splits: 4,919 training questions over 450 images, 1,053 validation questions over 96 images, and 1,061 test questions over 96 images. Test image paths do not overlap development paths. This check does not establish patient independence or exclude duplicated image content. Questions include visual and knowledge-related categories; not every answer necessarily requires local anatomical evidence.
+
+Answers are lowercased with whitespace collapsed. The training vocabulary contains 220 answer classes. Two test questions have answers outside this vocabulary and are counted as incorrect. Open/closed labels follow the dataset; closed questions are not assumed to be exclusively binary. Training distributions are reported in Table~\ref{tab:data}.
+\input{dataset_table.tex}
+\input{distribution_plot.tex}
+
+The initial expectation of broad mask coverage did not hold. Among 450 training images, the repaired decoder accepts 284 nonempty masks and 44 empty masks; 122 colour images/annotations are excluded as unsupported class-ID grids. RGB channels must agree; RGBA additionally requires opaque alpha. Unknown labels and image--mask size mismatches are rejected.
+
+Question filtering requires a direct reference to one supported organ, with supported category and answer-type constraints. Relational, negated and presence questions are excluded. Review reduces 76 initial candidates to 71 provisional examples, including 56 liver examples. This is only 1.44\% of training questions. Review is technical and visual quality control, not expert clinical validation. The unchanged automatic rules yield nine validation and eleven test targets; the latter comprise eight liver, two kidney and one stomach question. No answer text selects a target.
+
+\section{Method}
+\subsection{Frozen features and custom fusion}
+Images are resized directly to $224\times224$ using bilinear interpolation and CLIP normalisation without cropping. The aspect ratio may therefore change. CLIP ViT-B/16 produces 196 contextual patch vectors of dimension 768 after removing the class token. These are cached in float16. The pooled projected question vector has dimension 512 and is L2-normalised. All encoder parameters remain frozen.
+
+Let $P\in\mathbb R^{196\times768}$ denote patch features and $q\in\mathbb R^{512}$ the question vector. With learned projections and layer normalisation (LN),
+\begin{align}
+ Q&=W_Q\operatorname{LN}(q)+b_Q,&K&=W_K\operatorname{LN}(P)+b_K,\\
+ V&=W_V\operatorname{LN}(P)+b_V,&A&=\operatorname{softmax}(QK^\top/\sqrt{128}),\\
+ c&=AV,&z&=\operatorname{MLP}([\operatorname{LN}(c);\operatorname{LN}(q)]).
+\end{align}
+The MLP has a 256-unit hidden layer, ReLU, dropout 0.2 and 220 outputs. The custom head has 485,980 trainable parameters. It is a single pooled-question query, not the proposed token-wise bidirectional fusion. CLIP patches already mix information globally, so their spatial indices do not isolate independent image crops.
+
+\subsection{Sparse alignment objective}
+A binary organ mask is resized to $224\times224$ using nearest-neighbour interpolation. Average pooling over $16\times16$ blocks gives coverage $g_j$; the target is $M_j=g_j/\sum_k g_k$. For batch $B$ and eligible subset $E_B$,
+\begin{equation}
+\mathcal L=\frac1{|B|}\sum_{i\in B}\operatorname{CE}(z_i,y_i)+\lambda\frac1{|E_B|}\sum_{i\in E_B}\operatorname{KL}(M_i\Vert A_i).
+\end{equation}
+The alignment term is zero for empty eligible subsets. It is averaged over eligible rows, not all batch rows. Every question contributes answer loss; there is no oversampling. We compare $\lambda=0$ and $0.1$. KL is the training objective and diagnostic; IoU is the main reported localisation measure. Inference requires only the image and question.
+
+\section{Experimental design}
+\subsection{Benchmarks and rationale}
+The mean-word-embedding question-only model measures linguistic priors with a small learned representation. Frozen CLIP question-only classification tests a stronger textual representation. CLIP image--question concatenation tests simple multimodal fusion. The image-only mean-patch head tests prediction without knowing the question. Uniform attention trained from the start tests whether adaptive weighting improves over equal patch pooling while retaining the question pathway. Finally, the $\lambda=0$ model isolates mask supervision within the custom attention architecture.
+
+Historical concatenation uses CLIP centre-crop preprocessing, whereas attention and later controls use full-frame resizing. Their difference cannot be attributed solely to fusion architecture. The trained-uniform head retains the value projection and classifier, freezing unused query/key layers. The image-only head has fewer parameters and does not consume question features. These are implemented controls, not reproductions of MEVF or PubMedCLIP.
+
+\subsection{Training and chronology}
+Heads use AdamW with learning rate $10^{-3}$, weight decay $0.01$, batch size 32, gradient clipping at norm 1 and 30 epochs. The earliest checkpoint attaining maximum validation answer accuracy is retained. The two lambda arms share initial weights, training order and budget. All 71 eligible examples are encountered every epoch.
+
+The original comparison uses seed 42. Both validation-selected heads were frozen before notebook 07 evaluated test data. Notebook 08 was designed \emph{after those test results were inspected}: its seeds 42--46 and additional controls are exploratory follow-up experiments, not an independent untouched-test confirmation. All seeds are reported, and test scores do not select checkpoints. Five seeds on the official split are not five-fold cross-validation.
+
+\subsection{Metrics and statistical analysis}
+Accuracy is normalised exact-match classification accuracy. Macro-F1 averages over the union of true and predicted labels, including unsupported true answers. Open/closed and category metrics are retained in output tables. Localisation IoU compares the top 40 of 196 attention patches with any-positive target coverage. The fixed selection size can penalise small organs.
+
+For a target occupying $m$ patches, chance selects 40 distinct patches uniformly. If $X\sim\operatorname{Hypergeom}(196,m,40)$, expected IoU is $\mathbb E[X/(40+m-X)]$, evaluated exactly for each target and averaged. This is not the ratio of expected intersection and union. Uniform attention itself has tied weights, so arbitrary tie-breaking is not a chance estimate.
+
+The original accuracy comparison uses 5,000 image-cluster bootstrap resamples and 10,000 paired image-level sign flips. Questions from an image stay together. The follow-up applies an exact signed-rank sign-enumeration test to integer correct-count differences across five paired seeds, dropping zeros and averaging tied ranks. Its smallest attainable two-sided $p$ with five nonzero pairs is 0.0625. Seed SD describes training variability on one dataset, not patient sampling uncertainty.
+
+\section{Results}
+\subsection{Development benchmarks}
+\begin{table}[ht]\centering
+\begin{tabular}{lrr}\toprule Method & Validation accuracy (\%) & Macro-F1\\\midrule
+Mean-word question-only&54.89&0.3213\\
+CLIP question-only&56.22&0.3029\\
+CLIP concatenation&71.79&0.4484\\
+Attention, $\lambda=0$&78.06&0.4658\\
+Attention, $\lambda=0.1$&78.44&0.5042\\\bottomrule
+\end{tabular}\caption{Single-seed validation-selected development scores. Original question-only and concatenation checkpoints are unavailable, so their test scores are not reported.}\end{table}
+The matched CLIP text-only versus concatenation comparison improves by 15.57 percentage points. Earlier wrong-image assignments reduce concatenation accuracy to a mean 41.84\% across five assignments, indicating sensitivity to image correspondence without proving anatomical grounding.
+
+\subsection{Original frozen test evaluation}
+Without mask supervision, 789/1,061 answers are correct (74.36\%); with supervision, 795 are correct (74.93\%). The latter fixes 85 errors but introduces 79. The gain is 0.57 percentage points, with a 95\% image-cluster bootstrap interval of $[-1.72,2.82]$ points and randomisation $p=0.691$. A reliable accuracy gain is not established; this is not an equivalence result. Open accuracy changes from 72.87\% to 74.11\%, closed accuracy from 76.68\% to 76.20\%, and macro-F1 from 0.4109 to 0.4306.
+
+\subsection{Exploratory repeated-seed controls}
+\begin{table}[ht]\centering
+\begin{tabular}{lrr}\toprule Method & Test accuracy (\%) & Mean macro-F1\\\midrule
+Image-only & $18.59\pm0.63$ &0.0092\\
+Attention, $\lambda=0$&$75.51\pm1.35$&0.4241\\
+Attention, $\lambda=0.1$&$75.93\pm0.88$&0.4294\\
+Uniform trained&$78.02\pm0.62$&0.4518\\
+Uniform inference replacement&$71.10\pm1.65$&0.3590\\\bottomrule
+\end{tabular}\caption{Mean $\pm$ sample SD over five seeds on the same test set. Replacement uses the supervised head without retraining.}\label{tab:results}\end{table}
+Paired correct-count differences are $[6,7,5,-7,11]$, a mean gain of 0.415 percentage points. The signed-rank statistic is 3.5 with two-sided $p=0.375$. Uniform training gives the highest mean accuracy, exceeding supervised attention by 2.09 points. No confirmatory superiority test is claimed for this post-test control comparison.
+
+\subsection{Alignment and intervention}
+Across seeds, attention IoU is $0.07080\pm0.04788$ without supervision and $0.36924\pm0.00905$ with supervision, compared with exact chance 0.07277. Supervision improves mean IoU in each seed on the same eleven questions. These are not 55 independent localisation cases.
+
+Replacing supervised weights by uniform weights at inference lowers accuracy in every seed, by 4.83 points on average. The original frozen seed-42 model drops from 74.93\% to 72.29\%. This is compatible with the stronger uniform-trained control: training can adapt downstream parameters to uniform pooling, whereas replacement disrupts an existing computation.
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{figures/attention.png}
+\caption{First automatically eligible test example in original row order, not selected for favourable performance. Left to right: image, mask-derived target, unsupervised attention and supervised attention. Both heads predict ``left''. Shared attention colour scaling shows changed weighting despite the same answer. Target association is not expert-validated.}\end{figure}
+
+\section{Implementation, complexity and reproducibility}
+The custom attention, classifier and mask objective are implemented explicitly in PyTorch; pretrained CLIP is external and is not trained from scratch. For batch size $B$, patch count $N$, patch dimension $D$ and head dimension $H$, patch key/value projections cost $O(BNDH)$; scoring and pooling cost $O(BNH)$. Cached patch storage costs $O(IND)$ for $I$ unique images, rather than one copy per question. This excludes the pretrained encoder's own computation and the classifier cost. Frozen features enable repeated short head-training runs but prevent task-specific encoder adaptation.
+
+On Tesla T4, the original head training takes approximately 71 seconds per arm. The twenty follow-up runs total 1,332 seconds (22.2 minutes), excluding setup and feature extraction. Original test extraction takes 9.03 seconds and reports peak allocated CUDA memory of 690,335,232 bytes; this is framework allocation, not total device usage. Single ordered inference timings are not controlled speed benchmarks.
+
+The runs use PyTorch 2.11.0+cu130 and Transformers 4.57.1. The dataset and encoder revisions are pinned, and model/data hashes are exported. Checkpoints load with \texttt{weights\_only=True}. Dependency conflicts involving preinstalled Gradio/Diffusers were logged despite successful execution and should not be represented as a clean environment. Runtime checks validate masks, finite attention, checkpoint identities and prediction counts. Archived independent checks reproduce all follow-up prediction metrics, selection epochs, initial-weight matches and localisation records.
+
+\section{Discussion and limitations}
+The main distinction is between alignment and task performance. Mask supervision successfully optimises the measured spatial behaviour, but this does not establish improved answers. Uniform training's stronger mean accuracy argues against claiming that adaptive question-guided weighting is necessary in this frozen-feature setup. Low image-only performance is also unsurprising: without the question, the model cannot know which of several image attributes to name. It does not imply that images are useless in multimodal prediction.
+
+The supervision subset is small, liver-heavy and provisionally reviewed. Localisation targets are automatic and do not cover broad pathology or clinical reasoning. Contextual CLIP tokens mix global evidence, weakening a direct causal interpretation of attention positions. The intervention tests computational sensitivity, not a medically faithful explanation. The follow-up was designed after test inspection, and five seeds do not address patient-level sampling or transfer robustness.
+
+Softmax probabilities are not calibrated clinical confidence. The system returns one of 220 learned strings, not unrestricted answers or explanations. No clinical safety, diagnostic utility or external-site generalisation is established. Original baseline weights are missing, limiting test comparisons and reproducibility for those historical models.
+
+\section{Changes from the proposal}
+The proposal described a broader two-dataset system. The completed study uses SLAKE only, original frozen CLIP, a pooled-question single-query head and one answer classifier. VQA-RAD transfer, PubMedCLIP initialisation, BERT-base question classification, token-level bidirectional attention, routing/category loss, encoder unfreezing, MEVF/PubMedCLIP implementations, the wider hyperparameter grid and five-fold CV were not completed. Five seeds on fixed splits do not substitute for the proposed CV design. Proposed calibration plots, closed-answer confusion matrices, IoU--correctness correlation and an interactive typed-question demo remain outside this report. The proposal's broad claims about unused masks and first-of-kind novelty are not adopted without evidence.
+
+\section{Conclusion}
+Sparse anatomical supervision substantially improves measured attention--mask alignment in a restricted SLAKE subset, but does not demonstrate a reliable answer-accuracy advantage. A matched uniform-pooling model trained from the start achieves the strongest follow-up mean accuracy. Attention intervention reveals sensitivity without establishing anatomical faithfulness. The defensible contribution is a transparent experimental account of these differences, including negative evidence, scope reductions and reproducibility limitations.
+
+\begin{thebibliography}{9}
+\bibitem{clip} A. Radford et al. Learning Transferable Visual Models From Natural Language Supervision. ICML, 2021. \url{https://proceedings.mlr.press/v139/radford21a.html}.
+\bibitem{slake} B. Liu et al. SLAKE: A Semantically-Labeled Knowledge-Enhanced Dataset for Medical Visual Question Answering. ISBI, 2021. \url{https://arxiv.org/abs/2102.09542}.
+\bibitem{pubmedclip} S. Eslami, C. Meinel and G. de Melo. PubMedCLIP: How Much Does CLIP Benefit Visual Question Answering in the Medical Domain? Findings of EACL, pp. 1181--1193, 2023. \url{https://aclanthology.org/2023.findings-eacl.88/}.
+\bibitem{llava} C. Li et al. LLaVA-Med: Training a Large Language-and-Vision Assistant for Biomedicine in One Day. NeurIPS Datasets and Benchmarks, 2023. \url{https://arxiv.org/abs/2306.00890}.
+\end{thebibliography}
+\end{document}

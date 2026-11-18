@@ -1,0 +1,20 @@
+{
+  "slake": {
+    "train_questions": 4919,
+    "test_questions": 1061,
+    "train_images": 450,
+    "test_images": 96,
+    "shared_image_paths": 0,
+    "exact_question_answer_overlaps": 0
+  },
+  "rad": {
+    "train_questions": 3064,
+    "test_questions": 451,
+    "train_images": 314,
+    "test_images": 203,
+    "shared_image_paths": 203,
+    "exact_question_answer_overlaps": 14
+  },
+  "exact_rgb_source_train_rad_test_overlap": 0,
+  "interpretation": "RAD official split shares images; held-out questions, NOT unseen-image generalisation. Pixel hash checks do not establish patient independence. Do not silently change the official split."
+}

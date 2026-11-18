@@ -1,0 +1,923 @@
+{
+  "dataset_revision": "a9083ce6c34ac3ffb17671a605962924d8a8f9e9",
+  "scope": "training only",
+  "review_level": "provisional visual and semantic QC; not clinical ground-truth validation",
+  "rows": [
+    {
+      "train_row": 6,
+      "img_name": "xmlab1/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "hold_annotation_extent",
+      "approved": false,
+      "review_notes": "Small isolated labelled region; extent as whole-organ guidance unresolved.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 71,
+      "img_name": "xmlab11/source.jpg",
+      "question": "Where is the spleen?",
+      "target_ids": [
+        230
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 599,
+      "img_name": "xmlab19/source.jpg",
+      "question": "What is the organ on the left of the right kidney?",
+      "target_ids": [
+        155
+      ],
+      "review_status": "exclude_relational",
+      "approved": false,
+      "review_notes": "Named kidney is a reference landmark, not the sole queried region.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 704,
+      "img_name": "xmlab201/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 718,
+      "img_name": "xmlab202/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 730,
+      "img_name": "xmlab203/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 743,
+      "img_name": "xmlab204/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 784,
+      "img_name": "xmlab209/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 800,
+      "img_name": "xmlab210/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 815,
+      "img_name": "xmlab211/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 836,
+      "img_name": "xmlab212/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 852,
+      "img_name": "xmlab214/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 867,
+      "img_name": "xmlab215/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 881,
+      "img_name": "xmlab216/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 895,
+      "img_name": "xmlab217/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 911,
+      "img_name": "xmlab218/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 938,
+      "img_name": "xmlab221/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 952,
+      "img_name": "xmlab222/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 966,
+      "img_name": "xmlab223/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 976,
+      "img_name": "xmlab225/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 994,
+      "img_name": "xmlab226/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1009,
+      "img_name": "xmlab227/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1035,
+      "img_name": "xmlab230/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1074,
+      "img_name": "xmlab233/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1093,
+      "img_name": "xmlab236/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1148,
+      "img_name": "xmlab241/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1161,
+      "img_name": "xmlab242/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1175,
+      "img_name": "xmlab243/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1203,
+      "img_name": "xmlab246/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1233,
+      "img_name": "xmlab248/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1249,
+      "img_name": "xmlab249/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1264,
+      "img_name": "xmlab251/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1286,
+      "img_name": "xmlab254/source.jpg",
+      "question": "Which is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1330,
+      "img_name": "xmlab259/source.jpg",
+      "question": "Which is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1353,
+      "img_name": "xmlab260/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1388,
+      "img_name": "xmlab262/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1451,
+      "img_name": "xmlab268/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1465,
+      "img_name": "xmlab27/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1478,
+      "img_name": "xmlab271/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1521,
+      "img_name": "xmlab275/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1567,
+      "img_name": "xmlab278/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1599,
+      "img_name": "xmlab28/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1618,
+      "img_name": "xmlab280/source.jpg",
+      "question": "Which is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1690,
+      "img_name": "xmlab286/source.jpg",
+      "question": "Which is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1709,
+      "img_name": "xmlab288/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1740,
+      "img_name": "xmlab29/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1865,
+      "img_name": "xmlab30/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 1963,
+      "img_name": "xmlab31/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 2079,
+      "img_name": "xmlab32/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 2400,
+      "img_name": "xmlab35/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 2487,
+      "img_name": "xmlab36/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 2589,
+      "img_name": "xmlab37/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 2688,
+      "img_name": "xmlab38/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 2920,
+      "img_name": "xmlab40/source.jpg",
+      "question": "Where is the liver?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 3905,
+      "img_name": "xmlab539/source.jpg",
+      "question": "Which is the kidney in this image?",
+      "target_ids": [
+        135,
+        155
+      ],
+      "review_status": "hold_annotation_extent",
+      "approved": false,
+      "review_notes": "Generic kidney question but selected mask covers only one of the visible paired regions; completeness unresolved.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 3937,
+      "img_name": "xmlab542/source.jpg",
+      "question": "Where is the spleen in this image?",
+      "target_ids": [
+        230
+      ],
+      "review_status": "hold_annotation_extent",
+      "approved": false,
+      "review_notes": "Selected region extent is uncertain in the overlay; hold for closer annotation review.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 3949,
+      "img_name": "xmlab545/source.jpg",
+      "question": "Where is the liver in this image?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 3961,
+      "img_name": "xmlab547/source.jpg",
+      "question": "Where is the liver in this image?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 3997,
+      "img_name": "xmlab550/source.jpg",
+      "question": "Where is the spleen in this image?",
+      "target_ids": [
+        230
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4051,
+      "img_name": "xmlab559/source.jpg",
+      "question": "Which is the kidney in this image?",
+      "target_ids": [
+        135,
+        155
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4072,
+      "img_name": "xmlab560/source.jpg",
+      "question": "Which is the kidney in this image?",
+      "target_ids": [
+        135,
+        155
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4084,
+      "img_name": "xmlab562/source.jpg",
+      "question": "Where is the spleen in this image?",
+      "target_ids": [
+        230
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4095,
+      "img_name": "xmlab564/source.jpg",
+      "question": "Where is the spleen in this image?",
+      "target_ids": [
+        230
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4115,
+      "img_name": "xmlab567/source.jpg",
+      "question": "Which is the kidney in this image?",
+      "target_ids": [
+        135,
+        155
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4157,
+      "img_name": "xmlab571/source.jpg",
+      "question": "Where is the spleen in this image?",
+      "target_ids": [
+        230
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4182,
+      "img_name": "xmlab574/source.jpg",
+      "question": "Where is the stomach in this image?",
+      "target_ids": [
+        165
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4216,
+      "img_name": "xmlab577/source.jpg",
+      "question": "Where is the liver in this image?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4229,
+      "img_name": "xmlab579/source.jpg",
+      "question": "Where is the heart in this image?",
+      "target_ids": [
+        180
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4263,
+      "img_name": "xmlab583/source.jpg",
+      "question": "Where is the heart in this image?",
+      "target_ids": [
+        180
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4273,
+      "img_name": "xmlab584/source.jpg",
+      "question": "Where is the liver in this image?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4283,
+      "img_name": "xmlab585/source.jpg",
+      "question": "Where is the liver in this image?",
+      "target_ids": [
+        70
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4306,
+      "img_name": "xmlab589/source.jpg",
+      "question": "Where is the heart in this image?",
+      "target_ids": [
+        180
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4419,
+      "img_name": "xmlab603/source.jpg",
+      "question": "Where is bladder in this image?",
+      "target_ids": [
+        125
+      ],
+      "review_status": "hold_annotation_extent",
+      "approved": false,
+      "review_notes": "Selected region covers a small part of the visible structure; completeness unresolved.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4430,
+      "img_name": "xmlab606/source.jpg",
+      "question": "Where is the bladder existing in this image?",
+      "target_ids": [
+        125
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4473,
+      "img_name": "xmlab611/source.jpg",
+      "question": "Where is the bladder existing in this image?",
+      "target_ids": [
+        125
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    },
+    {
+      "train_row": 4483,
+      "img_name": "xmlab612/source.jpg",
+      "question": "Where is the bladder existing in this image?",
+      "target_ids": [
+        125
+      ],
+      "review_status": "provisional_pilot",
+      "approved": true,
+      "review_notes": "No obvious gross displacement in paired image/mask visual review; provisional research use, not expert annotation certification.",
+      "reviewer": "assistant_visual_qc"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+Per example: key/value projections O(P*D*H), query O(Q*H), attention scoring/pooling O(P*H), classifier O((H+Q)*256+256*C). Training activations scale with batch size. Here P=196, D=768, Q=512, H=128, C=220. Frozen ViT extraction additionally includes its transformer self-attention cost. Measured CUDA peaks are PyTorch allocated memory, not total device usage.
+Limitations: single seed; validation-selected model; full-frame distortion; global mixing within CLIP patches; pooled question query; no anatomical supervision yet; no clinical reliability claim.

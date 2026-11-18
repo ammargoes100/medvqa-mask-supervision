@@ -1,0 +1,976 @@
+img_id,img_name,question,answer,q_lang,location,modality,answer_type,base_type,content_type,triple,qid,answer_normalized,row_id,prediction,correct,confidence
+107,xmlab107/source.jpg,What modality is used to take this image?,CT,en,Lung,CT,OPEN,vqa,modality,"['vhead', '_', '_']",32,ct,slake:train:32,ct,True,0.44258296489715576
+107,xmlab107/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,CT,OPEN,vqa,position,"['vhead', '_', '_']",33,chest,slake:train:33,chest,True,0.46143031120300293
+107,xmlab107/source.jpg,What is the main organ in the image?,"Lung, Heart",en,Lung,CT,OPEN,vqa,organ,"['vhead', '_', '_']",34,"lung, heart",slake:train:34,brain,False,0.4723486602306366
+107,xmlab107/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,CT,OPEN,vqa,size,"['vhead', '_', '_']",35,lung,slake:train:35,lung,True,0.4822399914264679
+107,xmlab107/source.jpg,Does the picture contain liver?,No,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",36,no,slake:train:36,yes,False,0.6625136137008667
+107,xmlab107/source.jpg,Does the picture contain lung?,Yes,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",37,yes,slake:train:37,yes,True,0.5659713745117188
+107,xmlab107/source.jpg,Does the picture contain heart?,Yes,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",38,yes,slake:train:38,no,False,0.6627482175827026
+107,xmlab107/source.jpg,What diseases are included in the picture?,None,en,Lung,CT,OPEN,vqa,abnormality,"['vhead', '_', '_']",39,none,slake:train:39,liver cancer,False,0.13078956305980682
+107,xmlab107/source.jpg,Is the lung healthy?,Yes,en,Lung,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",40,yes,slake:train:40,no,False,0.8368622064590454
+107,xmlab107/source.jpg,"Which is the bigger in this image,lung or heart?",Lung,en,Lung,CT,CLOSED,vqa,size,"['vhead', '_', '_']",41,lung,slake:train:41,lung,True,0.9375537037849426
+108,xmlab108/source.jpg,What modality is used to take this image?,CT,en,Lung,CT,OPEN,vqa,modality,"['vhead', '_', '_']",42,ct,slake:train:42,ct,True,0.44258296489715576
+108,xmlab108/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,CT,OPEN,vqa,position,"['vhead', '_', '_']",43,chest,slake:train:43,chest,True,0.46143031120300293
+108,xmlab108/source.jpg,What is the main organ in the image?,"Lung, Heart",en,Lung,CT,OPEN,vqa,organ,"['vhead', '_', '_']",44,"lung, heart",slake:train:44,brain,False,0.4723486602306366
+108,xmlab108/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,CT,OPEN,vqa,size,"['vhead', '_', '_']",45,lung,slake:train:45,lung,True,0.4822399914264679
+108,xmlab108/source.jpg,Does the picture contain liver?,No,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",46,no,slake:train:46,yes,False,0.6625136137008667
+108,xmlab108/source.jpg,Does the picture contain lung?,Yes,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",47,yes,slake:train:47,yes,True,0.5659713745117188
+108,xmlab108/source.jpg,Does the picture contain heart?,Yes,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",48,yes,slake:train:48,no,False,0.6627482175827026
+108,xmlab108/source.jpg,What diseases are included in the picture?,Lung Cancer,en,Lung,CT,OPEN,vqa,abnormality,"['vhead', '_', '_']",49,lung cancer,slake:train:49,liver cancer,False,0.13078956305980682
+108,xmlab108/source.jpg,Does the lung look normal?,No,en,Lung,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",50,no,slake:train:50,no,True,0.5672124624252319
+108,xmlab108/source.jpg,Where is/are the abnormality located?,"Left Lung, Right",en,Lung,CT,OPEN,vqa,position,"['vhead', '_', '_']",51,"left lung, right",slake:train:51,liver,False,0.1376795619726181
+108,xmlab108/source.jpg,"Which is the bigger in this image, lung or heart?",Lung,en,Lung,CT,CLOSED,vqa,size,"['vhead', '_', '_']",52,lung,slake:train:52,lung,True,0.9375537037849426
+122,xmlab122/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",158,x-ray,slake:train:158,ct,False,0.44258296489715576
+122,xmlab122/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",159,chest,slake:train:159,chest,True,0.46143031120300293
+122,xmlab122/source.jpg,Are there abnormalities in this image?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",160,yes,slake:train:160,yes,True,0.9488938450813293
+122,xmlab122/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",161,lung,slake:train:161,lung,True,0.4822399914264679
+122,xmlab122/source.jpg,What diseases are included in the picture?,Noudle,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",162,noudle,slake:train:162,liver cancer,False,0.13078956305980682
+122,xmlab122/source.jpg,Where is/are the abnormality located?,"Left Lung, Upper Right",en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",163,"left lung, upper right",slake:train:163,liver,False,0.1376795619726181
+122,xmlab122/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",164,no,slake:train:164,no,True,0.8368622064590454
+136,xmlab136/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",216,x-ray,slake:train:216,ct,False,0.44258296489715576
+136,xmlab136/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",217,chest,slake:train:217,chest,True,0.46143031120300293
+136,xmlab136/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",218,lung,slake:train:218,lung,True,0.4822399914264679
+136,xmlab136/source.jpg,What diseases are included in the picture?,Atelectasis,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",219,atelectasis,slake:train:219,liver cancer,False,0.13078956305980682
+136,xmlab136/source.jpg,Where is/are the abnormality located?,"Left Lung, Right",en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",220,"left lung, right",slake:train:220,liver,False,0.1376795619726181
+136,xmlab136/source.jpg,Are there abnormalities in this image?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",221,yes,slake:train:221,yes,True,0.9488938450813293
+136,xmlab136/source.jpg,Does the lung look abnormal?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",222,yes,slake:train:222,yes,True,0.8024768233299255
+136,xmlab136/source.jpg,"Which organ is abnormal, heart or lung?",Lung,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",223,lung,slake:train:223,lung,True,0.8211629390716553
+143,xmlab143/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",263,x-ray,slake:train:263,ct,False,0.44258296489715576
+143,xmlab143/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",264,chest,slake:train:264,chest,True,0.46143031120300293
+143,xmlab143/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",265,lung,slake:train:265,lung,True,0.4822399914264679
+143,xmlab143/source.jpg,What diseases are included in the picture?,Effusion,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",266,effusion,slake:train:266,liver cancer,False,0.13078956305980682
+143,xmlab143/source.jpg,Where is/are the abnormality located?,"Right Lung, Left",en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",267,"right lung, left",slake:train:267,liver,False,0.1376795619726181
+143,xmlab143/source.jpg,Are there abnormalities in this image?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",268,yes,slake:train:268,yes,True,0.9488938450813293
+143,xmlab143/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",269,no,slake:train:269,no,True,0.8368622064590454
+143,xmlab143/source.jpg,"Which organ is abnormal, heart or lung?",Lung,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",270,lung,slake:train:270,lung,True,0.8211629390716553
+145,xmlab145/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",279,x-ray,slake:train:279,ct,False,0.44258296489715576
+145,xmlab145/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",280,chest,slake:train:280,chest,True,0.46143031120300293
+145,xmlab145/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",281,lung,slake:train:281,lung,True,0.4822399914264679
+145,xmlab145/source.jpg,What diseases are included in the picture?,Nodule,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",282,nodule,slake:train:282,liver cancer,False,0.13078956305980682
+145,xmlab145/source.jpg,Where is/are the abnormality located?,"Left Lung, Right",en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",283,"left lung, right",slake:train:283,liver,False,0.1376795619726181
+145,xmlab145/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",284,no,slake:train:284,no,True,0.8368622064590454
+145,xmlab145/source.jpg,Are there abnormalities in this image?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",285,yes,slake:train:285,yes,True,0.9488938450813293
+145,xmlab145/source.jpg,"Which organ is abnormal, heart or lung?",Lung,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",286,lung,slake:train:286,lung,True,0.8211629390716553
+149,xmlab149/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",296,x-ray,slake:train:296,ct,False,0.44258296489715576
+149,xmlab149/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",297,chest,slake:train:297,chest,True,0.46143031120300293
+149,xmlab149/source.jpg,Are there abnormalities in this image?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",298,yes,slake:train:298,yes,True,0.9488938450813293
+149,xmlab149/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",299,lung,slake:train:299,lung,True,0.4822399914264679
+149,xmlab149/source.jpg,What diseases are included in the picture?,Pneumonia,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",300,pneumonia,slake:train:300,liver cancer,False,0.13078956305980682
+149,xmlab149/source.jpg,Where is/are the abnormality located?,"Left Lung, Right",en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",301,"left lung, right",slake:train:301,liver,False,0.1376795619726181
+149,xmlab149/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",302,no,slake:train:302,no,True,0.8368622064590454
+149,xmlab149/source.jpg,"Which organ is abnormal, heart or lung?",Lung,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",303,lung,slake:train:303,lung,True,0.8211629390716553
+155,xmlab155/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",340,x-ray,slake:train:340,ct,False,0.44258296489715576
+155,xmlab155/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",341,chest,slake:train:341,chest,True,0.46143031120300293
+155,xmlab155/source.jpg,Does this image look abnormal?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",342,yes,slake:train:342,yes,True,0.8172818422317505
+155,xmlab155/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",343,lung,slake:train:343,lung,True,0.4822399914264679
+155,xmlab155/source.jpg,What diseases are included in the picture?,"Cardiomegaly, Infiltration, Effusion",en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",344,"cardiomegaly, infiltration, effusion",slake:train:344,liver cancer,False,0.13078956305980682
+155,xmlab155/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",345,no,slake:train:345,no,True,0.8368622064590454
+155,xmlab155/source.jpg,Are there abnormalities in this image?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",346,yes,slake:train:346,yes,True,0.9488938450813293
+155,xmlab155/source.jpg,"Which organ is abnormal, heart or lung?",Both,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",347,both,slake:train:347,lung,False,0.8211629390716553
+163,xmlab163/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",394,x-ray,slake:train:394,ct,False,0.44258296489715576
+163,xmlab163/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",395,chest,slake:train:395,chest,True,0.46143031120300293
+163,xmlab163/source.jpg,Does this image look abnormal?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",396,yes,slake:train:396,yes,True,0.8172818422317505
+163,xmlab163/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",397,lung,slake:train:397,lung,True,0.4822399914264679
+163,xmlab163/source.jpg,What diseases are included in the picture?,Pneumothorax,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",398,pneumothorax,slake:train:398,liver cancer,False,0.13078956305980682
+163,xmlab163/source.jpg,Where is/are the abnormality located?,"Left Lung, Upper Right",en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",399,"left lung, upper right",slake:train:399,liver,False,0.1376795619726181
+163,xmlab163/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",400,no,slake:train:400,no,True,0.8368622064590454
+163,xmlab163/source.jpg,Are there abnormalities in this image?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",401,yes,slake:train:401,yes,True,0.9488938450813293
+163,xmlab163/source.jpg,"Which organ is abnormal, heart or lung?",Heart,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",402,heart,slake:train:402,lung,False,0.8211629390716553
+165,xmlab165/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",403,x-ray,slake:train:403,ct,False,0.44258296489715576
+165,xmlab165/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",404,chest,slake:train:404,chest,True,0.46143031120300293
+165,xmlab165/source.jpg,Does this image look abnormal?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",405,yes,slake:train:405,yes,True,0.8172818422317505
+165,xmlab165/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",406,lung,slake:train:406,lung,True,0.4822399914264679
+165,xmlab165/source.jpg,What diseases are included in the picture?,Mass,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",407,mass,slake:train:407,liver cancer,False,0.13078956305980682
+165,xmlab165/source.jpg,Where is/are the abnormality located?,"Left Lung, Right",en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",408,"left lung, right",slake:train:408,liver,False,0.1376795619726181
+165,xmlab165/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",409,no,slake:train:409,no,True,0.8368622064590454
+165,xmlab165/source.jpg,"Which organ is abnormal, heart or lung?",Lung,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",410,lung,slake:train:410,lung,True,0.8211629390716553
+168,xmlab168/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",428,x-ray,slake:train:428,ct,False,0.44258296489715576
+168,xmlab168/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",429,chest,slake:train:429,chest,True,0.46143031120300293
+168,xmlab168/source.jpg,Does this image look abnormal?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",430,yes,slake:train:430,yes,True,0.8172818422317505
+168,xmlab168/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",431,lung,slake:train:431,lung,True,0.4822399914264679
+168,xmlab168/source.jpg,What diseases are included in the picture?,Nodule,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",432,nodule,slake:train:432,liver cancer,False,0.13078956305980682
+168,xmlab168/source.jpg,Where is/are the abnormality located?,"Right Lung, Left",en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",433,"right lung, left",slake:train:433,liver,False,0.1376795619726181
+168,xmlab168/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",434,no,slake:train:434,no,True,0.8368622064590454
+168,xmlab168/source.jpg,"Which organ is abnormal, heart or lung?",Lung,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",435,lung,slake:train:435,lung,True,0.8211629390716553
+178,xmlab178/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",493,x-ray,slake:train:493,ct,False,0.44258296489715576
+178,xmlab178/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",494,chest,slake:train:494,chest,True,0.46143031120300293
+178,xmlab178/source.jpg,Does this image look abnormal?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",495,yes,slake:train:495,yes,True,0.8172818422317505
+178,xmlab178/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",496,lung,slake:train:496,lung,True,0.4822399914264679
+178,xmlab178/source.jpg,What diseases are included in the picture?,Cardiomegaly,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",497,cardiomegaly,slake:train:497,liver cancer,False,0.13078956305980682
+178,xmlab178/source.jpg,Where is/are the abnormality located?,Center,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",498,center,slake:train:498,liver,False,0.1376795619726181
+178,xmlab178/source.jpg,"Which organ is abnormal, heart or lung?",Heart,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",499,heart,slake:train:499,lung,False,0.8211629390716553
+180,xmlab180/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",508,x-ray,slake:train:508,ct,False,0.44258296489715576
+180,xmlab180/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",509,chest,slake:train:509,chest,True,0.46143031120300293
+180,xmlab180/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",510,lung,slake:train:510,lung,True,0.4822399914264679
+180,xmlab180/source.jpg,What diseases are included in the picture?,Nodule,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",511,nodule,slake:train:511,liver cancer,False,0.13078956305980682
+180,xmlab180/source.jpg,Where is/are the abnormality located?,"Right Lung, Left",en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",512,"right lung, left",slake:train:512,liver,False,0.1376795619726181
+180,xmlab180/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",513,no,slake:train:513,no,True,0.8368622064590454
+180,xmlab180/source.jpg,Are there abnormalities in this image?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",514,yes,slake:train:514,yes,True,0.9488938450813293
+180,xmlab180/source.jpg,"Which organ is abnormal, heart or lung?",Lung,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",515,lung,slake:train:515,lung,True,0.8211629390716553
+19,xmlab19/source.jpg,What modality is used to take this image?,MRI,en,Abdomen,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",585,mri,slake:train:585,ct,False,0.44258296489715576
+19,xmlab19/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,MRI,OPEN,vqa,position,"['vhead', '_', '_']",586,abdomen,slake:train:586,chest,False,0.46143031120300293
+19,xmlab19/source.jpg,What is the mr weighting in this image?,T2,en,Abdomen,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",587,t2,slake:train:587,t2,True,0.7306969165802002
+19,xmlab19/source.jpg,How many kidneys are there in this image?,2,en,Abdomen,MRI,OPEN,vqa,quantity,"['vhead', '_', '_']",588,2,slake:train:588,0,False,0.520540714263916
+19,xmlab19/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",589,yes,slake:train:589,yes,True,0.6625136137008667
+19,xmlab19/source.jpg,Does the picture contain kidney?,Yes,en,Abdomen,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",590,yes,slake:train:590,no,False,0.6955385208129883
+19,xmlab19/source.jpg,Does the picture contain spleen?,No,en,Abdomen,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",591,no,slake:train:591,no,True,0.6440391540527344
+19,xmlab19/source.jpg,What modality is used to take this image?,MRI,en,Abdomen,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",592,mri,slake:train:592,ct,False,0.44258296489715576
+19,xmlab19/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,MRI,OPEN,vqa,position,"['vhead', '_', '_']",593,abdomen,slake:train:593,chest,False,0.46143031120300293
+19,xmlab19/source.jpg,What is the mr weighting in this image?,T2,en,Abdomen,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",594,t2,slake:train:594,t2,True,0.7306969165802002
+19,xmlab19/source.jpg,How many kidneys are there in this image?,2,en,Abdomen,MRI,OPEN,vqa,quantity,"['vhead', '_', '_']",595,2,slake:train:595,0,False,0.520540714263916
+19,xmlab19/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",596,yes,slake:train:596,yes,True,0.6625136137008667
+19,xmlab19/source.jpg,Does the picture contain kidney?,Yes,en,Abdomen,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",597,yes,slake:train:597,no,False,0.6955385208129883
+19,xmlab19/source.jpg,Does the picture contain spleen?,No,en,Abdomen,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",598,no,slake:train:598,no,True,0.6440391540527344
+19,xmlab19/source.jpg,What is the organ on the left of the right kidney?,Liver,en,Abdomen,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",599,liver,slake:train:599,kidney,False,0.2953772246837616
+195,xmlab195/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",636,x-ray,slake:train:636,ct,False,0.44258296489715576
+195,xmlab195/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",637,chest,slake:train:637,chest,True,0.46143031120300293
+195,xmlab195/source.jpg,Does this image look abnormal?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",638,yes,slake:train:638,yes,True,0.8172818422317505
+195,xmlab195/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",639,lung,slake:train:639,lung,True,0.4822399914264679
+195,xmlab195/source.jpg,What diseases are included in the picture?,Infiltration,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",640,infiltration,slake:train:640,liver cancer,False,0.13078956305980682
+195,xmlab195/source.jpg,Where is/are the abnormality located?,"Left Lung, Right",en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",641,"left lung, right",slake:train:641,liver,False,0.1376795619726181
+195,xmlab195/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",642,no,slake:train:642,no,True,0.8368622064590454
+195,xmlab195/source.jpg,Are there abnormalities in this image?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",643,yes,slake:train:643,yes,True,0.9488938450813293
+195,xmlab195/source.jpg,"Which organ is abnormal, heart or lung?",Lung,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",644,lung,slake:train:644,lung,True,0.8211629390716553
+197,xmlab197/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",645,x-ray,slake:train:645,ct,False,0.44258296489715576
+197,xmlab197/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",646,chest,slake:train:646,chest,True,0.46143031120300293
+197,xmlab197/source.jpg,Does this image look abnormal?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",647,yes,slake:train:647,yes,True,0.8172818422317505
+197,xmlab197/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,X-Ray,OPEN,vqa,size,"['vhead', '_', '_']",648,lung,slake:train:648,lung,True,0.4822399914264679
+197,xmlab197/source.jpg,What diseases are included in the picture?,Pneumothorax,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",649,pneumothorax,slake:train:649,liver cancer,False,0.13078956305980682
+197,xmlab197/source.jpg,Where is/are the abnormality located?,"Left Lung, Upper Right",en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",650,"left lung, upper right",slake:train:650,liver,False,0.1376795619726181
+197,xmlab197/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",651,no,slake:train:651,no,True,0.8368622064590454
+197,xmlab197/source.jpg,Are there abnormalities in this image?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",652,yes,slake:train:652,yes,True,0.9488938450813293
+197,xmlab197/source.jpg,"Which organ is abnormal, heart or lung?",Lung,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",653,lung,slake:train:653,lung,True,0.8211629390716553
+20,xmlab20/source.jpg,What modality is used to take this image?,MRI,en,Abdomen,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",681,mri,slake:train:681,ct,False,0.44258296489715576
+20,xmlab20/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,MRI,OPEN,vqa,position,"['vhead', '_', '_']",682,abdomen,slake:train:682,chest,False,0.46143031120300293
+20,xmlab20/source.jpg,What is the mr weighting in this image?,T2,en,Abdomen,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",683,t2,slake:train:683,t2,True,0.7306969165802002
+20,xmlab20/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",684,yes,slake:train:684,yes,True,0.6625136137008667
+20,xmlab20/source.jpg,Does the picture contain kidney?,No,en,Abdomen,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",685,no,slake:train:685,no,True,0.6955385208129883
+20,xmlab20/source.jpg,Does the picture contain spleen?,Yes,en,Abdomen,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",686,yes,slake:train:686,no,False,0.6440391540527344
+20,xmlab20/source.jpg,"Which is bigger, liver or spleen?",Liver,en,Abdomen,MRI,CLOSED,vqa,size,"['vhead', '_', '_']",687,liver,slake:train:687,liver,True,0.8131221532821655
+203,xmlab203/source.jpg,What modality is used to take this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",724,ct,slake:train:724,ct,True,0.44258296489715576
+203,xmlab203/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",725,abdomen,slake:train:725,chest,False,0.46143031120300293
+203,xmlab203/source.jpg,What is the largest organ in the picture?,Liver,en,Abdomen,CT,OPEN,vqa,size,"['vhead', '_', '_']",726,liver,slake:train:726,lung,False,0.4822399914264679
+203,xmlab203/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",727,yes,slake:train:727,yes,True,0.6625136137008667
+203,xmlab203/source.jpg,Does the picture contain kidney?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",728,no,slake:train:728,no,True,0.6955385208129883
+203,xmlab203/source.jpg,Does the picture contain spleen?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",729,yes,slake:train:729,no,False,0.6440391540527344
+203,xmlab203/source.jpg,Where is the liver?,Left,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",730,left,slake:train:730,left,True,0.560662031173706
+203,xmlab203/source.jpg,How many kidneys in this image?,0,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",731,0,slake:train:731,0,True,0.5534636974334717
+203,xmlab203/source.jpg,"Which is bigger in this image, liver or spleen?",Liver,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",732,liver,slake:train:732,liver,True,0.8610213994979858
+203,xmlab203/source.jpg,What is the organ on the left side of this image?,Liver,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",733,liver,slake:train:733,liver,True,0.5687410831451416
+215,xmlab215/source.jpg,What modality is used to take this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",859,ct,slake:train:859,ct,True,0.44258296489715576
+215,xmlab215/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",860,abdomen,slake:train:860,chest,False,0.46143031120300293
+215,xmlab215/source.jpg,What is the largest organ in the picture?,Liver,en,Abdomen,CT,OPEN,vqa,size,"['vhead', '_', '_']",861,liver,slake:train:861,lung,False,0.4822399914264679
+215,xmlab215/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",862,yes,slake:train:862,yes,True,0.6625136137008667
+215,xmlab215/source.jpg,Does the picture contain kidney?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",863,yes,slake:train:863,no,False,0.6955385208129883
+215,xmlab215/source.jpg,Does the picture contain spleen?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",864,yes,slake:train:864,no,False,0.6440391540527344
+215,xmlab215/source.jpg,Does the picture contain lung?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",865,no,slake:train:865,yes,False,0.5659713745117188
+215,xmlab215/source.jpg,Does the picture contain heart?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",866,no,slake:train:866,no,True,0.6627482175827026
+215,xmlab215/source.jpg,Where is the liver?,Left,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",867,left,slake:train:867,left,True,0.560662031173706
+215,xmlab215/source.jpg,How many kidneys in this image?,1,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",868,1,slake:train:868,0,False,0.5534636974334717
+215,xmlab215/source.jpg,Is the liver healthy?,Yes,en,Abdomen,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",869,yes,slake:train:869,yes,True,0.5614292025566101
+215,xmlab215/source.jpg,"Which is bigger in this image, kidney or liver?",Liver,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",870,liver,slake:train:870,liver,True,0.4397945702075958
+215,xmlab215/source.jpg,What is the organ on the left side of this image?,Liver,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",871,liver,slake:train:871,liver,True,0.5687410831451416
+215,xmlab215/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Abdomen,CT,OPEN,vqa,plane,"['vhead', '_', '_']",872,transverse plane,slake:train:872,transverse plane,True,0.7329014539718628
+231,xmlab231/source.jpg,What modality is used to take this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1043,ct,slake:train:1043,ct,True,0.44258296489715576
+231,xmlab231/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1044,abdomen,slake:train:1044,chest,False,0.46143031120300293
+231,xmlab231/source.jpg,Does the picture contain liver?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1045,no,slake:train:1045,yes,False,0.6625136137008667
+231,xmlab231/source.jpg,Does the picture contain kidney?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1046,yes,slake:train:1046,no,False,0.6955385208129883
+231,xmlab231/source.jpg,Does the picture contain spleen?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1047,no,slake:train:1047,no,True,0.6440391540527344
+231,xmlab231/source.jpg,Does the picture contain lung?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1048,no,slake:train:1048,yes,False,0.5659713745117188
+231,xmlab231/source.jpg,Does the picture contain heart?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1049,no,slake:train:1049,no,True,0.6627482175827026
+231,xmlab231/source.jpg,How many kidneys in this image?,2,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",1050,2,slake:train:1050,0,False,0.5534636974334717
+231,xmlab231/source.jpg,What is the organ on the left side of this image?,Right Kidney,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1051,right kidney,slake:train:1051,liver,False,0.5687410831451416
+231,xmlab231/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Abdomen,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1052,transverse plane,slake:train:1052,transverse plane,True,0.7329014539718628
+231,xmlab231/source.jpg,What is the shape of the kidney in the picture?,Oval,en,Abdomen,CT,OPEN,vqa,shape,"['vhead', '_', '_']",1053,oval,slake:train:1053,irregular,False,0.6624404191970825
+232,xmlab232/source.jpg,What modality is used to take this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1054,ct,slake:train:1054,ct,True,0.44258296489715576
+232,xmlab232/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1055,abdomen,slake:train:1055,chest,False,0.46143031120300293
+232,xmlab232/source.jpg,Does the picture contain liver?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1056,no,slake:train:1056,yes,False,0.6625136137008667
+232,xmlab232/source.jpg,Does the picture contain kidney?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1057,yes,slake:train:1057,no,False,0.6955385208129883
+232,xmlab232/source.jpg,Does the picture contain spleen?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1058,no,slake:train:1058,no,True,0.6440391540527344
+232,xmlab232/source.jpg,How many kidneys in this image?,2,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",1059,2,slake:train:1059,0,False,0.5534636974334717
+232,xmlab232/source.jpg,Does the picture contain lung?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1060,no,slake:train:1060,yes,False,0.5659713745117188
+232,xmlab232/source.jpg,Does the picture contain heart?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1061,no,slake:train:1061,no,True,0.6627482175827026
+232,xmlab232/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Abdomen,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1062,transverse plane,slake:train:1062,transverse plane,True,0.7329014539718628
+232,xmlab232/source.jpg,What is the shape of the kidney in the picture?,Oval,en,Abdomen,CT,OPEN,vqa,shape,"['vhead', '_', '_']",1063,oval,slake:train:1063,irregular,False,0.6624404191970825
+233,xmlab233/source.jpg,What modality is used to take this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1064,ct,slake:train:1064,ct,True,0.44258296489715576
+233,xmlab233/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1065,abdomen,slake:train:1065,chest,False,0.46143031120300293
+233,xmlab233/source.jpg,Is this image abnormal?,Yes,en,Abdomen,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1066,yes,slake:train:1066,yes,True,0.7139861583709717
+233,xmlab233/source.jpg,What is the largest organ in the picture?,Liver,en,Abdomen,CT,OPEN,vqa,size,"['vhead', '_', '_']",1067,liver,slake:train:1067,lung,False,0.4822399914264679
+233,xmlab233/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1068,yes,slake:train:1068,yes,True,0.6625136137008667
+233,xmlab233/source.jpg,Does the picture contain kidney?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1069,yes,slake:train:1069,no,False,0.6955385208129883
+233,xmlab233/source.jpg,Does the picture contain spleen?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1070,yes,slake:train:1070,no,False,0.6440391540527344
+233,xmlab233/source.jpg,Does the picture contain lung?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1071,no,slake:train:1071,yes,False,0.5659713745117188
+233,xmlab233/source.jpg,Does the picture contain heart?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1072,no,slake:train:1072,no,True,0.6627482175827026
+233,xmlab233/source.jpg,What diseases are included in the picture?,Liver Cancer,en,Abdomen,CT,OPEN,vqa,abnormality,"['vhead', '_', '_']",1073,liver cancer,slake:train:1073,liver cancer,True,0.13078956305980682
+233,xmlab233/source.jpg,Where is the liver?,Left and top,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1074,left and top,slake:train:1074,left,False,0.560662031173706
+233,xmlab233/source.jpg,Where is/are the abnormality located?,Liver,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1075,liver,slake:train:1075,liver,True,0.1376795619726181
+233,xmlab233/source.jpg,How many kidneys in this image?,1,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",1076,1,slake:train:1076,0,False,0.5534636974334717
+233,xmlab233/source.jpg,"Which is bigger in this image, kidney or spleen?",Spleen,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",1077,spleen,slake:train:1077,spleen,True,0.4677918255329132
+233,xmlab233/source.jpg,What is the rightmost organ in this image?,Spleen,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1078,spleen,slake:train:1078,left lung,False,0.43870240449905396
+233,xmlab233/source.jpg,What is the organ on the left side of this image?,Liver,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1079,liver,slake:train:1079,liver,True,0.5687410831451416
+233,xmlab233/source.jpg,What is the organ on the top of the body in this image?,Liver,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1080,liver,slake:train:1080,heart,False,0.31221187114715576
+233,xmlab233/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Abdomen,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1081,transverse plane,slake:train:1081,transverse plane,True,0.7329014539718628
+233,xmlab233/source.jpg,What is the shape of the kidney in the picture?,Oval,en,Abdomen,CT,OPEN,vqa,shape,"['vhead', '_', '_']",1082,oval,slake:train:1082,irregular,False,0.6624404191970825
+237,xmlab237/source.jpg,What modality is used to take this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1099,ct,slake:train:1099,ct,True,0.44258296489715576
+237,xmlab237/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1100,abdomen,slake:train:1100,chest,False,0.46143031120300293
+237,xmlab237/source.jpg,Does this image look normal?,No,en,Abdomen,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1101,no,slake:train:1101,no,True,0.6755676865577698
+237,xmlab237/source.jpg,What is the largest organ in the picture?,Lung,en,Abdomen,CT,OPEN,vqa,size,"['vhead', '_', '_']",1102,lung,slake:train:1102,lung,True,0.4822399914264679
+237,xmlab237/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1103,yes,slake:train:1103,yes,True,0.6625136137008667
+237,xmlab237/source.jpg,Does the picture contain kidney?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1104,no,slake:train:1104,no,True,0.6955385208129883
+237,xmlab237/source.jpg,Does the picture contain spleen?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1105,yes,slake:train:1105,no,False,0.6440391540527344
+237,xmlab237/source.jpg,Does the picture contain lung?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1106,yes,slake:train:1106,yes,True,0.5659713745117188
+237,xmlab237/source.jpg,Does the picture contain heart?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1107,yes,slake:train:1107,no,False,0.6627482175827026
+237,xmlab237/source.jpg,What diseases are included in the picture?,Liver Cancer,en,Abdomen,CT,OPEN,vqa,abnormality,"['vhead', '_', '_']",1108,liver cancer,slake:train:1108,liver cancer,True,0.13078956305980682
+237,xmlab237/source.jpg,Where is/are the abnormality located?,Liver,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1109,liver,slake:train:1109,liver,True,0.1376795619726181
+237,xmlab237/source.jpg,How many kidneys in this image?,0,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",1110,0,slake:train:1110,0,True,0.5534636974334717
+237,xmlab237/source.jpg,"Which is bigger in this image, liver, heart or lung?",Lung,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",1111,lung,slake:train:1111,lung,True,0.7095461487770081
+237,xmlab237/source.jpg,What is the rightmost organ in this image?,Left Lung,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1112,left lung,slake:train:1112,left lung,True,0.43870240449905396
+237,xmlab237/source.jpg,What organ is the gray part on the left of the image?,Liver,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1113,liver,slake:train:1113,liver,True,0.7647907733917236
+237,xmlab237/source.jpg,What organ is the black part on the left of the image?,Right Lung,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1114,right lung,slake:train:1114,right lung,True,0.5939688682556152
+237,xmlab237/source.jpg,What is the organ on the top of the body in this image?,Heart,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1115,heart,slake:train:1115,heart,True,0.31221187114715576
+237,xmlab237/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Abdomen,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1116,transverse plane,slake:train:1116,transverse plane,True,0.7329014539718628
+246,xmlab246/source.jpg,What modality is used to take this image?,CT,en,Chest_heart,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1194,ct,slake:train:1194,ct,True,0.44258296489715576
+246,xmlab246/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Chest_heart,CT,OPEN,vqa,position,"['vhead', '_', '_']",1195,abdomen,slake:train:1195,chest,False,0.46143031120300293
+246,xmlab246/source.jpg,Does this image look normal?,No,en,Chest_heart,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1196,no,slake:train:1196,no,True,0.6755676865577698
+246,xmlab246/source.jpg,Does the picture contain liver?,Yes,en,Chest_heart,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1197,yes,slake:train:1197,yes,True,0.6625136137008667
+246,xmlab246/source.jpg,Does the picture contain kidney?,Yes,en,Chest_heart,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1198,yes,slake:train:1198,no,False,0.6955385208129883
+246,xmlab246/source.jpg,Does the picture contain spleen?,Yes,en,Chest_heart,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1199,yes,slake:train:1199,no,False,0.6440391540527344
+246,xmlab246/source.jpg,Does the picture contain lung?,No,en,Chest_heart,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1200,no,slake:train:1200,yes,False,0.5659713745117188
+246,xmlab246/source.jpg,Does the picture contain heart?,No,en,Chest_heart,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1201,no,slake:train:1201,no,True,0.6627482175827026
+246,xmlab246/source.jpg,What diseases are included in the picture?,Liver Cancer,en,Chest_heart,CT,OPEN,vqa,abnormality,"['vhead', '_', '_']",1202,liver cancer,slake:train:1202,liver cancer,True,0.13078956305980682
+246,xmlab246/source.jpg,Where is the liver?,Left,en,Chest_heart,CT,OPEN,vqa,position,"['vhead', '_', '_']",1203,left,slake:train:1203,left,True,0.560662031173706
+246,xmlab246/source.jpg,Where is/are the abnormality located?,Liver,en,Chest_heart,CT,OPEN,vqa,position,"['vhead', '_', '_']",1204,liver,slake:train:1204,liver,True,0.1376795619726181
+246,xmlab246/source.jpg,How many kidneys in this image?,2,en,Chest_heart,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",1205,2,slake:train:1205,0,False,0.5534636974334717
+246,xmlab246/source.jpg,"Which is the biggest in this image, liver, spleen or kidney?",Liver,en,Chest_heart,CT,CLOSED,vqa,size,"['vhead', '_', '_']",1206,liver,slake:train:1206,liver,True,0.4823284447193146
+246,xmlab246/source.jpg,What is the rightmost organ in this image?,Spleen,en,Chest_heart,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1207,spleen,slake:train:1207,left lung,False,0.43870240449905396
+246,xmlab246/source.jpg,What organ is the gray part on the left of the image?,Liver,en,Chest_heart,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1208,liver,slake:train:1208,liver,True,0.7647907733917236
+246,xmlab246/source.jpg,What is the organ on the top of the body in this image?,Intestine,en,Chest_heart,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1209,intestine,slake:train:1209,heart,False,0.31221187114715576
+246,xmlab246/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Chest_heart,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1210,transverse plane,slake:train:1210,transverse plane,True,0.7329014539718628
+246,xmlab246/source.jpg,What is the shape of the kidney in the picture?,Irregular,en,Chest_heart,CT,OPEN,vqa,shape,"['vhead', '_', '_']",1211,irregular,slake:train:1211,irregular,True,0.6624404191970825
+246,xmlab246/source.jpg,Which is the kidney?,Symmetrical to the bone marrow,en,Chest_heart,CT,OPEN,vqa,position,"['vhead', '_', '_']",1212,symmetrical to the bone marrow,slake:train:1212,symmetrical to the bone marrow,True,0.6452959775924683
+249,xmlab249/source.jpg,What modality is used to take this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1241,ct,slake:train:1241,ct,True,0.44258296489715576
+249,xmlab249/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1242,abdomen,slake:train:1242,chest,False,0.46143031120300293
+249,xmlab249/source.jpg,What is the largest organ in the picture?,Liver,en,Abdomen,CT,OPEN,vqa,size,"['vhead', '_', '_']",1243,liver,slake:train:1243,lung,False,0.4822399914264679
+249,xmlab249/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1244,yes,slake:train:1244,yes,True,0.6625136137008667
+249,xmlab249/source.jpg,Does the picture contain kidney?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1245,no,slake:train:1245,no,True,0.6955385208129883
+249,xmlab249/source.jpg,Does the picture contain spleen?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1246,no,slake:train:1246,no,True,0.6440391540527344
+249,xmlab249/source.jpg,Does the picture contain lung?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1247,yes,slake:train:1247,yes,True,0.5659713745117188
+249,xmlab249/source.jpg,Does the picture contain heart?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1248,no,slake:train:1248,no,True,0.6627482175827026
+249,xmlab249/source.jpg,Where is the liver?,Left,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1249,left,slake:train:1249,left,True,0.560662031173706
+249,xmlab249/source.jpg,How many kidneys in this image?,0,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",1250,0,slake:train:1250,0,True,0.5534636974334717
+249,xmlab249/source.jpg,What organ is the gray part on the left of the image?,Liver,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1251,liver,slake:train:1251,liver,True,0.7647907733917236
+249,xmlab249/source.jpg,What organ is the black part on the lower right of the image?,Left Lung,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1252,left lung,slake:train:1252,right lung,False,0.3827429711818695
+249,xmlab249/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Abdomen,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1253,transverse plane,slake:train:1253,transverse plane,True,0.7329014539718628
+26,xmlab26/source.jpg,What modality is used to take this image?,MRI,en,Lung,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",1331,mri,slake:train:1331,ct,False,0.44258296489715576
+26,xmlab26/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Lung,MRI,OPEN,vqa,position,"['vhead', '_', '_']",1332,abdomen,slake:train:1332,chest,False,0.46143031120300293
+26,xmlab26/source.jpg,What is the mr weighting in this image?,T1,en,Lung,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",1333,t1,slake:train:1333,t2,False,0.7306969165802002
+26,xmlab26/source.jpg,What is the largest organ in the picture?,Liver,en,Lung,MRI,OPEN,vqa,size,"['vhead', '_', '_']",1334,liver,slake:train:1334,lung,False,0.4822399914264679
+26,xmlab26/source.jpg,Does the picture contain liver?,Yes,en,Lung,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",1335,yes,slake:train:1335,yes,True,0.6625136137008667
+26,xmlab26/source.jpg,Does the picture contain kidney?,No,en,Lung,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",1336,no,slake:train:1336,no,True,0.6955385208129883
+26,xmlab26/source.jpg,Does the picture contain spleen?,Yes,en,Lung,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",1337,yes,slake:train:1337,no,False,0.6440391540527344
+26,xmlab26/source.jpg,How many kidneys in this image?,0,en,Lung,MRI,OPEN,vqa,quantity,"['vhead', '_', '_']",1338,0,slake:train:1338,0,True,0.5534636974334717
+26,xmlab26/source.jpg,Is the liver healthy?,Yes,en,Lung,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1339,yes,slake:train:1339,yes,True,0.5614292025566101
+26,xmlab26/source.jpg,Does the kidneys look abnormal?,No,en,Lung,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1340,no,slake:train:1340,yes,False,0.6026816964149475
+26,xmlab26/source.jpg,Does the spleen look normal?,Yes,en,Lung,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1341,yes,slake:train:1341,yes,True,0.6214500665664673
+26,xmlab26/source.jpg,What is the organ located in the lower right corner?,Spleen,en,Lung,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",1342,spleen,slake:train:1342,spleen,True,0.3661370277404785
+26,xmlab26/source.jpg,What is the organ on the left side of this image?,Liver,en,Lung,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",1343,liver,slake:train:1343,liver,True,0.5687410831451416
+261,xmlab261/source.jpg,What modality is used to take this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1360,ct,slake:train:1360,ct,True,0.44258296489715576
+261,xmlab261/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1361,abdomen,slake:train:1361,chest,False,0.46143031120300293
+261,xmlab261/source.jpg,Does this image look normal?,No,en,Abdomen,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1362,no,slake:train:1362,no,True,0.6755676865577698
+261,xmlab261/source.jpg,What is the largest organ in the picture?,Liver,en,Abdomen,CT,OPEN,vqa,size,"['vhead', '_', '_']",1363,liver,slake:train:1363,lung,False,0.4822399914264679
+261,xmlab261/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1364,yes,slake:train:1364,yes,True,0.6625136137008667
+261,xmlab261/source.jpg,Does the picture contain kidney?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1365,yes,slake:train:1365,no,False,0.6955385208129883
+261,xmlab261/source.jpg,Does the picture contain spleen?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1366,yes,slake:train:1366,no,False,0.6440391540527344
+261,xmlab261/source.jpg,Does the picture contain lung?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1367,no,slake:train:1367,yes,False,0.5659713745117188
+261,xmlab261/source.jpg,Does the picture contain heart?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1368,no,slake:train:1368,no,True,0.6627482175827026
+261,xmlab261/source.jpg,What diseases are included in the picture?,Liver Cancer,en,Abdomen,CT,OPEN,vqa,abnormality,"['vhead', '_', '_']",1369,liver cancer,slake:train:1369,liver cancer,True,0.13078956305980682
+261,xmlab261/source.jpg,Where is/are the abnormality located?,Liver,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1370,liver,slake:train:1370,liver,True,0.1376795619726181
+261,xmlab261/source.jpg,How many kidneys in this image?,2,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",1371,2,slake:train:1371,0,False,0.5534636974334717
+261,xmlab261/source.jpg,Does the spleen look normal?,Yes,en,Abdomen,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1372,yes,slake:train:1372,yes,True,0.6214500665664673
+261,xmlab261/source.jpg,"Which is bigger in this image, spleen or kidney?",Spleen,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",1373,spleen,slake:train:1373,spleen,True,0.5133603811264038
+261,xmlab261/source.jpg,What is the rightmost organ in this image?,Large Bowel,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1374,large bowel,slake:train:1374,left lung,False,0.43870240449905396
+261,xmlab261/source.jpg,What is the organ on the top of the body in this image?,Large Bowel and Stomach,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1375,large bowel and stomach,slake:train:1375,heart,False,0.31221187114715576
+261,xmlab261/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Abdomen,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1376,transverse plane,slake:train:1376,transverse plane,True,0.7329014539718628
+261,xmlab261/source.jpg,Which is the kidney?,Symmetrical to the bone marrow,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1377,symmetrical to the bone marrow,slake:train:1377,symmetrical to the bone marrow,True,0.6452959775924683
+271,xmlab271/source.jpg,What modality is used to take this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1468,ct,slake:train:1468,ct,True,0.44258296489715576
+271,xmlab271/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1469,abdomen,slake:train:1469,chest,False,0.46143031120300293
+271,xmlab271/source.jpg,Does this image look normal?,No,en,Abdomen,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1470,no,slake:train:1470,no,True,0.6755676865577698
+271,xmlab271/source.jpg,What is the largest organ in the picture?,Liver,en,Abdomen,CT,OPEN,vqa,size,"['vhead', '_', '_']",1471,liver,slake:train:1471,lung,False,0.4822399914264679
+271,xmlab271/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1472,yes,slake:train:1472,yes,True,0.6625136137008667
+271,xmlab271/source.jpg,Does the picture contain kidney?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1473,yes,slake:train:1473,no,False,0.6955385208129883
+271,xmlab271/source.jpg,Does the picture contain spleen?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1474,yes,slake:train:1474,no,False,0.6440391540527344
+271,xmlab271/source.jpg,Does the picture contain lung?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1475,no,slake:train:1475,yes,False,0.5659713745117188
+271,xmlab271/source.jpg,Does the picture contain heart?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1476,no,slake:train:1476,no,True,0.6627482175827026
+271,xmlab271/source.jpg,What diseases are included in the picture?,Liver Cancer,en,Abdomen,CT,OPEN,vqa,abnormality,"['vhead', '_', '_']",1477,liver cancer,slake:train:1477,liver cancer,True,0.13078956305980682
+271,xmlab271/source.jpg,Where is the liver?,Left,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1478,left,slake:train:1478,left,True,0.560662031173706
+271,xmlab271/source.jpg,Where is/are the abnormality located?,Liver,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1479,liver,slake:train:1479,liver,True,0.1376795619726181
+271,xmlab271/source.jpg,How many kidneys in this image?,2,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",1480,2,slake:train:1480,0,False,0.5534636974334717
+271,xmlab271/source.jpg,"Which is the biggest in this image, liver, spleen or kidney?",Liver,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",1481,liver,slake:train:1481,liver,True,0.4823284447193146
+271,xmlab271/source.jpg,What organ is the gray part on the left of the image?,Liver,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1482,liver,slake:train:1482,liver,True,0.7647907733917236
+271,xmlab271/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Abdomen,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1483,transverse plane,slake:train:1483,transverse plane,True,0.7329014539718628
+271,xmlab271/source.jpg,What is the shape of the kidney in the picture?,Irregular,en,Abdomen,CT,OPEN,vqa,shape,"['vhead', '_', '_']",1484,irregular,slake:train:1484,irregular,True,0.6624404191970825
+271,xmlab271/source.jpg,Which is the kidney?,Symmetrical to the bone marrow,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1485,symmetrical to the bone marrow,slake:train:1485,symmetrical to the bone marrow,True,0.6452959775924683
+272,xmlab272/source.jpg,What modality is used to take this image?,CT,en,Chest_heart,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1486,ct,slake:train:1486,ct,True,0.44258296489715576
+272,xmlab272/source.jpg,Which part of the body does this image belong to?,Chest,en,Chest_heart,CT,OPEN,vqa,position,"['vhead', '_', '_']",1487,chest,slake:train:1487,chest,True,0.46143031120300293
+272,xmlab272/source.jpg,Does this image look normal?,Yes,en,Chest_heart,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1488,yes,slake:train:1488,no,False,0.6755676865577698
+272,xmlab272/source.jpg,How many organs are there in this image?,3,en,Chest_heart,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",1489,3,slake:train:1489,2,False,0.5073407292366028
+272,xmlab272/source.jpg,What is the largest organ in the picture?,Lung,en,Chest_heart,CT,OPEN,vqa,size,"['vhead', '_', '_']",1490,lung,slake:train:1490,lung,True,0.4822399914264679
+272,xmlab272/source.jpg,Does the picture contain liver?,No,en,Chest_heart,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1491,no,slake:train:1491,yes,False,0.6625136137008667
+272,xmlab272/source.jpg,Does the picture contain kidney?,No,en,Chest_heart,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1492,no,slake:train:1492,no,True,0.6955385208129883
+272,xmlab272/source.jpg,Does the picture contain spleen?,No,en,Chest_heart,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1493,no,slake:train:1493,no,True,0.6440391540527344
+272,xmlab272/source.jpg,Does the picture contain lung?,Yes,en,Chest_heart,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1494,yes,slake:train:1494,yes,True,0.5659713745117188
+272,xmlab272/source.jpg,Does the picture contain heart?,Yes,en,Chest_heart,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1495,yes,slake:train:1495,no,False,0.6627482175827026
+272,xmlab272/source.jpg,"Which is bigger in this image, heart or lung?",Lung,en,Chest_heart,CT,CLOSED,vqa,size,"['vhead', '_', '_']",1496,lung,slake:train:1496,lung,True,0.9373378753662109
+272,xmlab272/source.jpg,What is the rightmost organ in this image?,Left Lung,en,Chest_heart,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1497,left lung,slake:train:1497,left lung,True,0.43870240449905396
+272,xmlab272/source.jpg,What organ is the black part on the left of the image?,Right Lung,en,Chest_heart,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1498,right lung,slake:train:1498,right lung,True,0.5939688682556152
+272,xmlab272/source.jpg,What is the organ on the top of the body in this image?,Heart,en,Chest_heart,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1499,heart,slake:train:1499,heart,True,0.31221187114715576
+272,xmlab272/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Chest_heart,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1500,transverse plane,slake:train:1500,transverse plane,True,0.7329014539718628
+279,xmlab279/source.jpg,What modality is used to take this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1579,ct,slake:train:1579,ct,True,0.44258296489715576
+279,xmlab279/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1580,abdomen,slake:train:1580,chest,False,0.46143031120300293
+279,xmlab279/source.jpg,What is the largest organ in the picture?,Large Bowel,en,Abdomen,CT,OPEN,vqa,size,"['vhead', '_', '_']",1581,large bowel,slake:train:1581,lung,False,0.4822399914264679
+279,xmlab279/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1582,yes,slake:train:1582,yes,True,0.6625136137008667
+279,xmlab279/source.jpg,Does the picture contain kidney?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1583,yes,slake:train:1583,no,False,0.6955385208129883
+279,xmlab279/source.jpg,Does the picture contain spleen?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1584,no,slake:train:1584,no,True,0.6440391540527344
+279,xmlab279/source.jpg,Does the picture contain lung?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1585,no,slake:train:1585,yes,False,0.5659713745117188
+279,xmlab279/source.jpg,Does the picture contain heart?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1586,no,slake:train:1586,no,True,0.6627482175827026
+279,xmlab279/source.jpg,How many kidneys in this image?,2,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",1587,2,slake:train:1587,0,False,0.5534636974334717
+279,xmlab279/source.jpg,Is the liver healthy?,Yes,en,Abdomen,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1588,yes,slake:train:1588,yes,True,0.5614292025566101
+279,xmlab279/source.jpg,"Which is bigger in this image, liver or kidney?",Kidney,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",1589,kidney,slake:train:1589,liver,False,0.5955790281295776
+279,xmlab279/source.jpg,What is the rightmost organ in this image?,Large Bowel,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1590,large bowel,slake:train:1590,left lung,False,0.43870240449905396
+279,xmlab279/source.jpg,What is the organ on the top of the body in this image?,Large Bowel,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1591,large bowel,slake:train:1591,heart,False,0.31221187114715576
+279,xmlab279/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Abdomen,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1592,transverse plane,slake:train:1592,transverse plane,True,0.7329014539718628
+286,xmlab286/source.jpg,What modality is used to take this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1674,ct,slake:train:1674,ct,True,0.44258296489715576
+286,xmlab286/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1675,abdomen,slake:train:1675,chest,False,0.46143031120300293
+286,xmlab286/source.jpg,Is this image abnormal?,Yes,en,Abdomen,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1676,yes,slake:train:1676,yes,True,0.7139861583709717
+286,xmlab286/source.jpg,What is the largest organ in the picture?,Liver,en,Abdomen,CT,OPEN,vqa,size,"['vhead', '_', '_']",1677,liver,slake:train:1677,lung,False,0.4822399914264679
+286,xmlab286/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1678,yes,slake:train:1678,yes,True,0.6625136137008667
+286,xmlab286/source.jpg,Does the picture contain kidney?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1679,yes,slake:train:1679,no,False,0.6955385208129883
+286,xmlab286/source.jpg,Does the picture contain spleen?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1680,no,slake:train:1680,no,True,0.6440391540527344
+286,xmlab286/source.jpg,Does the picture contain lung?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1681,no,slake:train:1681,yes,False,0.5659713745117188
+286,xmlab286/source.jpg,Does the picture contain heart?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1682,no,slake:train:1682,no,True,0.6627482175827026
+286,xmlab286/source.jpg,What diseases are included in the picture?,"Liver Cancer, Kidney Cancer",en,Abdomen,CT,OPEN,vqa,abnormality,"['vhead', '_', '_']",1683,"liver cancer, kidney cancer",slake:train:1683,liver cancer,False,0.13078956305980682
+286,xmlab286/source.jpg,Where is/are the abnormality located?,"Liver, Kidney",en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1684,"liver, kidney",slake:train:1684,liver,False,0.1376795619726181
+286,xmlab286/source.jpg,How many kidneys in this image?,1,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",1685,1,slake:train:1685,0,False,0.5534636974334717
+286,xmlab286/source.jpg,Is the kidney healthy?,No,en,Abdomen,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1686,no,slake:train:1686,no,True,0.6671880483627319
+286,xmlab286/source.jpg,Does the kidneys look abnormal?,Yes,en,Abdomen,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1687,yes,slake:train:1687,yes,True,0.6026816964149475
+286,xmlab286/source.jpg,What is the rightmost organ in this image?,Left Kidney,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1688,left kidney,slake:train:1688,left lung,False,0.43870240449905396
+286,xmlab286/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Abdomen,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1689,transverse plane,slake:train:1689,transverse plane,True,0.7329014539718628
+286,xmlab286/source.jpg,Which is the liver?,Left,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1690,left,slake:train:1690,left and top,False,0.25233638286590576
+286,xmlab286/source.jpg,Does the patient have liver cancer?,Yes,en,Abdomen,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1691,yes,slake:train:1691,no,False,0.5015957355499268
+287,xmlab287/source.jpg,What modality is used to take this image?,CT,en,Chest_lung,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1692,ct,slake:train:1692,ct,True,0.44258296489715576
+287,xmlab287/source.jpg,Which part of the body does this image belong to?,Chest,en,Chest_lung,CT,OPEN,vqa,position,"['vhead', '_', '_']",1693,chest,slake:train:1693,chest,True,0.46143031120300293
+287,xmlab287/source.jpg,How many organs are there in this image?,2,en,Chest_lung,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",1694,2,slake:train:1694,2,True,0.5073407292366028
+287,xmlab287/source.jpg,What is the largest organ in the picture?,Liver,en,Chest_lung,CT,OPEN,vqa,size,"['vhead', '_', '_']",1695,liver,slake:train:1695,lung,False,0.4822399914264679
+287,xmlab287/source.jpg,Does the picture contain lung?,Yes,en,Chest_lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1696,yes,slake:train:1696,yes,True,0.5659713745117188
+287,xmlab287/source.jpg,Does the picture contain heart?,No,en,Chest_lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1697,no,slake:train:1697,no,True,0.6627482175827026
+287,xmlab287/source.jpg,Does the picture contain esophagus?,Yes,en,Chest_lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1698,yes,slake:train:1698,yes,True,0.5347930788993835
+287,xmlab287/source.jpg,What organ is the black part of the image?,Lung,en,Chest_lung,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1699,lung,slake:train:1699,right lung,False,0.4020032584667206
+287,xmlab287/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Chest_lung,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1700,transverse plane,slake:train:1700,transverse plane,True,0.7329014539718628
+287,xmlab287/source.jpg,What does the black hole located at the top of the body represent?,Esophagus,en,Chest_lung,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1701,esophagus,slake:train:1701,stomach,False,0.5614370107650757
+288,xmlab288/source.jpg,What modality is used to take this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",1702,ct,slake:train:1702,ct,True,0.44258296489715576
+288,xmlab288/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1703,abdomen,slake:train:1703,chest,False,0.46143031120300293
+288,xmlab288/source.jpg,What is the largest organ in the picture?,Liver,en,Abdomen,CT,OPEN,vqa,size,"['vhead', '_', '_']",1704,liver,slake:train:1704,lung,False,0.4822399914264679
+288,xmlab288/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1705,yes,slake:train:1705,yes,True,0.6625136137008667
+288,xmlab288/source.jpg,Does the picture contain kidney?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1706,no,slake:train:1706,no,True,0.6955385208129883
+288,xmlab288/source.jpg,Does the picture contain spleen?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1707,yes,slake:train:1707,no,False,0.6440391540527344
+288,xmlab288/source.jpg,Does the picture contain lung?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",1708,yes,slake:train:1708,yes,True,0.5659713745117188
+288,xmlab288/source.jpg,Where is the liver?,Upper Left,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",1709,upper left,slake:train:1709,left,False,0.560662031173706
+288,xmlab288/source.jpg,What organ is the gray part on the right of the image?,Spleen,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1710,spleen,slake:train:1710,liver,False,0.7081987857818604
+288,xmlab288/source.jpg,What organ is the black part on the left of the image?,Right Lung,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1711,right lung,slake:train:1711,right lung,True,0.5939688682556152
+288,xmlab288/source.jpg,What is the organ on the top of the body in this image?,"Liver, Stomach",en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",1712,"liver, stomach",slake:train:1712,heart,False,0.31221187114715576
+288,xmlab288/source.jpg,What is the scanning plane of this image?,Transverse  Plane,en,Abdomen,CT,OPEN,vqa,plane,"['vhead', '_', '_']",1713,transverse plane,slake:train:1713,transverse plane,True,0.7329014539718628
+288,xmlab288/source.jpg,Does the patient have liver cancer?,No,en,Abdomen,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1714,no,slake:train:1714,no,True,0.5015957355499268
+295,xmlab295/source.jpg,Is this an MRI scan?,No,en,Lung,X-Ray,CLOSED,vqa,modality,"['vhead', '_', '_']",1792,no,slake:train:1792,no,True,0.6241422891616821
+295,xmlab295/source.jpg,Is this sagittal plane?,No,en,Lung,X-Ray,CLOSED,vqa,plane,"['vhead', '_', '_']",1793,no,slake:train:1793,no,True,0.9436442852020264
+295,xmlab295/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",1794,chest,slake:train:1794,chest,True,0.46143031120300293
+295,xmlab295/source.jpg,Which lobe is abnormal in this image?,Right,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",1795,right,slake:train:1795,right,True,0.5213302373886108
+295,xmlab295/source.jpg,What part of the lung is the nodule located in?,Upper Right Lung,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",1796,upper right lung,slake:train:1796,lower right lung,False,0.3878284990787506
+295,xmlab295/source.jpg,What organ system is primarily present in this image?,Chest,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",1797,chest,slake:train:1797,chest,True,0.7172618508338928
+295,xmlab295/source.jpg,Which organs appear in pairs?,Lung,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",1798,lung,slake:train:1798,lung,True,0.8638538718223572
+295,xmlab295/source.jpg,Is/Are there abnormalities in the patient's left lung?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1799,no,slake:train:1799,yes,False,0.7818025946617126
+295,xmlab295/source.jpg,Is this image normal?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1800,no,slake:train:1800,no,True,0.7812202572822571
+295,xmlab295/source.jpg,Can nodule be observed on the lower left lung in this picture?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1801,no,slake:train:1801,no,True,0.8503009080886841
+295,xmlab295/source.jpg,What color is the lung in the picture?,Black,en,Lung,X-Ray,OPEN,vqa,color,"['vhead', '_', '_']",1802,black,slake:train:1802,black,True,0.9802993535995483
+295,xmlab295/source.jpg,How many organs are there in this image?,2,en,Lung,X-Ray,OPEN,vqa,quantity,"['vhead', '_', '_']",1803,2,slake:train:1803,2,True,0.5073407292366028
+295,xmlab295/source.jpg,What is the effect of the main organ in this picture?,Breathe,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'effect', 'ktail']",1804,breathe,slake:train:1804,breathe,True,0.9621770977973938
+295,xmlab295/source.jpg,How to prevent the occurrence of the disease on the upper right lobe of lung in this image?,"Quit smoking, enhance physical fitness",en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'prevent', 'ktail']",1805,"quit smoking, enhance physical fitness",slake:train:1805,keep healthy,False,0.2823631167411804
+295,xmlab295/source.jpg,Which organs/organ in the picture belong to the circulatory system?,Heart,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'belong to', 'circulatory system']",1806,heart,slake:train:1806,heart,True,0.941836416721344
+308,xmlab308/source.jpg,How was this image taken?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",1942,x-ray,slake:train:1942,x-ray,True,0.42258864641189575
+308,xmlab308/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",Coronal Plane,en,Lung,X-Ray,CLOSED,vqa,plane,"['vhead', '_', '_']",1943,coronal plane,slake:train:1943,coronal plane,True,0.5901361703872681
+308,xmlab308/source.jpg,Where does the image represent in the body?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",1944,chest,slake:train:1944,head,False,0.38592639565467834
+308,xmlab308/source.jpg,Where is the abnormality in this image?,Heart,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",1945,heart,slake:train:1945,lower left lung,False,0.3624892234802246
+308,xmlab308/source.jpg,Where is the cardiomegaly in this image?,Heart,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",1946,heart,slake:train:1946,heart,True,0.7885137796401978
+308,xmlab308/source.jpg,Which organ system is imaged?,Chest,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",1947,chest,slake:train:1947,chest,True,0.5391449332237244
+308,xmlab308/source.jpg,What organ system is pictured?,Chest,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",1948,chest,slake:train:1948,chest,True,0.6174058318138123
+308,xmlab308/source.jpg,Is/Are there abnormalities in the patient's right lung?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1949,no,slake:train:1949,yes,False,0.79638671875
+308,xmlab308/source.jpg,What disease is/are shown on the heart?,Cardiomegaly,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",1950,cardiomegaly,slake:train:1950,heart,False,0.3930409252643585
+308,xmlab308/source.jpg,Can mass be observed on the lower right lung in this picture?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",1951,no,slake:train:1951,no,True,0.612947404384613
+308,xmlab308/source.jpg,What color does the left lung show in the picture?,Black,en,Lung,X-Ray,OPEN,vqa,color,"['vhead', '_', '_']",1952,black,slake:train:1952,black,True,0.9764743447303772
+308,xmlab308/source.jpg,How many lungs are shown in this image?,2,en,Lung,X-Ray,OPEN,vqa,quantity,"['vhead', '_', '_']",1953,2,slake:train:1953,2,True,0.8947142958641052
+308,xmlab308/source.jpg,What is the effect of the main organ in this picture?,Breathe,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'effect', 'ktail']",1954,breathe,slake:train:1954,breathe,True,0.9621770977973938
+308,xmlab308/source.jpg,What kind of symptoms will the disease on the heart bring to the patient in this image?,"Chest tightness, arrhythmia",en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'symptom', 'ktail']",1955,"chest tightness, arrhythmia",slake:train:1955,"chest tightness, arrhythmia",True,0.6304116249084473
+308,xmlab308/source.jpg,Which organs/organ in the picture belong to the circulatory system?,Heart,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'belong to', 'circulatory system']",1956,heart,slake:train:1956,heart,True,0.941836416721344
+317,xmlab317/source.jpg,Is this a CT scan?,No,en,Lung,X-Ray,CLOSED,vqa,modality,"['vhead', '_', '_']",2028,no,slake:train:2028,no,True,0.689558744430542
+317,xmlab317/source.jpg,Is this sagittal plane?,No,en,Lung,X-Ray,CLOSED,vqa,plane,"['vhead', '_', '_']",2029,no,slake:train:2029,no,True,0.9436442852020264
+317,xmlab317/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2030,chest,slake:train:2030,chest,True,0.46143031120300293
+317,xmlab317/source.jpg,"Which side of lung is abnormal in this image,left or right?",Right,en,Lung,X-Ray,CLOSED,vqa,position,"['vhead', '_', '_']",2031,right,slake:train:2031,left,False,0.627029538154602
+317,xmlab317/source.jpg,Where is the pulmonary nodule in this image?,Right Lung,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2032,right lung,slake:train:2032,lower right lung,False,0.22145065665245056
+317,xmlab317/source.jpg,What is the organ system visualized?,Chest,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2033,chest,slake:train:2033,head,False,0.49415725469589233
+317,xmlab317/source.jpg,What is the main organ in the image?,Lung,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2034,lung,slake:train:2034,brain,False,0.4723486602306366
+317,xmlab317/source.jpg,Is this image normal?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2035,no,slake:train:2035,no,True,0.7812202572822571
+317,xmlab317/source.jpg,Is/Are there abnormalities in the patient's right lung?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2036,yes,slake:train:2036,yes,True,0.79638671875
+317,xmlab317/source.jpg,Can nodule be observed on the lower left lung in this picture?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2037,no,slake:train:2037,no,True,0.8503009080886841
+317,xmlab317/source.jpg,What color does the left lung show in the picture?,Black,en,Lung,X-Ray,OPEN,vqa,color,"['vhead', '_', '_']",2038,black,slake:train:2038,black,True,0.9764743447303772
+317,xmlab317/source.jpg,How many lungs are shown in this image?,2,en,Lung,X-Ray,OPEN,vqa,quantity,"['vhead', '_', '_']",2039,2,slake:train:2039,2,True,0.8947142958641052
+317,xmlab317/source.jpg,What is the effect of the main organ in this picture?,Breathe,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'effect', 'ktail']",2040,breathe,slake:train:2040,breathe,True,0.9621770977973938
+317,xmlab317/source.jpg,How to treat the disease located on the right of lung in this image?,"Medical treatment, surgical treatment",en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'treat', 'ktail']",2041,"medical treatment, surgical treatment",slake:train:2041,"medical treatment, surgical treatment",True,0.6408483982086182
+317,xmlab317/source.jpg,Which organs/organ is part of the circulatory system in this image?,Heart,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'part of', 'circulatory system']",2042,heart,slake:train:2042,heart,True,0.9404376745223999
+319,xmlab319/source.jpg,What modality is shown in this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",2058,x-ray,slake:train:2058,ct,False,0.39603471755981445
+319,xmlab319/source.jpg,Is this sagittal plane?,No,en,Lung,X-Ray,CLOSED,vqa,plane,"['vhead', '_', '_']",2059,no,slake:train:2059,no,True,0.9436442852020264
+319,xmlab319/source.jpg,Which part of the human body is the organ located in the image?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2060,chest,slake:train:2060,chest,True,0.47873154282569885
+319,xmlab319/source.jpg,Where is the abnormality in this image?,Upper Right Lung,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2061,upper right lung,slake:train:2061,lower left lung,False,0.3624892234802246
+319,xmlab319/source.jpg,What part of the lung is the mass located in?,Upper Right Lung,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2062,upper right lung,slake:train:2062,lung,False,0.19671937823295593
+319,xmlab319/source.jpg,Which organs appear in pairs?,Lung,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2063,lung,slake:train:2063,lung,True,0.8638538718223572
+319,xmlab319/source.jpg,Is this a study of the chest?,Yes,en,Lung,X-Ray,CLOSED,vqa,organ,"['vhead', '_', '_']",2064,yes,slake:train:2064,yes,True,0.676009476184845
+319,xmlab319/source.jpg,What disease is/are shown on the right of lung?,Pulmonary Mass,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",2065,pulmonary mass,slake:train:2065,pulmonary mass,True,0.2745303809642792
+319,xmlab319/source.jpg,Is the lung normal appearing?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2066,no,slake:train:2066,no,True,0.8617149591445923
+319,xmlab319/source.jpg,Can mass be observed on the lower right lung in this picture?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2067,no,slake:train:2067,no,True,0.612947404384613
+319,xmlab319/source.jpg,What color is the lung in the picture?,Black,en,Lung,X-Ray,OPEN,vqa,color,"['vhead', '_', '_']",2068,black,slake:train:2068,black,True,0.9802993535995483
+319,xmlab319/source.jpg,How many existing heart in this image?,1,en,Lung,X-Ray,OPEN,vqa,quantity,"['vhead', '_', '_']",2069,1,slake:train:2069,1,True,0.8344606161117554
+319,xmlab319/source.jpg,What is the function of the main organ in this picture?,Breathe,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'function', 'ktail']",2070,breathe,slake:train:2070,breathe,True,0.9678280353546143
+319,xmlab319/source.jpg,What is the main cause of the disease on the upper right of the lung in the picture?,"Pulmonary infection, lung tumor, tuberculosis and other diseases",en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'cause', 'ktail']",2071,"pulmonary infection, lung tumor, tuberculosis and other diseases",slake:train:2071,bacterial infection,False,0.2660159170627594
+319,xmlab319/source.jpg,Which organs/organ in the picture belong to the circulatory system?,Heart,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'belong to', 'circulatory system']",2072,heart,slake:train:2072,heart,True,0.941836416721344
+32,xmlab32/source.jpg,What modality is used to take this image?,MRI,en,Abdomen,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",2073,mri,slake:train:2073,ct,False,0.44258296489715576
+32,xmlab32/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,MRI,OPEN,vqa,position,"['vhead', '_', '_']",2074,abdomen,slake:train:2074,chest,False,0.46143031120300293
+32,xmlab32/source.jpg,What is the mr weighting in this image?,T1,en,Abdomen,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",2075,t1,slake:train:2075,t2,False,0.7306969165802002
+32,xmlab32/source.jpg,Does the picture contain liver?,Yes,en,Abdomen,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",2076,yes,slake:train:2076,yes,True,0.6625136137008667
+32,xmlab32/source.jpg,Does the picture contain kidney?,Yes,en,Abdomen,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",2077,yes,slake:train:2077,no,False,0.6955385208129883
+32,xmlab32/source.jpg,Does the picture contain spleen?,No,en,Abdomen,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",2078,no,slake:train:2078,no,True,0.6440391540527344
+32,xmlab32/source.jpg,Where is the liver?,Left,en,Abdomen,MRI,OPEN,vqa,position,"['vhead', '_', '_']",2079,left,slake:train:2079,left,True,0.560662031173706
+32,xmlab32/source.jpg,Is the liver healthy?,Yes,en,Abdomen,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2080,yes,slake:train:2080,yes,True,0.5614292025566101
+32,xmlab32/source.jpg,Does the kidneys look abnormal?,No,en,Abdomen,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2081,no,slake:train:2081,yes,False,0.6026816964149475
+32,xmlab32/source.jpg,What is the organ located in the lower right corner?,Left Kidney,en,Abdomen,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",2082,left kidney,slake:train:2082,spleen,False,0.3661370277404785
+32,xmlab32/source.jpg,What is the organ on the left side of this image?,Liver,en,Abdomen,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",2083,liver,slake:train:2083,liver,True,0.5687410831451416
+326,xmlab326/source.jpg,Is this image taken via X-Ray?,Yes,en,Lung,X-Ray,CLOSED,vqa,modality,"['vhead', '_', '_']",2129,yes,slake:train:2129,no,False,0.5191747546195984
+326,xmlab326/source.jpg,Is this a coronal section?,Yes,en,Lung,X-Ray,CLOSED,vqa,plane,"['vhead', '_', '_']",2130,yes,slake:train:2130,no,False,0.7399557828903198
+326,xmlab326/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2131,chest,slake:train:2131,chest,True,0.5756583213806152
+326,xmlab326/source.jpg,"Which side of lung is abnormal in this image,left or right?",Right,en,Lung,X-Ray,CLOSED,vqa,position,"['vhead', '_', '_']",2132,right,slake:train:2132,left,False,0.627029538154602
+326,xmlab326/source.jpg,Where is the mass in this image?,Upper Right Lung,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2133,upper right lung,slake:train:2133,lower left lung,False,0.27663055062294006
+326,xmlab326/source.jpg,What is the main organ in the image?,Lung,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2134,lung,slake:train:2134,brain,False,0.4723486602306366
+326,xmlab326/source.jpg,Which organs appear in pairs?,Lung,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2135,lung,slake:train:2135,lung,True,0.8638538718223572
+326,xmlab326/source.jpg,Does the patient have any abnormalities?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2136,yes,slake:train:2136,yes,True,0.9424911141395569
+326,xmlab326/source.jpg,Is/Are there abnormalities in the patient's right lung?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2137,yes,slake:train:2137,yes,True,0.79638671875
+326,xmlab326/source.jpg,Can mass be observed on the upper right lung in this picture?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2138,yes,slake:train:2138,no,False,0.5768467783927917
+326,xmlab326/source.jpg,What color does the right lung show in the picture?,Black,en,Lung,X-Ray,OPEN,vqa,color,"['vhead', '_', '_']",2139,black,slake:train:2139,black,True,0.9726382493972778
+326,xmlab326/source.jpg,How many organs are there in this image?,2,en,Lung,X-Ray,OPEN,vqa,quantity,"['vhead', '_', '_']",2140,2,slake:train:2140,2,True,0.5073407292366028
+326,xmlab326/source.jpg,What is the function of the main organ in this picture?,Breathe,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'function', 'ktail']",2141,breathe,slake:train:2141,breathe,True,0.9678280353546143
+326,xmlab326/source.jpg,What is the main cause of the disease on the upper right of the lung in the picture?,"Pulmonary infection, lung tumor, tuberculosis and other diseases",en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'cause', 'ktail']",2142,"pulmonary infection, lung tumor, tuberculosis and other diseases",slake:train:2142,bacterial infection,False,0.2660159170627594
+326,xmlab326/source.jpg,Which organs/organ in the picture belong to the circulatory system?,Heart,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'belong to', 'circulatory system']",2143,heart,slake:train:2143,heart,True,0.941836416721344
+339,xmlab339/source.jpg,What modality is used to take this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",2289,x-ray,slake:train:2289,ct,False,0.44258296489715576
+339,xmlab339/source.jpg,What is the scanning plane of this image?,Coronal Plane,en,Lung,X-Ray,OPEN,vqa,plane,"['vhead', '_', '_']",2290,coronal plane,slake:train:2290,transverse plane,False,0.7329014539718628
+339,xmlab339/source.jpg,Where does the picture show?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2291,chest,slake:train:2291,chest,True,0.4067351818084717
+339,xmlab339/source.jpg,Where is/are the abnormality located in this picture?,Left Lung,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2292,left lung,slake:train:2292,lower left lung,False,0.2812402844429016
+339,xmlab339/source.jpg,Where is the nodule in this image?,Left Lung,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2293,left lung,slake:train:2293,lower right lung,False,0.17902831733226776
+339,xmlab339/source.jpg,Which organs appear in pairs?,Lung,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2294,lung,slake:train:2294,lung,True,0.8638538718223572
+339,xmlab339/source.jpg,Is this a study of the neck?,No,en,Lung,X-Ray,CLOSED,vqa,organ,"['vhead', '_', '_']",2295,no,slake:train:2295,no,True,0.6328268051147461
+339,xmlab339/source.jpg,What diseases are included in the picture?,Pulmonary Nodule,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",2296,pulmonary nodule,slake:train:2296,liver cancer,False,0.13078956305980682
+339,xmlab339/source.jpg,Is the lung abnormal?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2297,yes,slake:train:2297,yes,True,0.8187028765678406
+339,xmlab339/source.jpg,Can nodule be observed on the left lung in this picture?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2298,yes,slake:train:2298,no,False,0.7698258757591248
+339,xmlab339/source.jpg,What color does the left lung show in the picture?,Black,en,Lung,X-Ray,OPEN,vqa,color,"['vhead', '_', '_']",2299,black,slake:train:2299,black,True,0.9764743447303772
+339,xmlab339/source.jpg,How many organs are there in this image?,2,en,Lung,X-Ray,OPEN,vqa,quantity,"['vhead', '_', '_']",2300,2,slake:train:2300,2,True,0.5073407292366028
+339,xmlab339/source.jpg,What can the organ with black color in this image be used for?,Breathe,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'be used for', 'ktail']",2301,breathe,slake:train:2301,breathe,True,0.9775381684303284
+339,xmlab339/source.jpg,How to treat the disease located on the left of lung in this image?,"Medical treatment, surgical treatment",en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'treat', 'ktail']",2302,"medical treatment, surgical treatment",slake:train:2302,"medical treatment, surgical treatment",True,0.5930624008178711
+339,xmlab339/source.jpg,Which organs/organ is part of the respiratory system in this image?,Lung,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'part of', 'respiratory system']",2303,lung,slake:train:2303,lung,True,0.9505250453948975
+342,xmlab342/source.jpg,Is this image taken via X-Ray?,Yes,en,Lung,X-Ray,CLOSED,vqa,modality,"['vhead', '_', '_']",2334,yes,slake:train:2334,no,False,0.5191747546195984
+342,xmlab342/source.jpg,In what plane is this image scanned?,Coronal Plane,en,Lung,X-Ray,OPEN,vqa,plane,"['vhead', '_', '_']",2335,coronal plane,slake:train:2335,transverse plane,False,0.5974727272987366
+342,xmlab342/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2336,chest,slake:train:2336,chest,True,0.5756583213806152
+342,xmlab342/source.jpg,Where is the abnormality in this image?,Upper Left Lung,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2337,upper left lung,slake:train:2337,lower left lung,False,0.3624892234802246
+342,xmlab342/source.jpg,Where is the nodule?,Upper Left Lung,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2338,upper left lung,slake:train:2338,no,False,0.23780123889446259
+342,xmlab342/source.jpg,What is the organ system visualized?,Chest,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2339,chest,slake:train:2339,head,False,0.49415725469589233
+342,xmlab342/source.jpg,What organ system is pictured?,Chest,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2340,chest,slake:train:2340,chest,True,0.6174058318138123
+342,xmlab342/source.jpg,What diseases are included in the picture?,Pulmonary Nodule,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",2341,pulmonary nodule,slake:train:2341,liver cancer,False,0.13078956305980682
+342,xmlab342/source.jpg,Is the lung abnormal?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2342,yes,slake:train:2342,yes,True,0.8187028765678406
+342,xmlab342/source.jpg,Can nodule be observed on the upper right lung in this picture?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2343,no,slake:train:2343,no,True,0.8569092154502869
+342,xmlab342/source.jpg,What color is the lung in the picture?,Black,en,Lung,X-Ray,OPEN,vqa,color,"['vhead', '_', '_']",2344,black,slake:train:2344,black,True,0.9802993535995483
+342,xmlab342/source.jpg,How many lungs are shown in this image?,2,en,Lung,X-Ray,OPEN,vqa,quantity,"['vhead', '_', '_']",2345,2,slake:train:2345,2,True,0.8947142958641052
+342,xmlab342/source.jpg,What can the organ with black color in this image be used for?,Breathe,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'be used for', 'ktail']",2346,breathe,slake:train:2346,breathe,True,0.9775381684303284
+342,xmlab342/source.jpg,What is the main cause of the disease on the upper left of the lung in the picture?,"Pulmonary infection, chronic irritation",en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'cause', 'ktail']",2347,"pulmonary infection, chronic irritation",slake:train:2347,bacterial infection,False,0.26046642661094666
+342,xmlab342/source.jpg,Which organs/organ in the picture belong to the circulatory system?,Heart,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'belong to', 'circulatory system']",2348,heart,slake:train:2348,heart,True,0.941836416721344
+354,xmlab354/source.jpg,What modality is shown in this image?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",2421,x-ray,slake:train:2421,ct,False,0.39603471755981445
+354,xmlab354/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",Coronal Plane,en,Lung,X-Ray,CLOSED,vqa,plane,"['vhead', '_', '_']",2422,coronal plane,slake:train:2422,coronal plane,True,0.5901361703872681
+354,xmlab354/source.jpg,Which part of the human body is the organ located in the image?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2423,chest,slake:train:2423,chest,True,0.47873154282569885
+354,xmlab354/source.jpg,Which side of lung is abnormal in this image?,Left,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2424,left,slake:train:2424,both,False,0.4437602758407593
+354,xmlab354/source.jpg,What part of the lung is the infiltration located in?,Lower Left Lung,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2425,lower left lung,slake:train:2425,lower left lung,True,0.4280320405960083
+354,xmlab354/source.jpg,Which organ system is imaged?,Chest,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2426,chest,slake:train:2426,chest,True,0.5391449332237244
+354,xmlab354/source.jpg,What is the organ system visualized?,Chest,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2427,chest,slake:train:2427,head,False,0.49415725469589233
+354,xmlab354/source.jpg,Is this image normal?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2428,no,slake:train:2428,no,True,0.7812202572822571
+354,xmlab354/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2429,no,slake:train:2429,no,True,0.8368622064590454
+354,xmlab354/source.jpg,Can infiltration be observed on the lower right lung in this picture?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2430,no,slake:train:2430,no,True,0.7757612466812134
+354,xmlab354/source.jpg,What color does the left lung show in the picture?,Black,en,Lung,X-Ray,OPEN,vqa,color,"['vhead', '_', '_']",2431,black,slake:train:2431,black,True,0.9764743447303772
+354,xmlab354/source.jpg,How many lungs are shown in this image?,2,en,Lung,X-Ray,OPEN,vqa,quantity,"['vhead', '_', '_']",2432,2,slake:train:2432,2,True,0.8947142958641052
+354,xmlab354/source.jpg,What is the effect of the center organ in this picture?,Promote blood flow,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'effect', 'ktail']",2433,promote blood flow,slake:train:2433,promote blood flow,True,0.8224219679832458
+354,xmlab354/source.jpg,How to treat the disease located on the left of lung in this image?,Medical treatment,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'treat', 'ktail']",2434,medical treatment,slake:train:2434,"medical treatment, surgical treatment",False,0.5930624008178711
+354,xmlab354/source.jpg,Which organs/organ is part of the respiratory system in this image?,Lung,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'part of', 'respiratory system']",2435,lung,slake:train:2435,lung,True,0.9505250453948975
+368,xmlab368/source.jpg,What imaging modality was used?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",2553,x-ray,slake:train:2553,mri,False,0.42091450095176697
+368,xmlab368/source.jpg,What scanning plane does this image belong to?,Coronal Plane,en,Lung,X-Ray,OPEN,vqa,plane,"['vhead', '_', '_']",2554,coronal plane,slake:train:2554,transverse plane,False,0.516842782497406
+368,xmlab368/source.jpg,Where does the image represent in the body?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2555,chest,slake:train:2555,head,False,0.38592639565467834
+368,xmlab368/source.jpg,Where is the abnormality in this image?,Heart,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2556,heart,slake:train:2556,lower left lung,False,0.3624892234802246
+368,xmlab368/source.jpg,Where is the cardiomegaly located in this image?,Heart,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2557,heart,slake:train:2557,heart,True,0.932263970375061
+368,xmlab368/source.jpg,Is this a study of the chest?,Yes,en,Lung,X-Ray,CLOSED,vqa,organ,"['vhead', '_', '_']",2558,yes,slake:train:2558,yes,True,0.676009476184845
+368,xmlab368/source.jpg,Is this a study of the pelvic cavity?,No,en,Lung,X-Ray,CLOSED,vqa,organ,"['vhead', '_', '_']",2559,no,slake:train:2559,no,True,0.8900472521781921
+368,xmlab368/source.jpg,What diseases are included in the picture?,Cardiomegaly,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",2560,cardiomegaly,slake:train:2560,liver cancer,False,0.13078956305980682
+368,xmlab368/source.jpg,What disease is/are shown in this image?,Cardiomegaly,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",2561,cardiomegaly,slake:train:2561,"brain edema, brain enhancing tumor, brain non-enhancing tumor",False,0.15344393253326416
+368,xmlab368/source.jpg,Can cardiomegaly be observed on the left lung in this picture?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2562,yes,slake:train:2562,no,False,0.5588194727897644
+368,xmlab368/source.jpg,What color does the left lung show in the picture?,Black,en,Lung,X-Ray,OPEN,vqa,color,"['vhead', '_', '_']",2563,black,slake:train:2563,black,True,0.9764743447303772
+368,xmlab368/source.jpg,How many existing heart in this image?,1,en,Lung,X-Ray,OPEN,vqa,quantity,"['vhead', '_', '_']",2564,1,slake:train:2564,1,True,0.8344606161117554
+368,xmlab368/source.jpg,How much damage will be caused to the body taking such an image?,A Little,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'damage', 'ktail']",2565,a little,slake:train:2565,none,False,0.35601213574409485
+368,xmlab368/source.jpg,What is the main cause of the disease on the left of the lung in the picture?,"Hypertension, dilated cardiomyopathy",en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'cause', 'ktail']",2566,"hypertension, dilated cardiomyopathy",slake:train:2566,bacterial infection,False,0.22484828531742096
+368,xmlab368/source.jpg,Which organs/organ is part of the respiratory system in this image?,Lung,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'part of', 'respiratory system']",2567,lung,slake:train:2567,lung,True,0.9505250453948975
+382,xmlab382/source.jpg,Is this image taken via MRI?,No,en,Lung,X-Ray,CLOSED,vqa,modality,"['vhead', '_', '_']",2709,no,slake:train:2709,no,True,0.6836069822311401
+382,xmlab382/source.jpg,In what plane is this image scanned?,Coronal Plane,en,Lung,X-Ray,OPEN,vqa,plane,"['vhead', '_', '_']",2710,coronal plane,slake:train:2710,transverse plane,False,0.5974727272987366
+382,xmlab382/source.jpg,Where does the picture show?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2711,chest,slake:train:2711,chest,True,0.4067351818084717
+382,xmlab382/source.jpg,Which lobe is normal in this image?,Right,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2712,right,slake:train:2712,right,True,0.6208972334861755
+382,xmlab382/source.jpg,Where is the pneumonia?,Lower Left Lung,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2713,lower left lung,slake:train:2713,lower left lung,True,0.39357784390449524
+382,xmlab382/source.jpg,Which organ system is imaged?,Chest,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2714,chest,slake:train:2714,chest,True,0.5391449332237244
+382,xmlab382/source.jpg,What is the main organ in the image?,Lung,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2715,lung,slake:train:2715,brain,False,0.4723486602306366
+382,xmlab382/source.jpg,What diseases are included in the picture?,Pneumonia,en,Lung,X-Ray,OPEN,vqa,abnormality,"['vhead', '_', '_']",2716,pneumonia,slake:train:2716,liver cancer,False,0.13078956305980682
+382,xmlab382/source.jpg,Does the lung look abnormal?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2717,yes,slake:train:2717,yes,True,0.8024768233299255
+382,xmlab382/source.jpg,Can pneumonia be observed on the upper left lung in this picture?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2718,no,slake:train:2718,no,True,0.755750298500061
+382,xmlab382/source.jpg,What color is the lung in the picture?,Black,en,Lung,X-Ray,OPEN,vqa,color,"['vhead', '_', '_']",2719,black,slake:train:2719,black,True,0.9802993535995483
+382,xmlab382/source.jpg,How many organs are there in this image?,2,en,Lung,X-Ray,OPEN,vqa,quantity,"['vhead', '_', '_']",2720,2,slake:train:2720,2,True,0.5073407292366028
+382,xmlab382/source.jpg,What is the effect of the center organ in this picture?,Promote blood flow,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'effect', 'ktail']",2721,promote blood flow,slake:train:2721,promote blood flow,True,0.8224219679832458
+382,xmlab382/source.jpg,How to prevent the occurrence of the disease on the lower left lobe of lung in this image?,"Pay attention to prevent cold and keep warm, enhance physical fitness",en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'prevent', 'ktail']",2722,"pay attention to prevent cold and keep warm, enhance physical fitness",slake:train:2722,keep healthy,False,0.3314322233200073
+382,xmlab382/source.jpg,Which organs/organ in the picture belong to the circulatory system?,Heart,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'belong to', 'circulatory system']",2723,heart,slake:train:2723,heart,True,0.941836416721344
+388,xmlab388/source.jpg,How was this image taken?,X-Ray,en,Lung,X-Ray,OPEN,vqa,modality,"['vhead', '_', '_']",2754,x-ray,slake:train:2754,x-ray,True,0.42258864641189575
+388,xmlab388/source.jpg,Is this sagittal plane?,No,en,Lung,X-Ray,CLOSED,vqa,plane,"['vhead', '_', '_']",2755,no,slake:train:2755,no,True,0.9436442852020264
+388,xmlab388/source.jpg,Where does the image represent in the body?,Chest,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2756,chest,slake:train:2756,head,False,0.38592639565467834
+388,xmlab388/source.jpg,Which lobe is abnormal in this image?,Right,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2757,right,slake:train:2757,right,True,0.5213302373886108
+388,xmlab388/source.jpg,Where is/are the effusion located?,Lower Right Lung,en,Lung,X-Ray,OPEN,vqa,position,"['vhead', '_', '_']",2758,lower right lung,slake:train:2758,lower left lung,False,0.27899909019470215
+388,xmlab388/source.jpg,What organ system is primarily present in this image?,Chest,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2759,chest,slake:train:2759,chest,True,0.7172618508338928
+388,xmlab388/source.jpg,What organ system is pictured?,Chest,en,Lung,X-Ray,OPEN,vqa,organ,"['vhead', '_', '_']",2760,chest,slake:train:2760,chest,True,0.6174058318138123
+388,xmlab388/source.jpg,Is the lung healthy?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2761,no,slake:train:2761,no,True,0.8368622064590454
+388,xmlab388/source.jpg,Is the lung abnormal?,Yes,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2762,yes,slake:train:2762,yes,True,0.8187028765678406
+388,xmlab388/source.jpg,Can effusion be observed on the lower left lung in this picture?,No,en,Lung,X-Ray,CLOSED,vqa,abnormality,"['vhead', '_', '_']",2763,no,slake:train:2763,no,True,0.627996563911438
+388,xmlab388/source.jpg,What color does the right lung show in the picture?,Black,en,Lung,X-Ray,OPEN,vqa,color,"['vhead', '_', '_']",2764,black,slake:train:2764,black,True,0.9726382493972778
+388,xmlab388/source.jpg,How many lungs are shown in this image?,2,en,Lung,X-Ray,OPEN,vqa,quantity,"['vhead', '_', '_']",2765,2,slake:train:2765,2,True,0.8947142958641052
+388,xmlab388/source.jpg,How much damage will be caused to the body taking such an image?,A Little,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'damage', 'ktail']",2766,a little,slake:train:2766,none,False,0.35601213574409485
+388,xmlab388/source.jpg,What is the main cause of the disease on the lower right of the lung in the picture?,"Inflammation, malignant tumor, trauma, etc",en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'cause', 'ktail']",2767,"inflammation, malignant tumor, trauma, etc",slake:train:2767,bacterial infection,False,0.27363282442092896
+388,xmlab388/source.jpg,Which organs/organ is part of the circulatory system in this image?,Heart,en,Lung,X-Ray,OPEN,kvqa,kg,"['vhead', 'part of', 'circulatory system']",2768,heart,slake:train:2768,heart,True,0.9404376745223999
+409,xmlab409/source.jpg,Is this a CT scan?,Yes,en,Brain_Face,CT,CLOSED,vqa,modality,"['vhead', '_', '_']",2980,yes,slake:train:2980,no,False,0.689558744430542
+409,xmlab409/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",Transverse Plane,en,Brain_Face,CT,CLOSED,vqa,plane,"['vhead', '_', '_']",2981,transverse plane,slake:train:2981,coronal plane,False,0.5901361703872681
+409,xmlab409/source.jpg,Where does the picture show?,Head,en,Brain_Face,CT,OPEN,vqa,position,"['vhead', '_', '_']",2982,head,slake:train:2982,chest,False,0.4067351818084717
+409,xmlab409/source.jpg,Where is the tooth in this image?,Top,en,Brain_Face,CT,OPEN,vqa,position,"['vhead', '_', '_']",2983,top,slake:train:2983,u-shaped,False,0.2100895196199417
+409,xmlab409/source.jpg,What organ marks the lower end of the organ system?,Mandible,en,Brain_Face,CT,OPEN,vqa,organ,"['vhead', '_', '_']",2984,mandible,slake:train:2984,head,False,0.21936051547527313
+409,xmlab409/source.jpg,Is this a study of the neck?,No,en,Brain_Face,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",2985,no,slake:train:2985,no,True,0.6328268051147461
+409,xmlab409/source.jpg,Is there small bowel in this image?,No,en,Brain_Face,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",2986,no,slake:train:2986,no,True,0.5501605868339539
+409,xmlab409/source.jpg,Does the trachea exist in this picture?,No,en,Brain_Face,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",2987,no,slake:train:2987,no,True,0.6725469827651978
+409,xmlab409/source.jpg,What color does the spinal cord show in the picture?,Gray,en,Brain_Face,CT,OPEN,vqa,color,"['vhead', '_', '_']",2988,gray,slake:train:2988,gray,True,0.8968261480331421
+409,xmlab409/source.jpg,What is the largest organ in the picture?,Brain,en,Brain_Face,CT,OPEN,vqa,size,"['vhead', '_', '_']",2989,brain,slake:train:2989,lung,False,0.4822399914264679
+409,xmlab409/source.jpg,How many temporal lobes in this image?,0,en,Brain_Face,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",2990,0,slake:train:2990,2,False,0.8366718888282776
+409,xmlab409/source.jpg,What is the shape of tooth in this image?,U-shaped,en,Brain_Face,CT,OPEN,vqa,shape,"['vhead', '_', '_']",2991,u-shaped,slake:train:2991,u-shaped,True,0.35611215233802795
+409,xmlab409/source.jpg,What is the function of the organ on the top of this image?,"Cutting, chewing, maintaining facial contour and assisting pronunciation",en,Brain_Face,CT,OPEN,kvqa,kg,"['vhead', 'function', 'ktail']",2992,"cutting, chewing, maintaining facial contour and assisting pronunciation",slake:train:2992,"absorb nutrients, secrete enzymes, digest food",False,0.15512578189373016
+409,xmlab409/source.jpg,Which organs/organ in the picture belong to the digestive system?,Tooth,en,Brain_Face,CT,OPEN,kvqa,kg,"['vhead', 'belong to', 'digestive system']",2993,tooth,slake:train:2993,esophagus,False,0.24394415318965912
+409,xmlab409/source.jpg,Does the picture contain the organ that could be used for digesting food?,No,en,Brain_Face,CT,CLOSED,kvqa,kg,"['vhead', 'be used for', 'digest food']",2994,no,slake:train:2994,no,True,0.7250999808311462
+409,xmlab409/source.jpg,Does the picture contain the organ that could be used for absorbing nutrients?,No,en,Brain_Face,CT,CLOSED,kvqa,kg,"['vhead', 'be used for', 'absorb nutrients']",2995,no,slake:train:2995,no,True,0.6641062498092651
+411,xmlab411/source.jpg,Is this a CT?,Yes,en,Brain_Face,CT,CLOSED,vqa,modality,"['vhead', '_', '_']",3019,yes,slake:train:3019,no,False,0.6559012532234192
+411,xmlab411/source.jpg,What is the scanning plane of this image?,Transverse Plane,en,Brain_Face,CT,OPEN,vqa,plane,"['vhead', '_', '_']",3020,transverse plane,slake:train:3020,transverse plane,True,0.7329014539718628
+411,xmlab411/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,Head,en,Brain_Face,CT,OPEN,vqa,position,"['vhead', '_', '_']",3021,head,slake:train:3021,chest,False,0.5756583213806152
+411,xmlab411/source.jpg,Is this a study of the neck?,No,en,Brain_Face,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3022,no,slake:train:3022,no,True,0.6328268051147461
+411,xmlab411/source.jpg,Which organs appear in pairs?,"Mandible, Parotid",en,Brain_Face,CT,OPEN,vqa,organ,"['vhead', '_', '_']",3023,"mandible, parotid",slake:train:3023,lung,False,0.8638538718223572
+411,xmlab411/source.jpg,Does the rectum appear in this picture?,No,en,Brain_Face,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3024,no,slake:train:3024,no,True,0.755316436290741
+411,xmlab411/source.jpg,Does the picture contain eyes?,No,en,Brain_Face,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3025,no,slake:train:3025,no,True,0.594698429107666
+411,xmlab411/source.jpg,What color does the tooth show in the picture?,White,en,Brain_Face,CT,OPEN,vqa,color,"['vhead', '_', '_']",3026,white,slake:train:3026,white,True,0.6684390902519226
+411,xmlab411/source.jpg,What is the largest organ in the picture?,Brain,en,Brain_Face,CT,OPEN,vqa,size,"['vhead', '_', '_']",3027,brain,slake:train:3027,lung,False,0.4822399914264679
+411,xmlab411/source.jpg,How many parotids are shown in this image?,2,en,Brain_Face,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",3028,2,slake:train:3028,2,True,0.3542443513870239
+411,xmlab411/source.jpg,What is the shape of tooth in this image?,U-shaped,en,Brain_Face,CT,OPEN,vqa,shape,"['vhead', '_', '_']",3029,u-shaped,slake:train:3029,u-shaped,True,0.35611215233802795
+411,xmlab411/source.jpg,What is the function of the organ on the top of this image?,"Cutting, chewing, maintaining facial contour and assisting pronunciation",en,Brain_Face,CT,OPEN,kvqa,kg,"['vhead', 'function', 'ktail']",3030,"cutting, chewing, maintaining facial contour and assisting pronunciation",slake:train:3030,"absorb nutrients, secrete enzymes, digest food",False,0.15512578189373016
+411,xmlab411/source.jpg,Which organs/organ in the picture belong to nervous system?,Brain,en,Brain_Face,CT,OPEN,kvqa,kg,"['vhead', 'belong to', 'nervous system']",3031,brain,slake:train:3031,brain,True,0.4614090621471405
+411,xmlab411/source.jpg,Does the picture contain the organ which has the effect of excreting body waste?,No,en,Brain_Face,CT,CLOSED,kvqa,kg,"['vhead', 'effect', 'excrete body waste']",3032,no,slake:train:3032,no,True,0.709112823009491
+411,xmlab411/source.jpg,Does the picture contain the organ that could be used for excreting body waste?,No,en,Brain_Face,CT,CLOSED,kvqa,kg,"['vhead', 'be used for', 'excrete body waste']",3033,no,slake:train:3033,no,True,0.7158356308937073
+413,xmlab413/source.jpg,Is this a CT scan?,Yes,en,Brain_Face,CT,CLOSED,vqa,modality,"['vhead', '_', '_']",3049,yes,slake:train:3049,no,False,0.689558744430542
+413,xmlab413/source.jpg,What scanning plane does this image belong to?,Transverse Plane,en,Brain_Face,CT,OPEN,vqa,plane,"['vhead', '_', '_']",3050,transverse plane,slake:train:3050,transverse plane,True,0.516842782497406
+413,xmlab413/source.jpg,Do the organs in the image exist in the neck?,No,en,Brain_Face,CT,CLOSED,vqa,position,"['vhead', '_', '_']",3051,no,slake:train:3051,no,True,0.7970572113990784
+413,xmlab413/source.jpg,What organ marks the lower end of the organ system?,Mandible,en,Brain_Face,CT,OPEN,vqa,organ,"['vhead', '_', '_']",3052,mandible,slake:train:3052,head,False,0.21936051547527313
+413,xmlab413/source.jpg,What organ system is pictured?,Head,en,Brain_Face,CT,OPEN,vqa,organ,"['vhead', '_', '_']",3053,head,slake:train:3053,chest,False,0.6174058318138123
+413,xmlab413/source.jpg,Does the stomach appear in the image?,No,en,Brain_Face,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3054,no,slake:train:3054,no,True,0.563306987285614
+413,xmlab413/source.jpg,Does the picture contain eyes?,No,en,Brain_Face,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3055,no,slake:train:3055,no,True,0.594698429107666
+413,xmlab413/source.jpg,What color are the teeth in the picture?,White,en,Brain_Face,CT,OPEN,vqa,color,"['vhead', '_', '_']",3056,white,slake:train:3056,white,True,0.46707847714424133
+413,xmlab413/source.jpg,What is the largest organ in the picture?,Brain,en,Brain_Face,CT,OPEN,vqa,size,"['vhead', '_', '_']",3057,brain,slake:train:3057,lung,False,0.4822399914264679
+413,xmlab413/source.jpg,How many parotids are shown in this image?,2,en,Brain_Face,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",3058,2,slake:train:3058,2,True,0.3542443513870239
+413,xmlab413/source.jpg,What is the shape of tooth in this image?,U-shaped,en,Brain_Face,CT,OPEN,vqa,shape,"['vhead', '_', '_']",3059,u-shaped,slake:train:3059,u-shaped,True,0.35611215233802795
+413,xmlab413/source.jpg,Which organs/organ in the picture belong to nervous system?,Brain,en,Brain_Face,CT,OPEN,kvqa,kg,"['vhead', 'belong to', 'nervous system']",3060,brain,slake:train:3060,brain,True,0.4614090621471405
+413,xmlab413/source.jpg,Are there some organs controlling heartbeat and breathing in this image?,No,en,Brain_Face,CT,CLOSED,kvqa,kg,"['vhead', 'can', 'control heartbeat and breathing']",3061,no,slake:train:3061,no,True,0.6715971827507019
+413,xmlab413/source.jpg,Does the picture contain the organ that could receive sound?,No,en,Brain_Face,CT,CLOSED,kvqa,kg,"['vhead', 'could', 'receive sound']",3062,no,slake:train:3062,no,True,0.7492104172706604
+415,xmlab415/source.jpg,Is this image taken via CT?,Yes,en,Brain_Face,CT,CLOSED,vqa,modality,"['vhead', '_', '_']",3073,yes,slake:train:3073,no,False,0.6532697677612305
+415,xmlab415/source.jpg,Is this a transverse plane?,Yes,en,Brain_Face,CT,CLOSED,vqa,plane,"['vhead', '_', '_']",3074,yes,slake:train:3074,yes,True,0.6017060279846191
+415,xmlab415/source.jpg,Where does the image represent in the body?,Head,en,Brain_Face,CT,OPEN,vqa,position,"['vhead', '_', '_']",3075,head,slake:train:3075,head,True,0.38592639565467834
+415,xmlab415/source.jpg,Which organ system is imaged?,Head,en,Brain_Face,CT,OPEN,vqa,organ,"['vhead', '_', '_']",3076,head,slake:train:3076,chest,False,0.5391449332237244
+415,xmlab415/source.jpg,What organ is the white part on the top of the image?,Mandible,en,Brain_Face,CT,OPEN,vqa,organ,"['vhead', '_', '_']",3077,mandible,slake:train:3077,liver,False,0.18955400586128235
+415,xmlab415/source.jpg,Does the picture contain mandible?,Yes,en,Brain_Face,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3078,yes,slake:train:3078,no,False,0.6233997941017151
+415,xmlab415/source.jpg,Does the picture contain spinal cord?,Yes,en,Brain_Face,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3079,yes,slake:train:3079,yes,True,0.681450605392456
+415,xmlab415/source.jpg,What color does the mandible show in the picture?,White,en,Brain_Face,CT,OPEN,vqa,color,"['vhead', '_', '_']",3080,white,slake:train:3080,white,True,0.9471602439880371
+415,xmlab415/source.jpg,What is the largest organ in the picture?,Brain,en,Brain_Face,CT,OPEN,vqa,size,"['vhead', '_', '_']",3081,brain,slake:train:3081,lung,False,0.4822399914264679
+415,xmlab415/source.jpg,What is the shape of mandible about this patient?,U-shaped,en,Brain_Face,CT,OPEN,vqa,shape,"['vhead', '_', '_']",3082,u-shaped,slake:train:3082,u-shaped,True,0.6614737510681152
+415,xmlab415/source.jpg,Which organs/organ in the picture belong to the digestive system?,Parotid,en,Brain_Face,CT,OPEN,kvqa,kg,"['vhead', 'belong to', 'digestive system']",3083,parotid,slake:train:3083,esophagus,False,0.24394415318965912
+415,xmlab415/source.jpg,Do any of the organs in the picture belong to the respiratory system?,No,en,Brain_Face,CT,CLOSED,kvqa,kg,"['vhead', 'belong to', 'respiratory system']",3084,no,slake:train:3084,no,True,0.538280189037323
+415,xmlab415/source.jpg,Are there organs in the picture that can perceive things?,No,en,Brain_Face,CT,CLOSED,kvqa,kg,"['vhead', 'can', 'perceive things']",3085,no,slake:train:3085,no,True,0.6677027940750122
+421,xmlab421/source.jpg,How was this image taken?,CT,en,Neck,CT,OPEN,vqa,modality,"['vhead', '_', '_']",3117,ct,slake:train:3117,x-ray,False,0.42258864641189575
+421,xmlab421/source.jpg,What is the scanning plane of this image?,Transverse Plane,en,Neck,CT,OPEN,vqa,plane,"['vhead', '_', '_']",3118,transverse plane,slake:train:3118,transverse plane,True,0.7329014539718628
+421,xmlab421/source.jpg,Do the organs in the image exist in the neck?,Yes,en,Neck,CT,CLOSED,vqa,position,"['vhead', '_', '_']",3119,yes,slake:train:3119,no,False,0.7970572113990784
+421,xmlab421/source.jpg,Which is larynx in this image?,Black Hollow,en,Neck,CT,OPEN,vqa,position,"['vhead', '_', '_']",3120,black hollow,slake:train:3120,black hollow,True,0.9077823758125305
+421,xmlab421/source.jpg,Is this a study of the neck?,Yes,en,Neck,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3121,yes,slake:train:3121,no,False,0.6328268051147461
+421,xmlab421/source.jpg,Which organ system is imaged?,Neck,en,Neck,CT,OPEN,vqa,organ,"['vhead', '_', '_']",3122,neck,slake:train:3122,chest,False,0.5391449332237244
+421,xmlab421/source.jpg,Does the larynx appear in the image?,Yes,en,Neck,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3123,yes,slake:train:3123,no,False,0.9248365759849548
+421,xmlab421/source.jpg,Does the picture contain heart?,No,en,Neck,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3124,no,slake:train:3124,no,True,0.6627482175827026
+421,xmlab421/source.jpg,What color does the larynx show in the picture?,Black,en,Neck,CT,OPEN,vqa,color,"['vhead', '_', '_']",3125,black,slake:train:3125,black,True,0.8956278562545776
+421,xmlab421/source.jpg,What is the shape of larynx about this patient?,Irregular,en,Neck,CT,OPEN,vqa,shape,"['vhead', '_', '_']",3126,irregular,slake:train:3126,irregular,True,0.6295406222343445
+421,xmlab421/source.jpg,How much damage will be caused to the body taking such an image?,Much,en,Neck,CT,OPEN,kvqa,kg,"['vhead', 'damage', 'ktail']",3127,much,slake:train:3127,none,False,0.35601213574409485
+421,xmlab421/source.jpg,Which organs/organ in the picture belong to the digestive system?,Larynx,en,Neck,CT,OPEN,kvqa,kg,"['vhead', 'belong to', 'digestive system']",3128,larynx,slake:train:3128,esophagus,False,0.24394415318965912
+421,xmlab421/source.jpg,Do any of the organs in the picture belong to the nervous system?,Yes,en,Neck,CT,CLOSED,kvqa,kg,"['vhead', 'belong to', 'nervous system']",3129,yes,slake:train:3129,yes,True,0.6191981434822083
+421,xmlab421/source.jpg,Do any of the organs in the picture belong to the respiratory system?,Yes,en,Neck,CT,CLOSED,kvqa,kg,"['vhead', 'belong to', 'respiratory system']",3130,yes,slake:train:3130,no,False,0.538280189037323
+43,xmlab43/source.jpg,What modality is used to take this image?,MRI,en,Brain,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3171,mri,slake:train:3171,ct,False,0.44258296489715576
+43,xmlab43/source.jpg,Which part of the body does this image belong to?,Brain,en,Brain,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3172,brain,slake:train:3172,chest,False,0.46143031120300293
+43,xmlab43/source.jpg,What is the mr weighting in this image?,T2,en,Brain,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3173,t2,slake:train:3173,t2,True,0.7306969165802002
+43,xmlab43/source.jpg,What is the main organ in the image?,Brain,en,Brain,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",3174,brain,slake:train:3174,brain,True,0.4723486602306366
+43,xmlab43/source.jpg,What is the largest organ in the picture?,Barin,en,Brain,MRI,OPEN,vqa,size,"['vhead', '_', '_']",3175,barin,slake:train:3175,lung,False,0.4822399914264679
+43,xmlab43/source.jpg,Does the picture contain brian?,Yes,en,Brain,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",3176,yes,slake:train:3176,yes,True,0.9460569024085999
+43,xmlab43/source.jpg,What diseases are included in the picture?,Brian Edema,en,Brain,MRI,OPEN,vqa,abnormality,"['vhead', '_', '_']",3177,brian edema,slake:train:3177,liver cancer,False,0.13078956305980682
+43,xmlab43/source.jpg,Does the brain look abnormal?,Yes,en,Brain,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",3178,yes,slake:train:3178,yes,True,0.8767223358154297
+43,xmlab43/source.jpg,Where is/are the abnormality located?,Left,en,Brain,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3179,left,slake:train:3179,liver,False,0.1376795619726181
+432,xmlab432/source.jpg,"Which type of modality is shown about this image, MRI, CT or X-Ray?",CT,en,Neck,CT,CLOSED,vqa,modality,"['vhead', '_', '_']",3204,ct,slake:train:3204,ct,True,0.4754708409309387
+432,xmlab432/source.jpg,In what plane is this image scanned?,Transverse Plane,en,Neck,CT,OPEN,vqa,plane,"['vhead', '_', '_']",3205,transverse plane,slake:train:3205,transverse plane,True,0.5974727272987366
+432,xmlab432/source.jpg,Do the organs in the image exist in the chest?,No,en,Neck,CT,CLOSED,vqa,position,"['vhead', '_', '_']",3206,no,slake:train:3206,no,True,0.5854896903038025
+432,xmlab432/source.jpg,Where is the trachea in this image?,Top,en,Neck,CT,OPEN,vqa,position,"['vhead', '_', '_']",3207,top,slake:train:3207,no,False,0.267917275428772
+432,xmlab432/source.jpg,Is this a study of the pelvic cavity?,No,en,Neck,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3208,no,slake:train:3208,no,True,0.8900472521781921
+432,xmlab432/source.jpg,Does the picture contain spinal cord?,Yes,en,Neck,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3209,yes,slake:train:3209,yes,True,0.681450605392456
+432,xmlab432/source.jpg,Is there an esophagus in this image?,Yes,en,Neck,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3210,yes,slake:train:3210,no,False,0.6130712032318115
+432,xmlab432/source.jpg,What is the shape of esophagus about this patient?,Irregular,en,Neck,CT,OPEN,vqa,shape,"['vhead', '_', '_']",3211,irregular,slake:train:3211,irregular,True,0.5485506653785706
+432,xmlab432/source.jpg,What system does the organ located on the top of this image belong to?,Respiratory System,en,Neck,CT,OPEN,kvqa,kg,"['vhead', 'belong to', 'ktail']",3212,respiratory system,slake:train:3212,brain,False,0.4512409567832947
+432,xmlab432/source.jpg,Which organs/organ is part of the respiratory system in this image?,Trachea,en,Neck,CT,OPEN,kvqa,kg,"['vhead', 'part of', 'respiratory system']",3213,trachea,slake:train:3213,lung,False,0.9505250453948975
+432,xmlab432/source.jpg,Does the picture contain the organ which has the effect of detoxicating?,No,en,Neck,CT,CLOSED,kvqa,kg,"['vhead', 'effect', 'detoxicate']",3214,no,slake:train:3214,no,True,0.7886812686920166
+432,xmlab432/source.jpg,Do any of the organs in the picture belong to the lymphatic system?,No,en,Neck,CT,CLOSED,kvqa,kg,"['vhead', 'belong to', 'lymphatic system']",3215,no,slake:train:3215,no,True,0.6271084547042847
+441,xmlab441/source.jpg,What type of medical image is this?,MRI,en,Brain_Tissue,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3294,mri,slake:train:3294,mri,True,0.4857827425003052
+441,xmlab441/source.jpg,Is this a T1 weighted or T2 weighted MRI image?,T2,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3295,t2,slake:train:3295,t2,True,0.5020195245742798
+441,xmlab441/source.jpg,Is this sagittal plane?,No,en,Brain_Tissue,MRI,CLOSED,vqa,plane,"['vhead', '_', '_']",3296,no,slake:train:3296,no,True,0.9436442852020264
+441,xmlab441/source.jpg,Which part of the human body is the organ located in the image?,Head,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3297,head,slake:train:3297,chest,False,0.47873154282569885
+441,xmlab441/source.jpg,Where is the brain tumor?,Upper Left Lobe,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3298,upper left lobe,slake:train:3298,lower right lobe,False,0.19000089168548584
+441,xmlab441/source.jpg,What organ system is pictured?,Head,en,Brain_Tissue,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",3299,head,slake:train:3299,chest,False,0.6174058318138123
+441,xmlab441/source.jpg,Is the brain healthy?,No,en,Brain_Tissue,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",3300,no,slake:train:3300,no,True,0.7163090705871582
+441,xmlab441/source.jpg,What kind of symptoms will the disease on the upper left lobe of organ in the picture bring to the patient?,"Visual impairment, vomiting, tinnitus, increased intracranial pressure",en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'symptom', 'ktail']",3301,"visual impairment, vomiting, tinnitus, increased intracranial pressure",slake:train:3301,"brain embryonic tissue dysplasia, genetic factors, chemical factors",False,0.3461110591888428
+446,xmlab446/source.jpg,What modality is shown in this image?,MRI,en,Brain_Tissue,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3329,mri,slake:train:3329,ct,False,0.39603471755981445
+446,xmlab446/source.jpg,What type of MRI is shown in this image?,T2,en,Brain_Tissue,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3330,t2,slake:train:3330,t2,True,0.7234739065170288
+446,xmlab446/source.jpg,What scanning plane does this image belong to?,Transverse Plane,en,Brain_Tissue,MRI,OPEN,vqa,plane,"['vhead', '_', '_']",3331,transverse plane,slake:train:3331,transverse plane,True,0.516842782497406
+446,xmlab446/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,Head,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3332,head,slake:train:3332,chest,False,0.5756583213806152
+446,xmlab446/source.jpg,Where is the brain edema in this image?,Left Lobe,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3333,left lobe,slake:train:3333,lower left lung,False,0.11894354969263077
+446,xmlab446/source.jpg,Is this a study of the pelvic cavity?,No,en,Brain_Tissue,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",3334,no,slake:train:3334,no,True,0.8900472521781921
+446,xmlab446/source.jpg,Is this image normal?,No,en,Brain_Tissue,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",3335,no,slake:train:3335,no,True,0.7812202572822571
+446,xmlab446/source.jpg,What is the color of abnormality in this image?,Light grey,en,Brain_Tissue,MRI,OPEN,vqa,color,"['vhead', '_', '_']",3336,light grey,slake:train:3336,white,False,0.7438956499099731
+446,xmlab446/source.jpg,How many kinds of abnormalities are there in this image?,1,en,Brain_Tissue,MRI,OPEN,vqa,quantity,"['vhead', '_', '_']",3337,1,slake:train:3337,3,False,0.5647656917572021
+446,xmlab446/source.jpg,How to treat the most severe disease in this image?,"Pharmacotherapy, rehabilitation",en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'treat', 'ktail']",3338,"pharmacotherapy, rehabilitation",slake:train:3338,"medical treatment, supportive treatment, surgical treatment",False,0.8856378793716431
+45,xmlab45/source.jpg,What modality is used to take this image?,MRI,en,Brain,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3347,mri,slake:train:3347,ct,False,0.44258296489715576
+45,xmlab45/source.jpg,Which part of the body does this image belong to?,Brain,en,Brain,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3348,brain,slake:train:3348,chest,False,0.46143031120300293
+45,xmlab45/source.jpg,What is the mr weighting in this image?,T2,en,Brain,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3349,t2,slake:train:3349,t2,True,0.7306969165802002
+45,xmlab45/source.jpg,What is the main organ in the image?,Brain,en,Brain,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",3350,brain,slake:train:3350,brain,True,0.4723486602306366
+45,xmlab45/source.jpg,What is the largest organ in the picture?,Brain,en,Brain,MRI,OPEN,vqa,size,"['vhead', '_', '_']",3351,brain,slake:train:3351,lung,False,0.4822399914264679
+45,xmlab45/source.jpg,Does the picture contain brian?,Yes,en,Brain,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",3352,yes,slake:train:3352,yes,True,0.9460569024085999
+45,xmlab45/source.jpg,What diseases are included in the picture?,None,en,Brain,MRI,OPEN,vqa,abnormality,"['vhead', '_', '_']",3353,none,slake:train:3353,liver cancer,False,0.13078956305980682
+45,xmlab45/source.jpg,Is the brain healthy?,Yes,en,Brain,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",3354,yes,slake:train:3354,no,False,0.7163090705871582
+451,xmlab451/source.jpg,Is this an MRI?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3365,yes,slake:train:3365,no,False,0.6023765206336975
+451,xmlab451/source.jpg,Is this an MRI image with T2 weighted?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3366,yes,slake:train:3366,no,False,0.6635473370552063
+451,xmlab451/source.jpg,What scanning plane does this image belong to?,Transverse Plane,en,Brain_Tissue,MRI,OPEN,vqa,plane,"['vhead', '_', '_']",3367,transverse plane,slake:train:3367,transverse plane,True,0.516842782497406
+451,xmlab451/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,Head,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3368,head,slake:train:3368,chest,False,0.5756583213806152
+451,xmlab451/source.jpg,Where are the abnormalities in this image?,Right Lobe,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3369,right lobe,slake:train:3369,yes,False,0.15589411556720734
+451,xmlab451/source.jpg,Is this a study of the neck?,No,en,Brain_Tissue,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",3370,no,slake:train:3370,no,True,0.6328268051147461
+451,xmlab451/source.jpg,What diseases are included in the picture?,"Brain Edema, Brain Enhancing Tumor, Brain Non-enhancing Tumor",en,Brain_Tissue,MRI,OPEN,vqa,abnormality,"['vhead', '_', '_']",3371,"brain edema, brain enhancing tumor, brain non-enhancing tumor",slake:train:3371,liver cancer,False,0.13078956305980682
+451,xmlab451/source.jpg,How much damage will be caused to the body taking such an image?,None,en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'damage', 'ktail']",3372,none,slake:train:3372,none,True,0.35601213574409485
+467,xmlab467/source.jpg,Is this a CT?,No,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3455,no,slake:train:3455,no,True,0.6559012532234192
+467,xmlab467/source.jpg,What type of MRI is shown in this image?,T2,en,Brain_Tissue,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3456,t2,slake:train:3456,t2,True,0.7234739065170288
+467,xmlab467/source.jpg,In what plane is this image scanned?,Transverse Plane,en,Brain_Tissue,MRI,OPEN,vqa,plane,"['vhead', '_', '_']",3457,transverse plane,slake:train:3457,transverse plane,True,0.5974727272987366
+467,xmlab467/source.jpg,Where does the picture show?,Head,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3458,head,slake:train:3458,chest,False,0.4067351818084717
+467,xmlab467/source.jpg,Where is/are the abnormality located?,Lower Left Lobe,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3459,lower left lobe,slake:train:3459,liver,False,0.1376795619726181
+467,xmlab467/source.jpg,What organ system is pictured?,Head,en,Brain_Tissue,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",3460,head,slake:train:3460,chest,False,0.6174058318138123
+467,xmlab467/source.jpg,Does the brain look abnormal?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",3461,yes,slake:train:3461,yes,True,0.8767223358154297
+467,xmlab467/source.jpg,How many kinds of abnormalities are there in this image?,1,en,Brain_Tissue,MRI,OPEN,vqa,quantity,"['vhead', '_', '_']",3462,1,slake:train:3462,3,False,0.5647656917572021
+467,xmlab467/source.jpg,What kind of symptoms will the disease on the left lobe of brain in the picture bring to the patient?,"Encephalomalacia, local edema, confusion, increased intracranial pressure",en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'symptom', 'ktail']",3463,"encephalomalacia, local edema, confusion, increased intracranial pressure",slake:train:3463,"visual impairment, vomiting, tinnitus, increased intracranial pressure",False,0.4980045557022095
+486,xmlab486/source.jpg,Is this a CT?,No,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3559,no,slake:train:3559,no,True,0.6559012532234192
+486,xmlab486/source.jpg,What type of MRI is shown in this image?,T1,en,Brain_Tissue,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3560,t1,slake:train:3560,t2,False,0.7234739065170288
+486,xmlab486/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",Transverse Plane,en,Brain_Tissue,MRI,CLOSED,vqa,plane,"['vhead', '_', '_']",3561,transverse plane,slake:train:3561,coronal plane,False,0.5901361703872681
+486,xmlab486/source.jpg,Which part of the body does this image belong to?,Head,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3562,head,slake:train:3562,chest,False,0.46143031120300293
+486,xmlab486/source.jpg,"Which hemisphere is abnormal,left or right?",Right,en,Brain_Tissue,MRI,CLOSED,vqa,position,"['vhead', '_', '_']",3563,right,slake:train:3563,left,False,0.6496999859809875
+486,xmlab486/source.jpg,Is this a study of the head?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",3564,yes,slake:train:3564,yes,True,0.5452494621276855
+486,xmlab486/source.jpg,Does the brain look abnormal?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",3565,yes,slake:train:3565,yes,True,0.8767223358154297
+486,xmlab486/source.jpg,How many kinds of abnormalities are there in this image?,3,en,Brain_Tissue,MRI,OPEN,vqa,quantity,"['vhead', '_', '_']",3566,3,slake:train:3566,3,True,0.5647656917572021
+486,xmlab486/source.jpg,What kind of symptoms will the disease on the upper right lobe of brain in the picture bring to the patient?,"Visual impairment, vomiting, tinnitus, increased intracranial pressure",en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'symptom', 'ktail']",3567,"visual impairment, vomiting, tinnitus, increased intracranial pressure",slake:train:3567,"visual impairment, vomiting, tinnitus, increased intracranial pressure",True,0.8282721638679504
+489,xmlab489/source.jpg,Is this image taken via MRI?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3577,yes,slake:train:3577,no,False,0.6836069822311401
+489,xmlab489/source.jpg,What type of MRI is shown in this image?,T1,en,Brain_Tissue,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3578,t1,slake:train:3578,t2,False,0.7234739065170288
+489,xmlab489/source.jpg,Is this a coronal section?,No,en,Brain_Tissue,MRI,CLOSED,vqa,plane,"['vhead', '_', '_']",3579,no,slake:train:3579,no,True,0.7399557828903198
+489,xmlab489/source.jpg,Where does the picture show?,Head,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3580,head,slake:train:3580,chest,False,0.4067351818084717
+489,xmlab489/source.jpg,Which lobe is abnormal?,Right,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3581,right,slake:train:3581,right,True,0.4482044577598572
+489,xmlab489/source.jpg,What organ system is pictured?,Head,en,Brain_Tissue,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",3582,head,slake:train:3582,chest,False,0.6174058318138123
+489,xmlab489/source.jpg,Is the brain normal appearing?,No,en,Brain_Tissue,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",3583,no,slake:train:3583,yes,False,0.5088648796081543
+489,xmlab489/source.jpg,Is the brain non-enhancing tumor hyperdense or hypodense?,Hypodense,en,Brain_Tissue,MRI,CLOSED,vqa,color,"['vhead', '_', '_']",3584,hypodense,slake:train:3584,hypodense,True,0.4715798795223236
+489,xmlab489/source.jpg,How many kinds of abnormalities are there in this image?,2,en,Brain_Tissue,MRI,OPEN,vqa,quantity,"['vhead', '_', '_']",3585,2,slake:train:3585,3,False,0.5647656917572021
+489,xmlab489/source.jpg,How to prevent the occurrence of the disease on the upper right lobe of brain in this image?,"Pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma",en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'prevent', 'ktail']",3586,"pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma",slake:train:3586,"pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma",True,0.8328176140785217
+490,xmlab490/source.jpg,"Which type of modality is shown about this image, MRI, CT or X-Ray?",MRI,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3587,mri,slake:train:3587,ct,False,0.4754708409309387
+490,xmlab490/source.jpg,What is the mr weighting in this image?,T1,en,Brain_Tissue,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3588,t1,slake:train:3588,t2,False,0.7306969165802002
+490,xmlab490/source.jpg,Is this a transverse section?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,plane,"['vhead', '_', '_']",3589,yes,slake:train:3589,no,False,0.5777209997177124
+490,xmlab490/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,Head,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3590,head,slake:train:3590,chest,False,0.5756583213806152
+490,xmlab490/source.jpg,"Which lobe is abnormal,left or right?",Right,en,Brain_Tissue,MRI,CLOSED,vqa,position,"['vhead', '_', '_']",3591,right,slake:train:3591,left,False,0.6214573383331299
+490,xmlab490/source.jpg,What organ system is primarily present in this image?,Head,en,Brain_Tissue,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",3592,head,slake:train:3592,chest,False,0.7172618508338928
+490,xmlab490/source.jpg,Does the brain look abnormal?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",3593,yes,slake:train:3593,yes,True,0.8767223358154297
+490,xmlab490/source.jpg,How many kinds of abnormalities are there in this image?,3,en,Brain_Tissue,MRI,OPEN,vqa,quantity,"['vhead', '_', '_']",3594,3,slake:train:3594,3,True,0.5647656917572021
+490,xmlab490/source.jpg,What kind of symptoms will the disease on the right lobe of brain in the picture bring to the patient?,"Visual impairment, vomiting, tinnitus, increased intracranial pressure",en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'symptom', 'ktail']",3595,"visual impairment, vomiting, tinnitus, increased intracranial pressure",slake:train:3595,"visual impairment, vomiting, tinnitus, increased intracranial pressure",True,0.7358004450798035
+496,xmlab496/source.jpg,What modality is used to take this image?,MRI,en,Brain_Tissue,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3631,mri,slake:train:3631,ct,False,0.44258296489715576
+496,xmlab496/source.jpg,What type of MRI is shown in this image?,T1,en,Brain_Tissue,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3632,t1,slake:train:3632,t2,False,0.7234739065170288
+496,xmlab496/source.jpg,Is this a coronal section?,No,en,Brain_Tissue,MRI,CLOSED,vqa,plane,"['vhead', '_', '_']",3633,no,slake:train:3633,no,True,0.7399557828903198
+496,xmlab496/source.jpg,Which part of the body does this image belong to?,Head,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3634,head,slake:train:3634,chest,False,0.46143031120300293
+496,xmlab496/source.jpg,Which hemisphere is normal?,Both,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3635,both,slake:train:3635,left,False,0.681077241897583
+496,xmlab496/source.jpg,Which organ system is imaged?,Head,en,Brain_Tissue,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",3636,head,slake:train:3636,chest,False,0.5391449332237244
+496,xmlab496/source.jpg,Is this image normal?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",3637,yes,slake:train:3637,no,False,0.7812202572822571
+496,xmlab496/source.jpg,How much damage will be caused to the body taking such an image?,None,en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'damage', 'ktail']",3638,none,slake:train:3638,none,True,0.35601213574409485
+514,xmlab514/source.jpg,Is this image taken via X-Ray?,No,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3743,no,slake:train:3743,no,True,0.5191747546195984
+514,xmlab514/source.jpg,Is this a T1 weighted or T2 weighted MRI image?,T1,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3744,t1,slake:train:3744,t2,False,0.5020195245742798
+514,xmlab514/source.jpg,What scanning plane does this image belong to?,Transverse Plane,en,Brain_Tissue,MRI,OPEN,vqa,plane,"['vhead', '_', '_']",3745,transverse plane,slake:train:3745,transverse plane,True,0.516842782497406
+514,xmlab514/source.jpg,Which part of the body does this image belong to?,Head,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3746,head,slake:train:3746,chest,False,0.46143031120300293
+514,xmlab514/source.jpg,Where is/are the abnormality located?,Right Lobe,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3747,right lobe,slake:train:3747,liver,False,0.1376795619726181
+514,xmlab514/source.jpg,Is this a study of the chest?,No,en,Brain_Tissue,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",3748,no,slake:train:3748,yes,False,0.676009476184845
+514,xmlab514/source.jpg,Is there evidence of a brain edema?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",3749,yes,slake:train:3749,yes,True,0.3903791606426239
+514,xmlab514/source.jpg,What color does the brain non-enhancing tumor show in the picture?,Dark Gray,en,Brain_Tissue,MRI,OPEN,vqa,color,"['vhead', '_', '_']",3750,dark gray,slake:train:3750,white,False,0.7794196605682373
+514,xmlab514/source.jpg,How many kinds of abnormalities are there in this image?,2,en,Brain_Tissue,MRI,OPEN,vqa,quantity,"['vhead', '_', '_']",3751,2,slake:train:3751,3,False,0.5647656917572021
+514,xmlab514/source.jpg,How to treat the most severe disease in this image?,"Medical treatment, supportive treatment, surgical treatment",en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'treat', 'ktail']",3752,"medical treatment, supportive treatment, surgical treatment",slake:train:3752,"medical treatment, supportive treatment, surgical treatment",True,0.8856378793716431
+516,xmlab516/source.jpg,How was this image taken?,MRI,en,Brain_Tissue,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3762,mri,slake:train:3762,x-ray,False,0.42258864641189575
+516,xmlab516/source.jpg,Is this a T1 weighted or T2 weighted MRI image?,T1,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3763,t1,slake:train:3763,t2,False,0.5020195245742798
+516,xmlab516/source.jpg,Is this a transverse plane?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,plane,"['vhead', '_', '_']",3764,yes,slake:train:3764,yes,True,0.6017060279846191
+516,xmlab516/source.jpg,Do the organs in the image exist in the pelvic cavity?,No,en,Brain_Tissue,MRI,CLOSED,vqa,position,"['vhead', '_', '_']",3765,no,slake:train:3765,no,True,0.8514880537986755
+516,xmlab516/source.jpg,Where is the brain edema?,Lower Right Lobe,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3766,lower right lobe,slake:train:3766,upper left lobe,False,0.2669088840484619
+516,xmlab516/source.jpg,What organ system is primarily present in this image?,Head,en,Brain_Tissue,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",3767,head,slake:train:3767,chest,False,0.7172618508338928
+516,xmlab516/source.jpg,What disease is/are shown on the right of brain?,"Brain Edema, Brain Enhancing Tumor, Brain Non-enhancing Tumor",en,Brain_Tissue,MRI,OPEN,vqa,abnormality,"['vhead', '_', '_']",3768,"brain edema, brain enhancing tumor, brain non-enhancing tumor",slake:train:3768,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True,0.5236378908157349
+516,xmlab516/source.jpg,What is the color of brain enhancing tumor in this image?,White,en,Brain_Tissue,MRI,OPEN,vqa,color,"['vhead', '_', '_']",3769,white,slake:train:3769,white,True,0.8506614565849304
+516,xmlab516/source.jpg,What is the main cause of the disease on the lower right lobe of brain in this picture?,"Brain embryonic tissue dysplasia, genetic factors, chemical factors",en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'cause', 'ktail']",3770,"brain embryonic tissue dysplasia, genetic factors, chemical factors",slake:train:3770,"brain embryonic tissue dysplasia, genetic factors, chemical factors",True,0.7479162812232971
+528,xmlab528/source.jpg,Is this a CT?,No,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3842,no,slake:train:3842,no,True,0.6559012532234192
+528,xmlab528/source.jpg,What is the mr weighting in this image?,T2,en,Brain_Tissue,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",3843,t2,slake:train:3843,t2,True,0.7306969165802002
+528,xmlab528/source.jpg,In what plane is this image scanned?,Transverse Plane,en,Brain_Tissue,MRI,OPEN,vqa,plane,"['vhead', '_', '_']",3844,transverse plane,slake:train:3844,transverse plane,True,0.5974727272987366
+528,xmlab528/source.jpg,Where does the picture show?,Head,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3845,head,slake:train:3845,chest,False,0.4067351818084717
+528,xmlab528/source.jpg,Where is/are the abnormality located?,Left Lobe,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3846,left lobe,slake:train:3846,liver,False,0.1376795619726181
+528,xmlab528/source.jpg,What is the organ system visualized?,Head,en,Brain_Tissue,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",3847,head,slake:train:3847,head,True,0.49415725469589233
+528,xmlab528/source.jpg,What disease is/are shown on the left of brain?,"Brain Edema, Brain Non-enhancing Tumor",en,Brain_Tissue,MRI,OPEN,vqa,abnormality,"['vhead', '_', '_']",3848,"brain edema, brain non-enhancing tumor",slake:train:3848,"brain edema, brain enhancing tumor, brain non-enhancing tumor",False,0.490915447473526
+528,xmlab528/source.jpg,What is the color of abnormality in this image?,White,en,Brain_Tissue,MRI,OPEN,vqa,color,"['vhead', '_', '_']",3849,white,slake:train:3849,white,True,0.7438956499099731
+528,xmlab528/source.jpg,How to prevent the occurrence of the disease on the left lobe of brain in this image?,"Pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma",en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'prevent', 'ktail']",3850,"pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma",slake:train:3850,"pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma",True,0.7628715634346008
+533,xmlab533/source.jpg,Is this an MRI scan?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3869,yes,slake:train:3869,no,False,0.6241422891616821
+533,xmlab533/source.jpg,Is this an MRI image with T2 weighted?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3870,yes,slake:train:3870,no,False,0.6635473370552063
+533,xmlab533/source.jpg,Is this a transverse section?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,plane,"['vhead', '_', '_']",3871,yes,slake:train:3871,no,False,0.5777209997177124
+533,xmlab533/source.jpg,Which part of the human body is the organ located in the image?,Head,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3872,head,slake:train:3872,chest,False,0.47873154282569885
+533,xmlab533/source.jpg,Where are the abnormalities in this image?,Right Lobe,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3873,right lobe,slake:train:3873,yes,False,0.15589411556720734
+533,xmlab533/source.jpg,What organ system is pictured?,Head,en,Brain_Tissue,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",3874,head,slake:train:3874,chest,False,0.6174058318138123
+533,xmlab533/source.jpg,What disease is/are shown on the right of brain?,Brain Edema,en,Brain_Tissue,MRI,OPEN,vqa,abnormality,"['vhead', '_', '_']",3875,brain edema,slake:train:3875,"brain edema, brain enhancing tumor, brain non-enhancing tumor",False,0.5236378908157349
+533,xmlab533/source.jpg,How to prevent the occurrence of the disease on the right lobe of brain in this image?,"Treat brain diseases promptly, keep healthy",en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'prevent', 'ktail']",3876,"treat brain diseases promptly, keep healthy",slake:train:3876,"pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma",False,0.7694222927093506
+535,xmlab535/source.jpg,Is this an MRI?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3885,yes,slake:train:3885,no,False,0.6023765206336975
+535,xmlab535/source.jpg,Is this an MRI image with T2 weighted?,Yes,en,Brain_Tissue,MRI,CLOSED,vqa,modality,"['vhead', '_', '_']",3886,yes,slake:train:3886,no,False,0.6635473370552063
+535,xmlab535/source.jpg,In what plane is this image scanned?,Transverse Plane,en,Brain_Tissue,MRI,OPEN,vqa,plane,"['vhead', '_', '_']",3887,transverse plane,slake:train:3887,transverse plane,True,0.5974727272987366
+535,xmlab535/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,Head,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3888,head,slake:train:3888,chest,False,0.5756583213806152
+535,xmlab535/source.jpg,Where are the abnormalities in this image?,Left Lobe,en,Brain_Tissue,MRI,OPEN,vqa,position,"['vhead', '_', '_']",3889,left lobe,slake:train:3889,yes,False,0.15589411556720734
+535,xmlab535/source.jpg,Which organ system is imaged?,Head,en,Brain_Tissue,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",3890,head,slake:train:3890,chest,False,0.5391449332237244
+535,xmlab535/source.jpg,Is the brain normal appearing?,No,en,Brain_Tissue,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",3891,no,slake:train:3891,yes,False,0.5088648796081543
+535,xmlab535/source.jpg,What is the main cause of the disease on the left lobe of brain in this picture?,"Craniocerebral injury, intracranial space-occupying lesions, intracranial inflammation, cerebrovascular lesions, cerebral hypoxia",en,Brain_Tissue,MRI,OPEN,kvqa,kg,"['vhead', 'cause', 'ktail']",3892,"craniocerebral injury, intracranial space-occupying lesions, intracranial inflammation, cerebrovascular lesions, cerebral hypoxia",slake:train:3892,"brain embryonic tissue dysplasia, genetic factors, chemical factors",False,0.9035471677780151
+539,xmlab539/source.jpg,Which is the kidney in this image?,Symmetrical to the bottom spine,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",3905,symmetrical to the bottom spine,slake:train:3905,symmetrical to the bottom spine,True,0.6509601473808289
+539,xmlab539/source.jpg,Is this a study of the head?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3906,no,slake:train:3906,yes,False,0.5452494621276855
+539,xmlab539/source.jpg,Is there femoral head in this picture?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3907,no,slake:train:3907,no,True,0.7825279235839844
+539,xmlab539/source.jpg,Does the stomach appear in the image?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3908,no,slake:train:3908,no,True,0.563306987285614
+539,xmlab539/source.jpg,What color is the spleen in this image?,Gray,en,Abdomen,CT,OPEN,vqa,color,"['vhead', '_', '_']",3909,gray,slake:train:3909,gray,True,0.900318443775177
+539,xmlab539/source.jpg,"Which is the biggest in this image,spleen,left kidney or liver?",Liver,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",3910,liver,slake:train:3910,liver,True,0.5008326768875122
+539,xmlab539/source.jpg,How many lungs are shown in this image?,0,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",3911,0,slake:train:3911,2,False,0.8947142958641052
+539,xmlab539/source.jpg,What is the shape of spinal cord in this image?,Circular,en,Abdomen,CT,OPEN,vqa,shape,"['vhead', '_', '_']",3912,circular,slake:train:3912,circular,True,0.8605917692184448
+539,xmlab539/source.jpg,What is the function of the top organ in this picture?,"Absorb water, excrete body waste",en,Abdomen,CT,OPEN,kvqa,kg,"['vhead', 'function', 'ktail']",3913,"absorb water, excrete body waste",slake:train:3913,breathe,False,0.6311938762664795
+539,xmlab539/source.jpg,Which organs/organ in the picture belong to the nervous system?,Spinal cord,en,Abdomen,CT,OPEN,kvqa,kg,"['vhead', 'belong to', 'nervous system']",3914,spinal cord,slake:train:3914,spinal cord,True,0.5026614665985107
+539,xmlab539/source.jpg,Do any of the organs in the picture belong to the urinary system?,Yes,en,Abdomen,CT,CLOSED,kvqa,kg,"['vhead', 'belong to', 'urinary system']",3915,yes,slake:train:3915,no,False,0.6117764115333557
+539,xmlab539/source.jpg,Are there organs in the picture that can absorb nutrients?,Yes,en,Abdomen,CT,CLOSED,kvqa,kg,"['vhead', 'can', 'absorb nutrients']",3916,yes,slake:train:3916,yes,True,0.6054434776306152
+542,xmlab542/source.jpg,Is this a CT?,Yes,en,Abdomen,CT,CLOSED,vqa,modality,"['vhead', '_', '_']",3936,yes,slake:train:3936,no,False,0.6559012532234192
+542,xmlab542/source.jpg,Where is the spleen in this image?,Lower Right,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",3937,lower right,slake:train:3937,right,False,0.32357680797576904
+542,xmlab542/source.jpg,What organ is the gray part on the left of the image?,Liver,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",3938,liver,slake:train:3938,liver,True,0.7647907733917236
+542,xmlab542/source.jpg,Does the picture contain mandible?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3939,no,slake:train:3939,no,True,0.6233997941017151
+542,xmlab542/source.jpg,Does the trachea exist in this picture?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3940,no,slake:train:3940,no,True,0.6725469827651978
+542,xmlab542/source.jpg,"Which is smaller in this image,kidney or liver?",Kidney,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",3941,kidney,slake:train:3941,kidney,True,0.47573259472846985
+542,xmlab542/source.jpg,How many lungs have existed in this image?,1,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",3942,1,slake:train:3942,2,False,0.8011159896850586
+542,xmlab542/source.jpg,What is the function of the black hollow in the upper right corner of this image?,"Absorb water, excrete body waste",en,Abdomen,CT,OPEN,kvqa,kg,"['vhead', 'function', 'ktail']",3943,"absorb water, excrete body waste",slake:train:3943,store urine,False,0.13551971316337585
+542,xmlab542/source.jpg,Which organs/organ is part of the respiratory system in this image?,Lung,en,Abdomen,CT,OPEN,kvqa,kg,"['vhead', 'part of', 'respiratory system']",3944,lung,slake:train:3944,lung,True,0.9505250453948975
+542,xmlab542/source.jpg,Which organs/organ is part of the digestive system in this image?,"Colon, Small Bowel",en,Abdomen,CT,OPEN,kvqa,kg,"['vhead', 'part of', 'digestive system']",3945,"colon, small bowel",slake:train:3945,"rectum, small bowel",False,0.2976692318916321
+542,xmlab542/source.jpg,Does the picture contain the organ that could be used for detoxicating?,Yes,en,Abdomen,CT,CLOSED,kvqa,kg,"['vhead', 'be used for', 'detoxicate']",3946,yes,slake:train:3946,no,False,0.8606757521629333
+542,xmlab542/source.jpg,Does the picture contain the organ which has the effect of secreting enzymes?,Yes,en,Abdomen,CT,CLOSED,kvqa,kg,"['vhead', 'effect', 'secrete enzymes']",3947,yes,slake:train:3947,no,False,0.75261390209198
+549,xmlab549/source.jpg,What modality is shown in this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",3973,ct,slake:train:3973,ct,True,0.39603471755981445
+549,xmlab549/source.jpg,What scanning plane does this image belong to?,Transverse Plane,en,Abdomen,CT,OPEN,vqa,plane,"['vhead', '_', '_']",3974,transverse plane,slake:train:3974,transverse plane,True,0.516842782497406
+549,xmlab549/source.jpg,Do the organs in the image exist in the chest?,No,en,Abdomen,CT,CLOSED,vqa,position,"['vhead', '_', '_']",3975,no,slake:train:3975,no,True,0.5854896903038025
+549,xmlab549/source.jpg,Which place does the colon locate in this image?,Upper Right,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",3976,upper right,slake:train:3976,upper right,True,0.3329757750034332
+549,xmlab549/source.jpg,Which organs appear in pairs in this image?,Lung,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",3977,lung,slake:train:3977,lung,True,0.5829949975013733
+549,xmlab549/source.jpg,Does the picture contain brain stem?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3978,no,slake:train:3978,no,True,0.526626467704773
+549,xmlab549/source.jpg,Does the stomach appear in the image?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",3979,yes,slake:train:3979,no,False,0.563306987285614
+549,xmlab549/source.jpg,What color does the left lung show in the picture?,Black,en,Abdomen,CT,OPEN,vqa,color,"['vhead', '_', '_']",3980,black,slake:train:3980,black,True,0.9764743447303772
+549,xmlab549/source.jpg,"Which is smaller in this image,spleen or colon?",Colon,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",3981,colon,slake:train:3981,colon,True,0.33408617973327637
+549,xmlab549/source.jpg,How many organs are there in this image?,6,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",3982,6,slake:train:3982,2,False,0.5073407292366028
+549,xmlab549/source.jpg,What is the function of the lower left organ in this picture?,Breathe,en,Abdomen,CT,OPEN,kvqa,kg,"['vhead', 'function', 'ktail']",3983,breathe,slake:train:3983,breathe,True,0.46177807450294495
+549,xmlab549/source.jpg,Which organs/organ is part of the respiratory system in this image?,Lung,en,Abdomen,CT,OPEN,kvqa,kg,"['vhead', 'part of', 'respiratory system']",3984,lung,slake:train:3984,lung,True,0.9505250453948975
+549,xmlab549/source.jpg,Which organs/organ in the picture belong to the respiratory system?,Lung,en,Abdomen,CT,OPEN,kvqa,kg,"['vhead', 'belong to', 'respiratory system']",3985,lung,slake:train:3985,lung,True,0.9446464776992798
+549,xmlab549/source.jpg,Does the picture contain the organ which has the effect of gas delivery?,No,en,Abdomen,CT,CLOSED,kvqa,kg,"['vhead', 'effect', 'gas delivery']",3986,no,slake:train:3986,no,True,0.6221532225608826
+549,xmlab549/source.jpg,Does the picture contain the organ which has the effect of improving the body's immunity?,Yes,en,Abdomen,CT,CLOSED,kvqa,kg,"['vhead', 'effect', ""improve the body's immunity""]",3987,yes,slake:train:3987,no,False,0.7247900366783142
+564,xmlab564/source.jpg,Is this a coronal plane?,No,en,Abdomen,CT,CLOSED,vqa,plane,"['vhead', '_', '_']",4094,no,slake:train:4094,no,True,0.8396959900856018
+564,xmlab564/source.jpg,Where is the spleen in this image?,Right,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",4095,right,slake:train:4095,right,True,0.32357680797576904
+564,xmlab564/source.jpg,What organ system is pictured?,Abdomen,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",4096,abdomen,slake:train:4096,chest,False,0.6174058318138123
+564,xmlab564/source.jpg,Are/Is there kidneys in the picture?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4097,yes,slake:train:4097,no,False,0.750693678855896
+564,xmlab564/source.jpg,Does the parotid appear in the image?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4098,no,slake:train:4098,no,True,0.8653290271759033
+564,xmlab564/source.jpg,What color is the liver in the picture?,Gray,en,Abdomen,CT,OPEN,vqa,color,"['vhead', '_', '_']",4099,gray,slake:train:4099,gray,True,0.8840137720108032
+564,xmlab564/source.jpg,"Which is smaller in this image, small bowel or liver?",Liver,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",4100,liver,slake:train:4100,liver,True,0.4252534806728363
+564,xmlab564/source.jpg,How many kidneys are shown in this image?,2,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",4101,2,slake:train:4101,0,False,0.5187545418739319
+564,xmlab564/source.jpg,Do any of the organs in the picture belong to the urinary system?,Yes,en,Abdomen,CT,CLOSED,kvqa,kg,"['vhead', 'belong to', 'urinary system']",4102,yes,slake:train:4102,no,False,0.6117764115333557
+564,xmlab564/source.jpg,Does the picture contain the organ which has the effect of discharging waste?,Yes,en,Abdomen,CT,CLOSED,kvqa,kg,"['vhead', 'effect', 'discharge waste']",4103,yes,slake:train:4103,no,False,0.6768913865089417
+574,xmlab574/source.jpg,What modality is shown in this image?,CT,en,Abdomen,CT,OPEN,vqa,modality,"['vhead', '_', '_']",4180,ct,slake:train:4180,ct,True,0.39603471755981445
+574,xmlab574/source.jpg,Which part of the body does this image belong to?,Abdomen,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",4181,abdomen,slake:train:4181,chest,False,0.46143031120300293
+574,xmlab574/source.jpg,Where is the stomach in this image?,Upper Right,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",4182,upper right,slake:train:4182,center,False,0.4410899877548218
+574,xmlab574/source.jpg,What is the leftmost organ in this image?,Liver,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",4183,liver,slake:train:4183,spleen,False,0.3835441768169403
+574,xmlab574/source.jpg,Does the picture contain spleen?,Yes,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4184,yes,slake:train:4184,no,False,0.6440391540527344
+574,xmlab574/source.jpg,Does the ears exist in this picture?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4185,no,slake:train:4185,no,True,0.5938748121261597
+574,xmlab574/source.jpg,What color does the liver show in the picture?,Gray,en,Abdomen,CT,OPEN,vqa,color,"['vhead', '_', '_']",4186,gray,slake:train:4186,gray,True,0.8743816614151001
+574,xmlab574/source.jpg,"Which is smaller in this image, stomach or spleen?",Stomach,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",4187,stomach,slake:train:4187,liver,False,0.33867573738098145
+574,xmlab574/source.jpg,How many organs are there in this image?,4,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",4188,4,slake:train:4188,2,False,0.5073407292366028
+574,xmlab574/source.jpg,What is the effect of the gray organ on the left of this picture?,"Biotransformation, detoxification",en,Abdomen,CT,OPEN,kvqa,kg,"['vhead', 'effect', 'ktail']",4189,"biotransformation, detoxification",slake:train:4189,"biotransformation, detoxification",True,0.4465371072292328
+574,xmlab574/source.jpg,Does the picture contain the organ that could be used for detoxicating?,Yes,en,Abdomen,CT,CLOSED,kvqa,kg,"['vhead', 'be used for', 'detoxicate']",4190,yes,slake:train:4190,no,False,0.8606757521629333
+574,xmlab574/source.jpg,Are there organs in the picture that can promote blood flow?,No,en,Abdomen,CT,CLOSED,kvqa,kg,"['vhead', 'can', 'promote blood flow']",4191,no,slake:train:4191,no,True,0.6232207417488098
+576,xmlab576/source.jpg,Is this a X-Ray?,No,en,Abdomen,CT,CLOSED,vqa,modality,"['vhead', '_', '_']",4205,no,slake:train:4205,no,True,0.5400028824806213
+576,xmlab576/source.jpg,Where is the colon in this image?,Upper Right,en,Abdomen,CT,OPEN,vqa,position,"['vhead', '_', '_']",4206,upper right,slake:train:4206,bottom,False,0.31234511733055115
+576,xmlab576/source.jpg,What organ system is pictured?,Abdomen,en,Abdomen,CT,OPEN,vqa,organ,"['vhead', '_', '_']",4207,abdomen,slake:train:4207,chest,False,0.6174058318138123
+576,xmlab576/source.jpg,Does the picture contain heart?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4208,no,slake:train:4208,no,True,0.6627482175827026
+576,xmlab576/source.jpg,Is there small bowel in this image?,No,en,Abdomen,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4209,no,slake:train:4209,no,True,0.5501605868339539
+576,xmlab576/source.jpg,"Which is the biggest in this image, left lung, spleen or liver?",Liver,en,Abdomen,CT,CLOSED,vqa,size,"['vhead', '_', '_']",4210,liver,slake:train:4210,liver,True,0.7049784660339355
+576,xmlab576/source.jpg,How many lungs are shown in this image?,2,en,Abdomen,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",4211,2,slake:train:4211,2,True,0.8947142958641052
+576,xmlab576/source.jpg,What is the effect of the black organ on the right of this picture?,Breathe,en,Abdomen,CT,OPEN,kvqa,kg,"['vhead', 'effect', 'ktail']",4212,breathe,slake:train:4212,breathe,True,0.7546053528785706
+576,xmlab576/source.jpg,Does the picture contain the organ that could be used for excreting body waste?,Yes,en,Abdomen,CT,CLOSED,kvqa,kg,"['vhead', 'be used for', 'excrete body waste']",4213,yes,slake:train:4213,no,False,0.7158356308937073
+576,xmlab576/source.jpg,Does the picture contain the organ which has the effect of adjusting water and osmotic pressure balance?,No,en,Abdomen,CT,CLOSED,kvqa,kg,"['vhead', 'effect', 'adjust water and osmotic pressure balance']",4214,no,slake:train:4214,no,True,0.7725176811218262
+594,xmlab594/source.jpg,What organ is the black part on the left of the image?,Right Lung,en,Chest_lung,CT,OPEN,vqa,organ,"['vhead', '_', '_']",4346,right lung,slake:train:4346,right lung,True,0.5939688682556152
+594,xmlab594/source.jpg,Does the larynx appear in the image?,No,en,Chest_lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4347,no,slake:train:4347,no,True,0.9248365759849548
+594,xmlab594/source.jpg,Does the picture contain bladder?,No,en,Chest_lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4348,no,slake:train:4348,yes,False,0.5203683376312256
+594,xmlab594/source.jpg,How many organs are there in this image?,4,en,Chest_lung,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",4349,4,slake:train:4349,2,False,0.5073407292366028
+594,xmlab594/source.jpg,What is the function of the rightmost organ in this picture?,Breathe,en,Chest_lung,CT,OPEN,kvqa,kg,"['vhead', 'function', 'ktail']",4350,breathe,slake:train:4350,breathe,True,0.8661277294158936
+594,xmlab594/source.jpg,Which organs/organ in the picture belong to the respiratory system?,Lung,en,Chest_lung,CT,OPEN,kvqa,kg,"['vhead', 'belong to', 'respiratory system']",4351,lung,slake:train:4351,lung,True,0.9446464776992798
+594,xmlab594/source.jpg,Are there organs in the picture that can perceive things?,No,en,Chest_lung,CT,CLOSED,kvqa,kg,"['vhead', 'can', 'perceive things']",4352,no,slake:train:4352,no,True,0.6677027940750122
+594,xmlab594/source.jpg,Are there some organs controlling heartbeat and breathing in this image?,No,en,Chest_lung,CT,CLOSED,kvqa,kg,"['vhead', 'can', 'control heartbeat and breathing']",4353,no,slake:train:4353,no,True,0.6715971827507019
+599,xmlab599/source.jpg,What is the scanning plane of this image?,Transverse Plane,en,Chest_mediastinal,CT,OPEN,vqa,plane,"['vhead', '_', '_']",4373,transverse plane,slake:train:4373,transverse plane,True,0.7329014539718628
+599,xmlab599/source.jpg,What are the white points in the black part of the body in this image?,Pulmonary Bronchus,en,Chest_mediastinal,CT,OPEN,vqa,organ,"['vhead', '_', '_']",4374,pulmonary bronchus,slake:train:4374,pulmonary bronchus,True,0.912879467010498
+599,xmlab599/source.jpg,How many kidneys does the image have?,0,en,Chest_mediastinal,CT,OPEN,vqa,quantity,"['vhead', '_', '_']",4375,0,slake:train:4375,0,True,0.6309638023376465
+599,xmlab599/source.jpg,Do any of the organs in the picture belong to the urinary system?,No,en,Chest_mediastinal,CT,CLOSED,kvqa,kg,"['vhead', 'belong to', 'urinary system']",4376,no,slake:train:4376,no,True,0.6117764115333557
+599,xmlab599/source.jpg,Does the picture contain the organ which has the effect of detoxicating?,No,en,Chest_mediastinal,CT,CLOSED,kvqa,kg,"['vhead', 'effect', 'detoxicate']",4377,no,slake:train:4377,no,True,0.7886812686920166
+602,xmlab602/source.jpg,Is this a coronal plane?,No,en,Pelvic Cavity,CT,CLOSED,vqa,plane,"['vhead', '_', '_']",4407,no,slake:train:4407,no,True,0.8396959900856018
+602,xmlab602/source.jpg,Do the organs in the image exist in the pelvic cavity?,Yes,en,Pelvic Cavity,CT,CLOSED,vqa,position,"['vhead', '_', '_']",4408,yes,slake:train:4408,no,False,0.8514880537986755
+602,xmlab602/source.jpg,Where is rectum in this image?,Center,en,Pelvic Cavity,CT,OPEN,vqa,position,"['vhead', '_', '_']",4409,center,slake:train:4409,bottom,False,0.5830331444740295
+602,xmlab602/source.jpg,What organ system is primarily present in this image?,Pelvic Cavity,en,Pelvic Cavity,CT,OPEN,vqa,organ,"['vhead', '_', '_']",4410,pelvic cavity,slake:train:4410,chest,False,0.7172618508338928
+602,xmlab602/source.jpg,Are/Is there kidneys in the picture?,No,en,Pelvic Cavity,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4411,no,slake:train:4411,no,True,0.750693678855896
+602,xmlab602/source.jpg,Does the rectum appear in this picture?,Yes,en,Pelvic Cavity,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4412,yes,slake:train:4412,no,False,0.755316436290741
+602,xmlab602/source.jpg,What is the effect of the gray organ on the center of this picture?,"Store feces, excrete feces",en,Pelvic Cavity,CT,OPEN,kvqa,kg,"['vhead', 'effect', 'ktail']",4413,"store feces, excrete feces",slake:train:4413,store urine,False,0.41156789660453796
+602,xmlab602/source.jpg,Which organs/organ is part of the digestive system in this image?,Rectum,en,Pelvic Cavity,CT,OPEN,kvqa,kg,"['vhead', 'part of', 'digestive system']",4414,rectum,slake:train:4414,"rectum, small bowel",False,0.2976692318916321
+602,xmlab602/source.jpg,Does the picture contain the tissue that is related with remembering things?,No,en,Pelvic Cavity,CT,CLOSED,kvqa,kg,"['vhead', 'could', 'remember things']",4415,no,slake:train:4415,no,True,0.5269826650619507
+602,xmlab602/source.jpg,Does the picture contain the organ which has the effect of excreting feces?,Yes,en,Pelvic Cavity,CT,CLOSED,kvqa,kg,"['vhead', 'effect', 'excrete feces']",4416,yes,slake:train:4416,no,False,0.7177186012268066
+616,xmlab616/source.jpg,Which part of the body does this image belong to?,Pelvic Cavity,en,Pelvic Cavity,CT,OPEN,vqa,position,"['vhead', '_', '_']",4510,pelvic cavity,slake:train:4510,chest,False,0.46143031120300293
+616,xmlab616/source.jpg,Does the picture contain colon?,No,en,Pelvic Cavity,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4511,no,slake:train:4511,no,True,0.5486519932746887
+616,xmlab616/source.jpg,Is there femoral head in this picture?,Yes,en,Pelvic Cavity,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4512,yes,slake:train:4512,no,False,0.7825279235839844
+616,xmlab616/source.jpg,"Which is the smallest in this image, rectum, small bowel or bladder?",Rectum,en,Pelvic Cavity,CT,CLOSED,vqa,size,"['vhead', '_', '_']",4513,rectum,slake:train:4513,rectum,True,0.4753621816635132
+616,xmlab616/source.jpg,Does the picture contain the organ which has the effect of storing urine?,Yes,en,Pelvic Cavity,CT,CLOSED,kvqa,kg,"['vhead', 'effect', 'store urine']",4514,yes,slake:train:4514,no,False,0.6697441339492798
+616,xmlab616/source.jpg,Do any of the organs in the picture belong to the urinary system?,Yes,en,Pelvic Cavity,CT,CLOSED,kvqa,kg,"['vhead', 'belong to', 'urinary system']",4515,yes,slake:train:4515,no,False,0.6117764115333557
+620,xmlab620/source.jpg,Where does the image represent in the body?,Pelvic Cavity,en,Pelvic Cavity,CT,OPEN,vqa,position,"['vhead', '_', '_']",4550,pelvic cavity,slake:train:4550,head,False,0.38592639565467834
+620,xmlab620/source.jpg,What is the organ on the top of the body in this image?,Small Bowel,en,Pelvic Cavity,CT,OPEN,vqa,organ,"['vhead', '_', '_']",4551,small bowel,slake:train:4551,heart,False,0.31221187114715576
+620,xmlab620/source.jpg,Does the picture contain colon?,Yes,en,Pelvic Cavity,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4552,yes,slake:train:4552,no,False,0.5486519932746887
+620,xmlab620/source.jpg,What color does the left femoral head show in the picture?,White,en,Pelvic Cavity,CT,OPEN,vqa,color,"['vhead', '_', '_']",4553,white,slake:train:4553,white,True,0.7111397981643677
+620,xmlab620/source.jpg,"Which is bigger in this image, colon or small bowel?",Small Bowel,en,Pelvic Cavity,CT,CLOSED,vqa,size,"['vhead', '_', '_']",4554,small bowel,slake:train:4554,colon,False,0.6484981775283813
+620,xmlab620/source.jpg,Which organs/organ is part of the digestive system in this image?,"Rectum, Small Bowel, Colon",en,Pelvic Cavity,CT,OPEN,kvqa,kg,"['vhead', 'part of', 'digestive system']",4555,"rectum, small bowel, colon",slake:train:4555,"rectum, small bowel",False,0.2976692318916321
+621,xmlab621/source.jpg,What scanning plane does this image belong to?,Transverse Plane,en,Pelvic Cavity,CT,OPEN,vqa,plane,"['vhead', '_', '_']",4556,transverse plane,slake:train:4556,transverse plane,True,0.516842782497406
+621,xmlab621/source.jpg,Where does the image represent in the body?,Pelvic Cavity,en,Pelvic Cavity,CT,OPEN,vqa,position,"['vhead', '_', '_']",4557,pelvic cavity,slake:train:4557,head,False,0.38592639565467834
+621,xmlab621/source.jpg,Which place does the small bowel locate in this image?,Around the bladder,en,Pelvic Cavity,CT,OPEN,vqa,position,"['vhead', '_', '_']",4558,around the bladder,slake:train:4558,top,False,0.3789293169975281
+621,xmlab621/source.jpg,Is this a study of the pelvic cavity?,Yes,en,Pelvic Cavity,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4559,yes,slake:train:4559,no,False,0.8900472521781921
+621,xmlab621/source.jpg,Does the picture contain colon?,Yes,en,Pelvic Cavity,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4560,yes,slake:train:4560,no,False,0.5486519932746887
+621,xmlab621/source.jpg,Which organs/organ in the picture belong to the digestive system?,"Small Bowel,Rectum,Colon",en,Pelvic Cavity,CT,OPEN,kvqa,kg,"['vhead', 'belong to', 'digestive system']",4561,"small bowel,rectum,colon",slake:train:4561,esophagus,False,0.24394415318965912
+631,xmlab631/source.jpg,Which part of the body does this image belong to?,Pelvic Cavity,en,Pelvic Cavity,CT,OPEN,vqa,position,"['vhead', '_', '_']",4599,pelvic cavity,slake:train:4599,chest,False,0.46143031120300293
+631,xmlab631/source.jpg,What organ is the gray part on the top of the image?,Small Bowel,en,Pelvic Cavity,CT,OPEN,vqa,organ,"['vhead', '_', '_']",4600,small bowel,slake:train:4600,liver,False,0.5424031615257263
+631,xmlab631/source.jpg,Is there small bowel in this image?,Yes,en,Pelvic Cavity,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4601,yes,slake:train:4601,no,False,0.5501605868339539
+631,xmlab631/source.jpg,Does the picture contain the organ which has the effect of storing urine?,No,en,Pelvic Cavity,CT,CLOSED,kvqa,kg,"['vhead', 'effect', 'store urine']",4602,no,slake:train:4602,no,True,0.6697441339492798
+631,xmlab631/source.jpg,Do any of the organs in the picture belong to the digestive system?,Yes,en,Pelvic Cavity,CT,CLOSED,kvqa,kg,"['vhead', 'belong to', 'digestive system']",4603,yes,slake:train:4603,yes,True,0.7103971838951111
+632,xmlab632/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,Pelvic Cavity,en,Pelvic Cavity,CT,OPEN,vqa,position,"['vhead', '_', '_']",4604,pelvic cavity,slake:train:4604,chest,False,0.5756583213806152
+632,xmlab632/source.jpg,Does the picture contain colon?,Yes,en,Pelvic Cavity,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4605,yes,slake:train:4605,no,False,0.5486519932746887
+632,xmlab632/source.jpg,Does the femoral head appear in this image?,No,en,Pelvic Cavity,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4606,no,slake:train:4606,no,True,0.7982479929924011
+632,xmlab632/source.jpg,Which organs/organ in the picture belong to the digestive system?,"Small Bowel, Colon",en,Pelvic Cavity,CT,OPEN,kvqa,kg,"['vhead', 'belong to', 'digestive system']",4607,"small bowel, colon",slake:train:4607,esophagus,False,0.24394415318965912
+640,xmlab640/source.jpg,What is the scanning plane of this image?,Transverse Plane,en,Pelvic Cavity,CT,OPEN,vqa,plane,"['vhead', '_', '_']",4638,transverse plane,slake:train:4638,transverse plane,True,0.7329014539718628
+640,xmlab640/source.jpg,Do the organs in the image exist in the pelvic cavity?,Yes,en,Pelvic Cavity,CT,CLOSED,vqa,position,"['vhead', '_', '_']",4639,yes,slake:train:4639,no,False,0.8514880537986755
+640,xmlab640/source.jpg,Is this a study of the chest?,No,en,Pelvic Cavity,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4640,no,slake:train:4640,yes,False,0.676009476184845
+640,xmlab640/source.jpg,What is the function of the organ on the top of this image?,"Absorb nutrients, secrete enzymes, digest food",en,Pelvic Cavity,CT,OPEN,kvqa,kg,"['vhead', 'function', 'ktail']",4641,"absorb nutrients, secrete enzymes, digest food",slake:train:4641,"absorb nutrients, secrete enzymes, digest food",True,0.15512578189373016
+640,xmlab640/source.jpg,Are there organs in the picture that can digest food?,Yes,en,Pelvic Cavity,CT,CLOSED,kvqa,kg,"['vhead', 'can', 'digest food']",4642,yes,slake:train:4642,yes,True,0.572672426700592
+640,xmlab640/source.jpg,Does the picture contain the organ which has the effect of improving the body's immunity?,No,en,Pelvic Cavity,CT,CLOSED,kvqa,kg,"['vhead', 'effect', ""improve the body's immunity""]",4643,no,slake:train:4643,no,True,0.7247900366783142
+65,xmlab65/source.jpg,What modality is used to take this image?,MRI,en,Brain,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",4649,mri,slake:train:4649,ct,False,0.44258296489715576
+65,xmlab65/source.jpg,Which part of the body does this image belong to?,Brain,en,Brain,MRI,OPEN,vqa,position,"['vhead', '_', '_']",4650,brain,slake:train:4650,chest,False,0.46143031120300293
+65,xmlab65/source.jpg,What is the mr weighting in this image?,T2,en,Brain,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",4651,t2,slake:train:4651,t2,True,0.7306969165802002
+65,xmlab65/source.jpg,What is the main organ in the image?,Brain,en,Brain,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",4652,brain,slake:train:4652,brain,True,0.4723486602306366
+65,xmlab65/source.jpg,What is the largest organ in the picture?,Brain,en,Brain,MRI,OPEN,vqa,size,"['vhead', '_', '_']",4653,brain,slake:train:4653,lung,False,0.4822399914264679
+65,xmlab65/source.jpg,Does the picture contain brian?,Yes,en,Brain,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",4654,yes,slake:train:4654,yes,True,0.9460569024085999
+65,xmlab65/source.jpg,What diseases are included in the picture?,"Brain Tumor, Brain Edema",en,Brain,MRI,OPEN,vqa,abnormality,"['vhead', '_', '_']",4655,"brain tumor, brain edema",slake:train:4655,liver cancer,False,0.13078956305980682
+65,xmlab65/source.jpg,Does the brain look healthy?,No,en,Brain,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",4656,no,slake:train:4656,no,True,0.742057740688324
+65,xmlab65/source.jpg,Where is/are the abnormality located?,Lower Middle,en,Brain,MRI,OPEN,vqa,position,"['vhead', '_', '_']",4657,lower middle,slake:train:4657,liver,False,0.1376795619726181
+67,xmlab67/source.jpg,What modality is used to take this image?,MRI,en,Brain,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",4667,mri,slake:train:4667,ct,False,0.44258296489715576
+67,xmlab67/source.jpg,Which part of the body does this image belong to?,Brain,en,Brain,MRI,OPEN,vqa,position,"['vhead', '_', '_']",4668,brain,slake:train:4668,chest,False,0.46143031120300293
+67,xmlab67/source.jpg,What is the mr weighting in this image?,T2,en,Brain,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",4669,t2,slake:train:4669,t2,True,0.7306969165802002
+67,xmlab67/source.jpg,What is the main organ in the image?,Brain,en,Brain,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",4670,brain,slake:train:4670,brain,True,0.4723486602306366
+67,xmlab67/source.jpg,What is the largest organ in the picture?,Brain,en,Brain,MRI,OPEN,vqa,size,"['vhead', '_', '_']",4671,brain,slake:train:4671,lung,False,0.4822399914264679
+67,xmlab67/source.jpg,Does the picture contain brian?,Yes,en,Brain,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",4672,yes,slake:train:4672,yes,True,0.9460569024085999
+67,xmlab67/source.jpg,What diseases are included in the picture?,None,en,Brain,MRI,OPEN,vqa,abnormality,"['vhead', '_', '_']",4673,none,slake:train:4673,liver cancer,False,0.13078956305980682
+67,xmlab67/source.jpg,Is the brain healthy?,Yes,en,Brain,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",4674,yes,slake:train:4674,no,False,0.7163090705871582
+69,xmlab69/source.jpg,What modality is used to take this image?,MRI,en,Brain,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",4684,mri,slake:train:4684,ct,False,0.44258296489715576
+69,xmlab69/source.jpg,Which part of the body does this image belong to?,Brain,en,Brain,MRI,OPEN,vqa,position,"['vhead', '_', '_']",4685,brain,slake:train:4685,chest,False,0.46143031120300293
+69,xmlab69/source.jpg,What is the mr weighting in this image?,T2,en,Brain,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",4686,t2,slake:train:4686,t2,True,0.7306969165802002
+69,xmlab69/source.jpg,What is the main organ in the image?,Brain,en,Brain,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",4687,brain,slake:train:4687,brain,True,0.4723486602306366
+69,xmlab69/source.jpg,What is the largest organ in the picture?,Brain,en,Brain,MRI,OPEN,vqa,size,"['vhead', '_', '_']",4688,brain,slake:train:4688,lung,False,0.4822399914264679
+69,xmlab69/source.jpg,Does the picture contain brian?,Yes,en,Brain,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",4689,yes,slake:train:4689,yes,True,0.9460569024085999
+69,xmlab69/source.jpg,What diseases are included in the picture?,"Brain Tumor, Brain Edema",en,Brain,MRI,OPEN,vqa,abnormality,"['vhead', '_', '_']",4690,"brain tumor, brain edema",slake:train:4690,liver cancer,False,0.13078956305980682
+69,xmlab69/source.jpg,Is the brain healthy?,No,en,Brain,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",4691,no,slake:train:4691,no,True,0.7163090705871582
+69,xmlab69/source.jpg,Where is/are the abnormality located?,Upper Left,en,Brain,MRI,OPEN,vqa,position,"['vhead', '_', '_']",4692,upper left,slake:train:4692,liver,False,0.1376795619726181
+74,xmlab74/source.jpg,What modality is used to take this image?,MRI,en,Brain,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",4726,mri,slake:train:4726,ct,False,0.44258296489715576
+74,xmlab74/source.jpg,Which part of the body does this image belong to?,Brain,en,Brain,MRI,OPEN,vqa,position,"['vhead', '_', '_']",4727,brain,slake:train:4727,chest,False,0.46143031120300293
+74,xmlab74/source.jpg,What is the mr weighting in this image?,T2,en,Brain,MRI,OPEN,vqa,modality,"['vhead', '_', '_']",4728,t2,slake:train:4728,t2,True,0.7306969165802002
+74,xmlab74/source.jpg,What is the main organ in the image?,Brain,en,Brain,MRI,OPEN,vqa,organ,"['vhead', '_', '_']",4729,brain,slake:train:4729,brain,True,0.4723486602306366
+74,xmlab74/source.jpg,What is the largest organ in the picture?,Brain,en,Brain,MRI,OPEN,vqa,size,"['vhead', '_', '_']",4730,brain,slake:train:4730,lung,False,0.4822399914264679
+74,xmlab74/source.jpg,Does the picture contain brian?,Yes,en,Brain,MRI,CLOSED,vqa,organ,"['vhead', '_', '_']",4731,yes,slake:train:4731,yes,True,0.9460569024085999
+74,xmlab74/source.jpg,What diseases are included in the picture?,None,en,Brain,MRI,OPEN,vqa,abnormality,"['vhead', '_', '_']",4732,none,slake:train:4732,liver cancer,False,0.13078956305980682
+74,xmlab74/source.jpg,Is the brain healthy?,Yes,en,Brain,MRI,CLOSED,vqa,abnormality,"['vhead', '_', '_']",4733,yes,slake:train:4733,no,False,0.7163090705871582
+87,xmlab87/source.jpg,What modality is used to take this image?,CT,en,Lung,CT,OPEN,vqa,modality,"['vhead', '_', '_']",4815,ct,slake:train:4815,ct,True,0.44258296489715576
+87,xmlab87/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,CT,OPEN,vqa,position,"['vhead', '_', '_']",4816,chest,slake:train:4816,chest,True,0.46143031120300293
+87,xmlab87/source.jpg,What is the main organ in the image?,"Lung, Heart",en,Lung,CT,OPEN,vqa,organ,"['vhead', '_', '_']",4817,"lung, heart",slake:train:4817,brain,False,0.4723486602306366
+87,xmlab87/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,CT,OPEN,vqa,size,"['vhead', '_', '_']",4818,lung,slake:train:4818,lung,True,0.4822399914264679
+87,xmlab87/source.jpg,Does the picture contain liver?,No,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4819,no,slake:train:4819,yes,False,0.6625136137008667
+87,xmlab87/source.jpg,Does the picture contain lung?,Yes,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4820,yes,slake:train:4820,yes,True,0.5659713745117188
+87,xmlab87/source.jpg,Does the picture contain heart?,Yes,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4821,yes,slake:train:4821,no,False,0.6627482175827026
+87,xmlab87/source.jpg,What diseases are included in the picture?,Lung Cancer,en,Lung,CT,OPEN,vqa,abnormality,"['vhead', '_', '_']",4822,lung cancer,slake:train:4822,liver cancer,False,0.13078956305980682
+87,xmlab87/source.jpg,Is the lung healthy?,No,en,Lung,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",4823,no,slake:train:4823,no,True,0.8368622064590454
+87,xmlab87/source.jpg,Where is/are the abnormality located?,"Left Lung, Right",en,Lung,CT,OPEN,vqa,position,"['vhead', '_', '_']",4824,"left lung, right",slake:train:4824,liver,False,0.1376795619726181
+87,xmlab87/source.jpg,"Which is the biggest in this image,lung,liver or heart?",Lung,en,Lung,CT,CLOSED,vqa,size,"['vhead', '_', '_']",4825,lung,slake:train:4825,lung,True,0.8223371505737305
+89,xmlab89/source.jpg,What modality is used to take this image?,CT,en,Lung,CT,OPEN,vqa,modality,"['vhead', '_', '_']",4835,ct,slake:train:4835,ct,True,0.44258296489715576
+89,xmlab89/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,CT,OPEN,vqa,position,"['vhead', '_', '_']",4836,chest,slake:train:4836,chest,True,0.46143031120300293
+89,xmlab89/source.jpg,What is the main organ in the image?,Lung,en,Lung,CT,OPEN,vqa,organ,"['vhead', '_', '_']",4837,lung,slake:train:4837,brain,False,0.4723486602306366
+89,xmlab89/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,CT,OPEN,vqa,size,"['vhead', '_', '_']",4838,lung,slake:train:4838,lung,True,0.4822399914264679
+89,xmlab89/source.jpg,Does the picture contain liver?,No,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4839,no,slake:train:4839,yes,False,0.6625136137008667
+89,xmlab89/source.jpg,Does the picture contain lung?,Yes,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4840,yes,slake:train:4840,yes,True,0.5659713745117188
+89,xmlab89/source.jpg,Does the picture contain heart?,No,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4841,no,slake:train:4841,no,True,0.6627482175827026
+89,xmlab89/source.jpg,What diseases are included in the picture?,Lung Cancer,en,Lung,CT,OPEN,vqa,abnormality,"['vhead', '_', '_']",4842,lung cancer,slake:train:4842,liver cancer,False,0.13078956305980682
+89,xmlab89/source.jpg,Is the lung healthy?,No,en,Lung,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",4843,no,slake:train:4843,no,True,0.8368622064590454
+89,xmlab89/source.jpg,Where is/are the abnormality located?,"Left Lung, Upper Right",en,Lung,CT,OPEN,vqa,position,"['vhead', '_', '_']",4844,"left lung, upper right",slake:train:4844,liver,False,0.1376795619726181
+91,xmlab91/source.jpg,What modality is used to take this image?,CT,en,Lung,CT,OPEN,vqa,modality,"['vhead', '_', '_']",4853,ct,slake:train:4853,ct,True,0.44258296489715576
+91,xmlab91/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,CT,OPEN,vqa,position,"['vhead', '_', '_']",4854,chest,slake:train:4854,chest,True,0.46143031120300293
+91,xmlab91/source.jpg,What is the main organ in the image?,"Liver, Heart, Lung",en,Lung,CT,OPEN,vqa,organ,"['vhead', '_', '_']",4855,"liver, heart, lung",slake:train:4855,brain,False,0.4723486602306366
+91,xmlab91/source.jpg,What is the largest organ in the picture?,Liver,en,Lung,CT,OPEN,vqa,size,"['vhead', '_', '_']",4856,liver,slake:train:4856,lung,False,0.4822399914264679
+91,xmlab91/source.jpg,Does the picture contain liver?,Yes,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4857,yes,slake:train:4857,yes,True,0.6625136137008667
+91,xmlab91/source.jpg,Does the picture contain lung?,Yes,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4858,yes,slake:train:4858,yes,True,0.565971314907074
+91,xmlab91/source.jpg,Does the picture contain heart?,Yes,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4859,yes,slake:train:4859,no,False,0.6627482771873474
+91,xmlab91/source.jpg,Is the lung healthy?,Yes,en,Lung,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",4860,yes,slake:train:4860,no,False,0.8368621468544006
+91,xmlab91/source.jpg,"Which is the biggest in this image,lung,liver or heart?",Liver,en,Lung,CT,CLOSED,vqa,size,"['vhead', '_', '_']",4861,liver,slake:train:4861,lung,False,0.8223370909690857
+97,xmlab97/source.jpg,What modality is used to take this image?,CT,en,Lung,CT,OPEN,vqa,modality,"['vhead', '_', '_']",4891,ct,slake:train:4891,ct,True,0.4425830543041229
+97,xmlab97/source.jpg,Which part of the body does this image belong to?,Chest,en,Lung,CT,OPEN,vqa,position,"['vhead', '_', '_']",4892,chest,slake:train:4892,chest,True,0.4614303410053253
+97,xmlab97/source.jpg,What is the main organ in the image?,"Lung, Heart",en,Lung,CT,OPEN,vqa,organ,"['vhead', '_', '_']",4893,"lung, heart",slake:train:4893,brain,False,0.472348690032959
+97,xmlab97/source.jpg,What is the largest organ in the picture?,Lung,en,Lung,CT,OPEN,vqa,size,"['vhead', '_', '_']",4894,lung,slake:train:4894,lung,True,0.4822399318218231
+97,xmlab97/source.jpg,Does the picture contain liver?,No,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4895,no,slake:train:4895,yes,False,0.6625134348869324
+97,xmlab97/source.jpg,Does the picture contain lung?,Yes,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4896,yes,slake:train:4896,yes,True,0.565971314907074
+97,xmlab97/source.jpg,Does the picture contain heart?,Yes,en,Lung,CT,CLOSED,vqa,organ,"['vhead', '_', '_']",4897,yes,slake:train:4897,no,False,0.6627482771873474
+97,xmlab97/source.jpg,What diseases are included in the picture?,Lung Cancer,en,Lung,CT,OPEN,vqa,abnormality,"['vhead', '_', '_']",4898,lung cancer,slake:train:4898,liver cancer,False,0.1307895928621292
+97,xmlab97/source.jpg,Is the lung healthy?,No,en,Lung,CT,CLOSED,vqa,abnormality,"['vhead', '_', '_']",4899,no,slake:train:4899,no,True,0.8368621468544006
+97,xmlab97/source.jpg,Where is/are the abnormality located?,"Right Lung, Upper Left",en,Lung,CT,OPEN,vqa,position,"['vhead', '_', '_']",4900,"right lung, upper left",slake:train:4900,liver,False,0.13767951726913452
+97,xmlab97/source.jpg,"Which is the biggest in this image,lung,liver or heart?",Lung,en,Lung,CT,CLOSED,vqa,size,"['vhead', '_', '_']",4901,lung,slake:train:4901,lung,True,0.8223370909690857

@@ -1,0 +1,34 @@
+# Downloaded data and temporary outputs
+/data/
+/outputs/
+
+# Large model files and archives
+*.pt
+*.pth
+*.safetensors
+*.zip
+
+# Python and notebook caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+
+# LaTeX temporary files
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+/report/final/qa/
+
+# Large review-gallery images
+/artifacts/mask_review/gallery/images/
+/artifacts/mask_review/gallery/page_*.jpg

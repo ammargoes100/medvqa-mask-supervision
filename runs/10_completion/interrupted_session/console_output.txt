@@ -1,0 +1,911 @@
+[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.[0m[31m
+[0mNote: you may need to restart the kernel to use updated packages.
+
+GPU: Tesla T4
+Stages: ['audit', 'features', 'transfer', 'benchmarks', 'diagnostics', 'grid', 'domain', 'slake_cv', 'rad_cv', 'online']
+CV alone: 6 methods × 5 folds × 3 seeds × 2 datasets = 180 training runs.
+Online tuning is substantially slower than frozen-head training; no short runtime guarantee.
+
+Verified assets and imported suite.
+
+
+=== Stage: audit ===
+Downloading train.json
+Downloading validation.json
+Downloading test.json
+Downloading imgs.zip
+Downloading mask.txt
+Downloading data_RAD.zip
+{
+  "slake": {
+    "train_questions": 4919,
+    "test_questions": 1061,
+    "train_images": 450,
+    "test_images": 96,
+    "shared_image_paths": 0,
+    "exact_question_answer_overlaps": 0
+  },
+  "rad": {
+    "train_questions": 3064,
+    "test_questions": 451,
+    "train_images": 314,
+    "test_images": 203,
+    "shared_image_paths": 203,
+    "exact_question_answer_overlaps": 14
+  },
+  "exact_rgb_source_train_rad_test_overlap": 0,
+  "interpretation": "RAD official split shares images; held-out questions, NOT unseen-image generalisation. Pixel hash checks do not establish patient independence. Do not silently change the official split."
+}
+Exported /kaggle/working/10_completion_outputs.zip
+
+=== Stage: features ===
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794655457.567983      49 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+Frozen CLIP patch/token/global and BERT CLS caches ready.
+Exported /kaggle/working/10_completion_outputs.zip
+
+=== Stage: transfer ===
+
+/kaggle/working/medvqa_completion/assets/engine.py:153: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  loss.backward();nn.utils.clip_grad_norm_(model.parameters(),1);optimizer.step();total+=float(loss)*len(ids)
+
+selection seed 42 epoch 10 val 0.3695299837925446
+selection seed 42 epoch 20 val 0.3727714748784441
+selection seed 42 epoch 30 val 0.3727714748784441
+final seed 42 epoch 10 val None
+final seed 42 epoch 20 val None
+selection seed 42 epoch 10 val 0.3841166936790924
+selection seed 42 epoch 20 val 0.3841166936790924
+selection seed 42 epoch 30 val 0.39222042139384117
+final seed 42 epoch 10 val None
+selection seed 42 epoch 10 val 0.35980551053484605
+selection seed 42 epoch 20 val 0.3695299837925446
+selection seed 42 epoch 30 val 0.3500810372771475
+final seed 42 epoch 10 val None
+selection seed 42 epoch 10 val 0.3727714748784441
+selection seed 42 epoch 20 val 0.3371150729335494
+selection seed 42 epoch 30 val 0.3581847649918963
+final seed 42 epoch 10 val None
+final seed 42 epoch 20 val None
+selection seed 42 epoch 10 val 0.4035656401944895
+selection seed 42 epoch 20 val 0.406807131280389
+selection seed 42 epoch 30 val 0.419773095623987
+final seed 42 epoch 10 val None
+final seed 42 epoch 20 val None
+selection seed 42 epoch 10 val 0.39546191247974066
+selection seed 42 epoch 20 val 0.36142625607779577
+selection seed 42 epoch 30 val 0.3727714748784441
+final seed 42 epoch 10 val None
+selection seed 43 epoch 10 val 0.3646677471636953
+selection seed 43 epoch 20 val 0.3727714748784441
+selection seed 43 epoch 30 val 0.3549432739059968
+final seed 43 epoch 10 val None
+selection seed 43 epoch 10 val 0.34521880064829824
+selection seed 43 epoch 20 val 0.33063209076175043
+selection seed 43 epoch 30 val 0.3987034035656402
+final seed 43 epoch 10 val None
+final seed 43 epoch 20 val None
+final seed 43 epoch 30 val None
+selection seed 43 epoch 10 val 0.4051863857374392
+selection seed 43 epoch 20 val 0.39222042139384117
+selection seed 43 epoch 30 val 0.3987034035656402
+final seed 43 epoch 10 val None
+selection seed 43 epoch 10 val 0.3905996758508914
+selection seed 43 epoch 20 val 0.38087520259319285
+selection seed 43 epoch 30 val 0.3549432739059968
+final seed 43 epoch 10 val None
+final seed 43 epoch 20 val None
+selection seed 43 epoch 10 val 0.34035656401944897
+selection seed 43 epoch 20 val 0.33063209076175043
+selection seed 43 epoch 30 val 0.3760129659643436
+final seed 43 epoch 10 val None
+selection seed 43 epoch 10 val 0.33225283630470015
+selection seed 43 epoch 20 val 0.3225283630470016
+selection seed 43 epoch 30 val 0.29497568881685576
+selection seed 44 epoch 10 val 0.3500810372771475
+selection seed 44 epoch 20 val 0.3695299837925446
+selection seed 44 epoch 30 val 0.37763371150729336
+final seed 44 epoch 10 val None
+final seed 44 epoch 20 val None
+selection seed 44 epoch 10 val 0.37439222042139386
+selection seed 44 epoch 20 val 0.353322528363047
+selection seed 44 epoch 30 val 0.3679092382495948
+final seed 44 epoch 10 val None
+selection seed 44 epoch 10 val 0.31442463533225284
+selection seed 44 epoch 20 val 0.293354943273906
+selection seed 44 epoch 30 val 0.3500810372771475
+final seed 44 epoch 10 val None
+selection seed 44 epoch 10 val 0.41166936790923825
+selection seed 44 epoch 20 val 0.4019448946515397
+selection seed 44 epoch 30 val 0.35980551053484605
+final seed 44 epoch 10 val None
+selection seed 44 epoch 10 val 0.3338735818476499
+selection seed 44 epoch 20 val 0.37925445705024313
+selection seed 44 epoch 30 val 0.3889789303079417
+final seed 44 epoch 10 val None
+final seed 44 epoch 20 val None
+selection seed 44 epoch 10 val 0.26418152350081037
+selection seed 44 epoch 20 val 0.3371150729335494
+selection seed 44 epoch 30 val 0.2755267423014587
+
+Exported /kaggle/working/10_completion_outputs.zip
+
+=== Stage: benchmarks ===
+selection seed 42 epoch 10 val 0.5432098765432098
+selection seed 42 epoch 20 val 0.5612535612535613
+selection seed 42 epoch 30 val 0.5641025641025641
+selection seed 42 epoch 10 val 0.5204178537511871
+selection seed 42 epoch 20 val 0.5754985754985755
+selection seed 42 epoch 30 val 0.5726495726495726
+selection seed 42 epoch 10 val 0.19183285849952517
+selection seed 42 epoch 20 val 0.20322886989553657
+selection seed 42 epoch 30 val 0.201329534662868
+selection seed 42 epoch 10 val 0.6505223171889839
+selection seed 42 epoch 20 val 0.7169990503323836
+selection seed 42 epoch 30 val 0.7274453941120608
+selection seed 43 epoch 10 val 0.5565052231718899
+selection seed 43 epoch 20 val 0.5650522317188984
+selection seed 43 epoch 30 val 0.5707502374169041
+selection seed 43 epoch 10 val 0.4985754985754986
+selection seed 43 epoch 20 val 0.553656220322887
+selection seed 43 epoch 30 val 0.5641025641025641
+selection seed 43 epoch 10 val 0.20322886989553657
+selection seed 43 epoch 20 val 0.2060778727445394
+selection seed 43 epoch 30 val 0.19278252611585944
+selection seed 43 epoch 10 val 0.6524216524216524
+selection seed 43 epoch 20 val 0.7160493827160493
+selection seed 43 epoch 30 val 0.7340930674264008
+selection seed 44 epoch 10 val 0.5451092117758785
+selection seed 44 epoch 20 val 0.5783475783475783
+selection seed 44 epoch 30 val 0.5716999050332384
+selection seed 44 epoch 10 val 0.5156695156695157
+selection seed 44 epoch 20 val 0.5555555555555556
+selection seed 44 epoch 30 val 0.5641025641025641
+selection seed 44 epoch 10 val 0.18328584995251662
+selection seed 44 epoch 20 val 0.19658119658119658
+selection seed 44 epoch 30 val 0.1908831908831909
+selection seed 44 epoch 10 val 0.6457739791073125
+selection seed 44 epoch 20 val 0.7160493827160493
+selection seed 44 epoch 30 val 0.7397910731244065
+selection seed 42 epoch 10 val 0.37925445705024313
+selection seed 42 epoch 20 val 0.3873581847649919
+selection seed 42 epoch 30 val 0.37439222042139386
+final seed 42 epoch 10 val None
+selection seed 42 epoch 10 val 0.34683954619124796
+selection seed 42 epoch 20 val 0.3711507293354943
+selection seed 42 epoch 30 val 0.39222042139384117
+final seed 42 epoch 10 val None
+final seed 42 epoch 20 val None
+final seed 42 epoch 30 val None
+selection seed 42 epoch 10 val 0.34846029173419774
+selection seed 42 epoch 20 val 0.31118314424635335
+selection seed 42 epoch 30 val 0.34359805510534847
+selection seed 42 epoch 10 val 0.34035656401944897
+selection seed 42 epoch 20 val 0.353322528363047
+selection seed 42 epoch 30 val 0.3711507293354943
+final seed 42 epoch 10 val None
+final seed 42 epoch 20 val None
+selection seed 43 epoch 10 val 0.3711507293354943
+selection seed 43 epoch 20 val 0.35980551053484605
+selection seed 43 epoch 30 val 0.3679092382495948
+final seed 43 epoch 10 val None
+final seed 43 epoch 20 val None
+selection seed 43 epoch 10 val 0.3500810372771475
+selection seed 43 epoch 20 val 0.3857374392220421
+selection seed 43 epoch 30 val 0.39384116693679094
+final seed 43 epoch 10 val None
+final seed 43 epoch 20 val None
+selection seed 43 epoch 10 val 0.3549432739059968
+selection seed 43 epoch 20 val 0.31118314424635335
+selection seed 43 epoch 30 val 0.31766612641815234
+selection seed 43 epoch 10 val 0.3387358184764992
+selection seed 43 epoch 20 val 0.34683954619124796
+selection seed 43 epoch 30 val 0.36304700162074555
+final seed 43 epoch 10 val None
+final seed 43 epoch 20 val None
+selection seed 44 epoch 10 val 0.36304700162074555
+selection seed 44 epoch 20 val 0.3873581847649919
+selection seed 44 epoch 30 val 0.4035656401944895
+final seed 44 epoch 10 val None
+final seed 44 epoch 20 val None
+selection seed 44 epoch 10 val 0.34521880064829824
+selection seed 44 epoch 20 val 0.3727714748784441
+selection seed 44 epoch 30 val 0.39384116693679094
+final seed 44 epoch 10 val None
+final seed 44 epoch 20 val None
+selection seed 44 epoch 10 val 0.34521880064829824
+selection seed 44 epoch 20 val 0.31118314424635335
+selection seed 44 epoch 30 val 0.31118314424635335
+final seed 44 epoch 10 val None
+selection seed 44 epoch 10 val 0.34035656401944897
+selection seed 44 epoch 20 val 0.34846029173419774
+selection seed 44 epoch 30 val 0.3646677471636953
+final seed 44 epoch 10 val None
+final seed 44 epoch 20 val None
+
+Exported /kaggle/working/10_completion_outputs.zip
+
+=== Stage: diagnostics ===
+Exported /kaggle/working/10_completion_outputs.zip
+
+=== Stage: grid ===
+grid7_lambda0 seed 42 epoch 10 val 0.7113010446343779
+grid7_lambda0 seed 42 epoch 20 val 0.7445394112060779
+grid7_lambda0 seed 42 epoch 30 val 0.7701804368471035
+grid7_lambda0.1 seed 42 epoch 10 val 0.7378917378917379
+grid7_lambda0.1 seed 42 epoch 20 val 0.7673314339981007
+grid7_lambda0.1 seed 42 epoch 30 val 0.7597340930674265
+grid7_lambda0.5 seed 42 epoch 10 val 0.7065527065527065
+grid7_lambda0.5 seed 42 epoch 20 val 0.7559354226020892
+grid7_lambda0.5 seed 42 epoch 30 val 0.7597340930674265
+grid7_lambda1 seed 42 epoch 10 val 0.6818613485280152
+grid7_lambda1 seed 42 epoch 20 val 0.748338081671415
+grid7_lambda1 seed 42 epoch 30 val 0.7511870845204178
+grid14_lambda0 seed 42 epoch 10 val 0.7473884140550807
+grid14_lambda0 seed 42 epoch 20 val 0.7815764482431149
+grid14_lambda0 seed 42 epoch 30 val 0.7758784425451092
+grid14_lambda0.1 seed 42 epoch 10 val 0.761633428300095
+grid14_lambda0.1 seed 42 epoch 20 val 0.7758784425451092
+grid14_lambda0.1 seed 42 epoch 30 val 0.7692307692307693
+grid14_lambda0.5 seed 42 epoch 10 val 0.7711301044634378
+grid14_lambda0.5 seed 42 epoch 20 val 0.7692307692307693
+grid14_lambda0.5 seed 42 epoch 30 val 0.7587844254510921
+grid14_lambda1 seed 42 epoch 10 val 0.7625830959164293
+grid14_lambda1 seed 42 epoch 20 val 0.7587844254510921
+grid14_lambda1 seed 42 epoch 30 val 0.7768281101614435
+grid7_lambda0 seed 43 epoch 10 val 0.7350427350427351
+grid7_lambda0 seed 43 epoch 20 val 0.7720797720797721
+grid7_lambda0 seed 43 epoch 30 val 0.7559354226020892
+grid7_lambda0.1 seed 43 epoch 10 val 0.7312440645773979
+grid7_lambda0.1 seed 43 epoch 20 val 0.7606837606837606
+grid7_lambda0.1 seed 43 epoch 30 val 0.7511870845204178
+grid7_lambda0.5 seed 43 epoch 10 val 0.7103513770180437
+grid7_lambda0.5 seed 43 epoch 20 val 0.7454890788224121
+grid7_lambda0.5 seed 43 epoch 30 val 0.7530864197530864
+grid7_lambda1 seed 43 epoch 10 val 0.7084520417853751
+grid7_lambda1 seed 43 epoch 20 val 0.748338081671415
+grid7_lambda1 seed 43 epoch 30 val 0.7559354226020892
+grid14_lambda0 seed 43 epoch 10 val 0.7350427350427351
+grid14_lambda0 seed 43 epoch 20 val 0.7540360873694207
+grid14_lambda0 seed 43 epoch 30 val 0.7511870845204178
+grid14_lambda0.1 seed 43 epoch 10 val 0.724596391263058
+grid14_lambda0.1 seed 43 epoch 20 val 0.741690408357075
+grid14_lambda0.1 seed 43 epoch 30 val 0.7378917378917379
+grid14_lambda0.5 seed 43 epoch 10 val 0.7454890788224121
+grid14_lambda0.5 seed 43 epoch 20 val 0.7388414055080722
+grid14_lambda0.5 seed 43 epoch 30 val 0.7540360873694207
+grid14_lambda1 seed 43 epoch 10 val 0.7331433998100665
+grid14_lambda1 seed 43 epoch 20 val 0.7445394112060779
+grid14_lambda1 seed 43 epoch 30 val 0.7540360873694207
+grid7_lambda0 seed 44 epoch 10 val 0.7075023741690408
+grid7_lambda0 seed 44 epoch 20 val 0.7113010446343779
+grid7_lambda0 seed 44 epoch 30 val 0.7283950617283951
+grid7_lambda0.1 seed 44 epoch 10 val 0.7359924026590693
+grid7_lambda0.1 seed 44 epoch 20 val 0.7464387464387464
+grid7_lambda0.1 seed 44 epoch 30 val 0.7597340930674265
+grid7_lambda0.5 seed 44 epoch 10 val 0.7122507122507122
+grid7_lambda0.5 seed 44 epoch 20 val 0.7359924026590693
+grid7_lambda0.5 seed 44 epoch 30 val 0.7578347578347578
+grid7_lambda1 seed 44 epoch 10 val 0.7084520417853751
+grid7_lambda1 seed 44 epoch 20 val 0.7236467236467237
+grid7_lambda1 seed 44 epoch 30 val 0.7492877492877493
+grid14_lambda0 seed 44 epoch 10 val 0.7274453941120608
+grid14_lambda0 seed 44 epoch 20 val 0.7274453941120608
+grid14_lambda0 seed 44 epoch 30 val 0.7283950617283951
+grid14_lambda0.1 seed 44 epoch 10 val 0.7274453941120608
+grid14_lambda0.1 seed 44 epoch 20 val 0.7435897435897436
+grid14_lambda0.1 seed 44 epoch 30 val 0.7521367521367521
+grid14_lambda0.5 seed 44 epoch 10 val 0.7312440645773979
+grid14_lambda0.5 seed 44 epoch 20 val 0.7540360873694207
+grid14_lambda0.5 seed 44 epoch 30 val 0.7454890788224121
+grid14_lambda1 seed 44 epoch 10 val 0.7113010446343779
+grid14_lambda1 seed 44 epoch 20 val 0.7521367521367521
+grid14_lambda1 seed 44 epoch 30 val 0.7606837606837606
+
+Exported /kaggle/working/10_completion_outputs.zip
+
+=== Stage: domain ===
+Downloading PubMedCLIP_ViT32.pth
+
+lambda0 seed 42 epoch 10 val 0.7113010446343779
+lambda0 seed 42 epoch 20 val 0.7340930674264008
+lambda0 seed 42 epoch 30 val 0.7435897435897436
+lambda0.1 seed 42 epoch 10 val 0.7283950617283951
+lambda0.1 seed 42 epoch 20 val 0.7445394112060779
+lambda0.1 seed 42 epoch 30 val 0.7388414055080722
+lambda0 seed 43 epoch 10 val 0.7435897435897436
+lambda0 seed 43 epoch 20 val 0.7768281101614435
+lambda0 seed 43 epoch 30 val 0.7692307692307693
+lambda0.1 seed 43 epoch 10 val 0.7312440645773979
+lambda0.1 seed 43 epoch 20 val 0.7445394112060779
+lambda0.1 seed 43 epoch 30 val 0.7587844254510921
+lambda0 seed 44 epoch 10 val 0.724596391263058
+lambda0 seed 44 epoch 20 val 0.7369420702754036
+lambda0 seed 44 epoch 30 val 0.7359924026590693
+lambda0.1 seed 44 epoch 10 val 0.7198480531813866
+lambda0.1 seed 44 epoch 20 val 0.7445394112060779
+lambda0.1 seed 44 epoch 30 val 0.748338081671415
+lambda0 seed 42 epoch 10 val 0.7312440645773979
+lambda0 seed 42 epoch 20 val 0.7597340930674265
+lambda0 seed 42 epoch 30 val 0.768281101614435
+lambda0.1 seed 42 epoch 10 val 0.7597340930674265
+lambda0.1 seed 42 epoch 20 val 0.7701804368471035
+lambda0.1 seed 42 epoch 30 val 0.7435897435897436
+lambda0 seed 43 epoch 10 val 0.7473884140550807
+lambda0 seed 43 epoch 20 val 0.7692307692307693
+lambda0 seed 43 epoch 30 val 0.7663817663817664
+lambda0.1 seed 43 epoch 10 val 0.7711301044634378
+lambda0.1 seed 43 epoch 20 val 0.7758784425451092
+lambda0.1 seed 43 epoch 30 val 0.7692307692307693
+lambda0 seed 44 epoch 10 val 0.7597340930674265
+lambda0 seed 44 epoch 20 val 0.7663817663817664
+lambda0 seed 44 epoch 30 val 0.7758784425451092
+lambda0.1 seed 44 epoch 10 val 0.7559354226020892
+lambda0.1 seed 44 epoch 20 val 0.7397910731244065
+lambda0.1 seed 44 epoch 30 val 0.768281101614435
+
+Exported /kaggle/working/10_completion_outputs.zip
+
+=== Stage: slake_cv ===
+bert seed 42 epoch 10 val None
+bert seed 42 epoch 20 val None
+bert seed 42 epoch 30 val None
+clip_question seed 42 epoch 10 val None
+clip_question seed 42 epoch 20 val None
+clip_question seed 42 epoch 30 val None
+image_only seed 42 epoch 10 val None
+image_only seed 42 epoch 20 val None
+image_only seed 42 epoch 30 val None
+concat seed 42 epoch 10 val None
+concat seed 42 epoch 20 val None
+concat seed 42 epoch 30 val None
+token_lambda0 seed 42 epoch 10 val None
+token_lambda0 seed 42 epoch 20 val None
+token_lambda0 seed 42 epoch 30 val None
+token_lambda0.1 seed 42 epoch 10 val None
+token_lambda0.1 seed 42 epoch 20 val None
+token_lambda0.1 seed 42 epoch 30 val None
+bert seed 43 epoch 10 val None
+bert seed 43 epoch 20 val None
+bert seed 43 epoch 30 val None
+clip_question seed 43 epoch 10 val None
+clip_question seed 43 epoch 20 val None
+clip_question seed 43 epoch 30 val None
+image_only seed 43 epoch 10 val None
+image_only seed 43 epoch 20 val None
+image_only seed 43 epoch 30 val None
+concat seed 43 epoch 10 val None
+concat seed 43 epoch 20 val None
+concat seed 43 epoch 30 val None
+token_lambda0 seed 43 epoch 10 val None
+token_lambda0 seed 43 epoch 20 val None
+token_lambda0 seed 43 epoch 30 val None
+token_lambda0.1 seed 43 epoch 10 val None
+token_lambda0.1 seed 43 epoch 20 val None
+token_lambda0.1 seed 43 epoch 30 val None
+bert seed 44 epoch 10 val None
+bert seed 44 epoch 20 val None
+bert seed 44 epoch 30 val None
+clip_question seed 44 epoch 10 val None
+clip_question seed 44 epoch 20 val None
+clip_question seed 44 epoch 30 val None
+image_only seed 44 epoch 10 val None
+image_only seed 44 epoch 20 val None
+image_only seed 44 epoch 30 val None
+concat seed 44 epoch 10 val None
+concat seed 44 epoch 20 val None
+concat seed 44 epoch 30 val None
+token_lambda0 seed 44 epoch 10 val None
+token_lambda0 seed 44 epoch 20 val None
+token_lambda0 seed 44 epoch 30 val None
+token_lambda0.1 seed 44 epoch 10 val None
+token_lambda0.1 seed 44 epoch 20 val None
+token_lambda0.1 seed 44 epoch 30 val None
+bert seed 42 epoch 10 val None
+bert seed 42 epoch 20 val None
+bert seed 42 epoch 30 val None
+clip_question seed 42 epoch 10 val None
+clip_question seed 42 epoch 20 val None
+clip_question seed 42 epoch 30 val None
+image_only seed 42 epoch 10 val None
+image_only seed 42 epoch 20 val None
+image_only seed 42 epoch 30 val None
+concat seed 42 epoch 10 val None
+concat seed 42 epoch 20 val None
+concat seed 42 epoch 30 val None
+token_lambda0 seed 42 epoch 10 val None
+token_lambda0 seed 42 epoch 20 val None
+token_lambda0 seed 42 epoch 30 val None
+token_lambda0.1 seed 42 epoch 10 val None
+token_lambda0.1 seed 42 epoch 20 val None
+token_lambda0.1 seed 42 epoch 30 val None
+bert seed 43 epoch 10 val None
+bert seed 43 epoch 20 val None
+bert seed 43 epoch 30 val None
+clip_question seed 43 epoch 10 val None
+clip_question seed 43 epoch 20 val None
+clip_question seed 43 epoch 30 val None
+image_only seed 43 epoch 10 val None
+image_only seed 43 epoch 20 val None
+image_only seed 43 epoch 30 val None
+concat seed 43 epoch 10 val None
+concat seed 43 epoch 20 val None
+concat seed 43 epoch 30 val None
+token_lambda0 seed 43 epoch 10 val None
+token_lambda0 seed 43 epoch 20 val None
+token_lambda0 seed 43 epoch 30 val None
+token_lambda0.1 seed 43 epoch 10 val None
+token_lambda0.1 seed 43 epoch 20 val None
+token_lambda0.1 seed 43 epoch 30 val None
+bert seed 44 epoch 10 val None
+bert seed 44 epoch 20 val None
+bert seed 44 epoch 30 val None
+clip_question seed 44 epoch 10 val None
+clip_question seed 44 epoch 20 val None
+clip_question seed 44 epoch 30 val None
+image_only seed 44 epoch 10 val None
+image_only seed 44 epoch 20 val None
+image_only seed 44 epoch 30 val None
+concat seed 44 epoch 10 val None
+concat seed 44 epoch 20 val None
+concat seed 44 epoch 30 val None
+token_lambda0 seed 44 epoch 10 val None
+token_lambda0 seed 44 epoch 20 val None
+token_lambda0 seed 44 epoch 30 val None
+token_lambda0.1 seed 44 epoch 10 val None
+token_lambda0.1 seed 44 epoch 20 val None
+token_lambda0.1 seed 44 epoch 30 val None
+bert seed 42 epoch 10 val None
+bert seed 42 epoch 20 val None
+bert seed 42 epoch 30 val None
+clip_question seed 42 epoch 10 val None
+clip_question seed 42 epoch 20 val None
+clip_question seed 42 epoch 30 val None
+image_only seed 42 epoch 10 val None
+image_only seed 42 epoch 20 val None
+image_only seed 42 epoch 30 val None
+concat seed 42 epoch 10 val None
+concat seed 42 epoch 20 val None
+concat seed 42 epoch 30 val None
+token_lambda0 seed 42 epoch 10 val None
+token_lambda0 seed 42 epoch 20 val None
+token_lambda0 seed 42 epoch 30 val None
+token_lambda0.1 seed 42 epoch 10 val None
+token_lambda0.1 seed 42 epoch 20 val None
+token_lambda0.1 seed 42 epoch 30 val None
+bert seed 43 epoch 10 val None
+bert seed 43 epoch 20 val None
+bert seed 43 epoch 30 val None
+clip_question seed 43 epoch 10 val None
+clip_question seed 43 epoch 20 val None
+clip_question seed 43 epoch 30 val None
+image_only seed 43 epoch 10 val None
+image_only seed 43 epoch 20 val None
+image_only seed 43 epoch 30 val None
+concat seed 43 epoch 10 val None
+concat seed 43 epoch 20 val None
+concat seed 43 epoch 30 val None
+token_lambda0 seed 43 epoch 10 val None
+token_lambda0 seed 43 epoch 20 val None
+token_lambda0 seed 43 epoch 30 val None
+token_lambda0.1 seed 43 epoch 10 val None
+token_lambda0.1 seed 43 epoch 20 val None
+token_lambda0.1 seed 43 epoch 30 val None
+bert seed 44 epoch 10 val None
+bert seed 44 epoch 20 val None
+bert seed 44 epoch 30 val None
+clip_question seed 44 epoch 10 val None
+clip_question seed 44 epoch 20 val None
+clip_question seed 44 epoch 30 val None
+image_only seed 44 epoch 10 val None
+image_only seed 44 epoch 20 val None
+image_only seed 44 epoch 30 val None
+concat seed 44 epoch 10 val None
+concat seed 44 epoch 20 val None
+concat seed 44 epoch 30 val None
+token_lambda0 seed 44 epoch 10 val None
+token_lambda0 seed 44 epoch 20 val None
+token_lambda0 seed 44 epoch 30 val None
+token_lambda0.1 seed 44 epoch 10 val None
+token_lambda0.1 seed 44 epoch 20 val None
+token_lambda0.1 seed 44 epoch 30 val None
+bert seed 42 epoch 10 val None
+bert seed 42 epoch 20 val None
+bert seed 42 epoch 30 val None
+clip_question seed 42 epoch 10 val None
+clip_question seed 42 epoch 20 val None
+clip_question seed 42 epoch 30 val None
+image_only seed 42 epoch 10 val None
+image_only seed 42 epoch 20 val None
+image_only seed 42 epoch 30 val None
+concat seed 42 epoch 10 val None
+concat seed 42 epoch 20 val None
+concat seed 42 epoch 30 val None
+token_lambda0 seed 42 epoch 10 val None
+token_lambda0 seed 42 epoch 20 val None
+token_lambda0 seed 42 epoch 30 val None
+token_lambda0.1 seed 42 epoch 10 val None
+token_lambda0.1 seed 42 epoch 20 val None
+token_lambda0.1 seed 42 epoch 30 val None
+bert seed 43 epoch 10 val None
+bert seed 43 epoch 20 val None
+bert seed 43 epoch 30 val None
+clip_question seed 43 epoch 10 val None
+clip_question seed 43 epoch 20 val None
+clip_question seed 43 epoch 30 val None
+image_only seed 43 epoch 10 val None
+image_only seed 43 epoch 20 val None
+image_only seed 43 epoch 30 val None
+concat seed 43 epoch 10 val None
+concat seed 43 epoch 20 val None
+concat seed 43 epoch 30 val None
+token_lambda0 seed 43 epoch 10 val None
+token_lambda0 seed 43 epoch 20 val None
+token_lambda0 seed 43 epoch 30 val None
+token_lambda0.1 seed 43 epoch 10 val None
+token_lambda0.1 seed 43 epoch 20 val None
+token_lambda0.1 seed 43 epoch 30 val None
+bert seed 44 epoch 10 val None
+bert seed 44 epoch 20 val None
+bert seed 44 epoch 30 val None
+clip_question seed 44 epoch 10 val None
+clip_question seed 44 epoch 20 val None
+clip_question seed 44 epoch 30 val None
+image_only seed 44 epoch 10 val None
+image_only seed 44 epoch 20 val None
+image_only seed 44 epoch 30 val None
+concat seed 44 epoch 10 val None
+concat seed 44 epoch 20 val None
+concat seed 44 epoch 30 val None
+token_lambda0 seed 44 epoch 10 val None
+token_lambda0 seed 44 epoch 20 val None
+token_lambda0 seed 44 epoch 30 val None
+token_lambda0.1 seed 44 epoch 10 val None
+token_lambda0.1 seed 44 epoch 20 val None
+token_lambda0.1 seed 44 epoch 30 val None
+bert seed 42 epoch 10 val None
+bert seed 42 epoch 20 val None
+bert seed 42 epoch 30 val None
+clip_question seed 42 epoch 10 val None
+clip_question seed 42 epoch 20 val None
+clip_question seed 42 epoch 30 val None
+image_only seed 42 epoch 10 val None
+image_only seed 42 epoch 20 val None
+image_only seed 42 epoch 30 val None
+concat seed 42 epoch 10 val None
+concat seed 42 epoch 20 val None
+concat seed 42 epoch 30 val None
+token_lambda0 seed 42 epoch 10 val None
+token_lambda0 seed 42 epoch 20 val None
+token_lambda0 seed 42 epoch 30 val None
+token_lambda0.1 seed 42 epoch 10 val None
+token_lambda0.1 seed 42 epoch 20 val None
+token_lambda0.1 seed 42 epoch 30 val None
+bert seed 43 epoch 10 val None
+bert seed 43 epoch 20 val None
+bert seed 43 epoch 30 val None
+clip_question seed 43 epoch 10 val None
+clip_question seed 43 epoch 20 val None
+clip_question seed 43 epoch 30 val None
+image_only seed 43 epoch 10 val None
+image_only seed 43 epoch 20 val None
+image_only seed 43 epoch 30 val None
+concat seed 43 epoch 10 val None
+concat seed 43 epoch 20 val None
+concat seed 43 epoch 30 val None
+token_lambda0 seed 43 epoch 10 val None
+token_lambda0 seed 43 epoch 20 val None
+token_lambda0 seed 43 epoch 30 val None
+token_lambda0.1 seed 43 epoch 10 val None
+token_lambda0.1 seed 43 epoch 20 val None
+token_lambda0.1 seed 43 epoch 30 val None
+bert seed 44 epoch 10 val None
+bert seed 44 epoch 20 val None
+bert seed 44 epoch 30 val None
+clip_question seed 44 epoch 10 val None
+clip_question seed 44 epoch 20 val None
+clip_question seed 44 epoch 30 val None
+image_only seed 44 epoch 10 val None
+image_only seed 44 epoch 20 val None
+image_only seed 44 epoch 30 val None
+concat seed 44 epoch 10 val None
+concat seed 44 epoch 20 val None
+concat seed 44 epoch 30 val None
+token_lambda0 seed 44 epoch 10 val None
+token_lambda0 seed 44 epoch 20 val None
+token_lambda0 seed 44 epoch 30 val None
+token_lambda0.1 seed 44 epoch 10 val None
+token_lambda0.1 seed 44 epoch 20 val None
+token_lambda0.1 seed 44 epoch 30 val None
+
+Exported /kaggle/working/10_completion_outputs.zip
+
+=== Stage: rad_cv ===
+bert seed 42 epoch 10 val None
+bert seed 42 epoch 20 val None
+bert seed 42 epoch 30 val None
+clip_question seed 42 epoch 10 val None
+clip_question seed 42 epoch 20 val None
+clip_question seed 42 epoch 30 val None
+image_only seed 42 epoch 10 val None
+image_only seed 42 epoch 20 val None
+image_only seed 42 epoch 30 val None
+concat seed 42 epoch 10 val None
+concat seed 42 epoch 20 val None
+concat seed 42 epoch 30 val None
+token_lambda0 seed 42 epoch 10 val None
+token_lambda0 seed 42 epoch 20 val None
+token_lambda0 seed 42 epoch 30 val None
+token_lambda0.1 seed 42 epoch 10 val None
+token_lambda0.1 seed 42 epoch 20 val None
+token_lambda0.1 seed 42 epoch 30 val None
+bert seed 43 epoch 10 val None
+bert seed 43 epoch 20 val None
+bert seed 43 epoch 30 val None
+clip_question seed 43 epoch 10 val None
+clip_question seed 43 epoch 20 val None
+clip_question seed 43 epoch 30 val None
+image_only seed 43 epoch 10 val None
+image_only seed 43 epoch 20 val None
+image_only seed 43 epoch 30 val None
+concat seed 43 epoch 10 val None
+concat seed 43 epoch 20 val None
+concat seed 43 epoch 30 val None
+token_lambda0 seed 43 epoch 10 val None
+token_lambda0 seed 43 epoch 20 val None
+token_lambda0 seed 43 epoch 30 val None
+token_lambda0.1 seed 43 epoch 10 val None
+token_lambda0.1 seed 43 epoch 20 val None
+token_lambda0.1 seed 43 epoch 30 val None
+bert seed 44 epoch 10 val None
+bert seed 44 epoch 20 val None
+bert seed 44 epoch 30 val None
+clip_question seed 44 epoch 10 val None
+clip_question seed 44 epoch 20 val None
+clip_question seed 44 epoch 30 val None
+image_only seed 44 epoch 10 val None
+image_only seed 44 epoch 20 val None
+image_only seed 44 epoch 30 val None
+concat seed 44 epoch 10 val None
+concat seed 44 epoch 20 val None
+concat seed 44 epoch 30 val None
+token_lambda0 seed 44 epoch 10 val None
+token_lambda0 seed 44 epoch 20 val None
+token_lambda0 seed 44 epoch 30 val None
+token_lambda0.1 seed 44 epoch 10 val None
+token_lambda0.1 seed 44 epoch 20 val None
+token_lambda0.1 seed 44 epoch 30 val None
+bert seed 42 epoch 10 val None
+bert seed 42 epoch 20 val None
+bert seed 42 epoch 30 val None
+clip_question seed 42 epoch 10 val None
+clip_question seed 42 epoch 20 val None
+clip_question seed 42 epoch 30 val None
+image_only seed 42 epoch 10 val None
+image_only seed 42 epoch 20 val None
+image_only seed 42 epoch 30 val None
+concat seed 42 epoch 10 val None
+concat seed 42 epoch 20 val None
+concat seed 42 epoch 30 val None
+token_lambda0 seed 42 epoch 10 val None
+token_lambda0 seed 42 epoch 20 val None
+token_lambda0 seed 42 epoch 30 val None
+token_lambda0.1 seed 42 epoch 10 val None
+token_lambda0.1 seed 42 epoch 20 val None
+token_lambda0.1 seed 42 epoch 30 val None
+bert seed 43 epoch 10 val None
+bert seed 43 epoch 20 val None
+bert seed 43 epoch 30 val None
+clip_question seed 43 epoch 10 val None
+clip_question seed 43 epoch 20 val None
+clip_question seed 43 epoch 30 val None
+image_only seed 43 epoch 10 val None
+image_only seed 43 epoch 20 val None
+image_only seed 43 epoch 30 val None
+concat seed 43 epoch 10 val None
+concat seed 43 epoch 20 val None
+concat seed 43 epoch 30 val None
+token_lambda0 seed 43 epoch 10 val None
+token_lambda0 seed 43 epoch 20 val None
+token_lambda0 seed 43 epoch 30 val None
+token_lambda0.1 seed 43 epoch 10 val None
+token_lambda0.1 seed 43 epoch 20 val None
+token_lambda0.1 seed 43 epoch 30 val None
+bert seed 44 epoch 10 val None
+bert seed 44 epoch 20 val None
+bert seed 44 epoch 30 val None
+clip_question seed 44 epoch 10 val None
+clip_question seed 44 epoch 20 val None
+clip_question seed 44 epoch 30 val None
+image_only seed 44 epoch 10 val None
+image_only seed 44 epoch 20 val None
+image_only seed 44 epoch 30 val None
+concat seed 44 epoch 10 val None
+concat seed 44 epoch 20 val None
+concat seed 44 epoch 30 val None
+token_lambda0 seed 44 epoch 10 val None
+token_lambda0 seed 44 epoch 20 val None
+token_lambda0 seed 44 epoch 30 val None
+token_lambda0.1 seed 44 epoch 10 val None
+token_lambda0.1 seed 44 epoch 20 val None
+token_lambda0.1 seed 44 epoch 30 val None
+bert seed 42 epoch 10 val None
+bert seed 42 epoch 20 val None
+bert seed 42 epoch 30 val None
+clip_question seed 42 epoch 10 val None
+clip_question seed 42 epoch 20 val None
+clip_question seed 42 epoch 30 val None
+image_only seed 42 epoch 10 val None
+image_only seed 42 epoch 20 val None
+image_only seed 42 epoch 30 val None
+concat seed 42 epoch 10 val None
+concat seed 42 epoch 20 val None
+concat seed 42 epoch 30 val None
+token_lambda0 seed 42 epoch 10 val None
+token_lambda0 seed 42 epoch 20 val None
+token_lambda0 seed 42 epoch 30 val None
+token_lambda0.1 seed 42 epoch 10 val None
+token_lambda0.1 seed 42 epoch 20 val None
+token_lambda0.1 seed 42 epoch 30 val None
+bert seed 43 epoch 10 val None
+bert seed 43 epoch 20 val None
+bert seed 43 epoch 30 val None
+clip_question seed 43 epoch 10 val None
+clip_question seed 43 epoch 20 val None
+clip_question seed 43 epoch 30 val None
+image_only seed 43 epoch 10 val None
+image_only seed 43 epoch 20 val None
+image_only seed 43 epoch 30 val None
+concat seed 43 epoch 10 val None
+concat seed 43 epoch 20 val None
+concat seed 43 epoch 30 val None
+token_lambda0 seed 43 epoch 10 val None
+token_lambda0 seed 43 epoch 20 val None
+token_lambda0 seed 43 epoch 30 val None
+token_lambda0.1 seed 43 epoch 10 val None
+token_lambda0.1 seed 43 epoch 20 val None
+token_lambda0.1 seed 43 epoch 30 val None
+bert seed 44 epoch 10 val None
+bert seed 44 epoch 20 val None
+bert seed 44 epoch 30 val None
+clip_question seed 44 epoch 10 val None
+clip_question seed 44 epoch 20 val None
+clip_question seed 44 epoch 30 val None
+image_only seed 44 epoch 10 val None
+image_only seed 44 epoch 20 val None
+image_only seed 44 epoch 30 val None
+concat seed 44 epoch 10 val None
+concat seed 44 epoch 20 val None
+concat seed 44 epoch 30 val None
+token_lambda0 seed 44 epoch 10 val None
+token_lambda0 seed 44 epoch 20 val None
+token_lambda0 seed 44 epoch 30 val None
+token_lambda0.1 seed 44 epoch 10 val None
+token_lambda0.1 seed 44 epoch 20 val None
+token_lambda0.1 seed 44 epoch 30 val None
+bert seed 42 epoch 10 val None
+bert seed 42 epoch 20 val None
+bert seed 42 epoch 30 val None
+clip_question seed 42 epoch 10 val None
+clip_question seed 42 epoch 20 val None
+clip_question seed 42 epoch 30 val None
+image_only seed 42 epoch 10 val None
+image_only seed 42 epoch 20 val None
+image_only seed 42 epoch 30 val None
+concat seed 42 epoch 10 val None
+concat seed 42 epoch 20 val None
+concat seed 42 epoch 30 val None
+token_lambda0 seed 42 epoch 10 val None
+token_lambda0 seed 42 epoch 20 val None
+token_lambda0 seed 42 epoch 30 val None
+token_lambda0.1 seed 42 epoch 10 val None
+token_lambda0.1 seed 42 epoch 20 val None
+token_lambda0.1 seed 42 epoch 30 val None
+bert seed 43 epoch 10 val None
+bert seed 43 epoch 20 val None
+bert seed 43 epoch 30 val None
+clip_question seed 43 epoch 10 val None
+clip_question seed 43 epoch 20 val None
+clip_question seed 43 epoch 30 val None
+image_only seed 43 epoch 10 val None
+image_only seed 43 epoch 20 val None
+image_only seed 43 epoch 30 val None
+concat seed 43 epoch 10 val None
+concat seed 43 epoch 20 val None
+concat seed 43 epoch 30 val None
+token_lambda0 seed 43 epoch 10 val None
+token_lambda0 seed 43 epoch 20 val None
+token_lambda0 seed 43 epoch 30 val None
+token_lambda0.1 seed 43 epoch 10 val None
+token_lambda0.1 seed 43 epoch 20 val None
+token_lambda0.1 seed 43 epoch 30 val None
+bert seed 44 epoch 10 val None
+bert seed 44 epoch 20 val None
+bert seed 44 epoch 30 val None
+clip_question seed 44 epoch 10 val None
+clip_question seed 44 epoch 20 val None
+clip_question seed 44 epoch 30 val None
+image_only seed 44 epoch 10 val None
+image_only seed 44 epoch 20 val None
+image_only seed 44 epoch 30 val None
+concat seed 44 epoch 10 val None
+concat seed 44 epoch 20 val None
+concat seed 44 epoch 30 val None
+token_lambda0 seed 44 epoch 10 val None
+token_lambda0 seed 44 epoch 20 val None
+token_lambda0 seed 44 epoch 30 val None
+token_lambda0.1 seed 44 epoch 10 val None
+token_lambda0.1 seed 44 epoch 20 val None
+token_lambda0.1 seed 44 epoch 30 val None
+bert seed 42 epoch 10 val None
+bert seed 42 epoch 20 val None
+bert seed 42 epoch 30 val None
+clip_question seed 42 epoch 10 val None
+clip_question seed 42 epoch 20 val None
+clip_question seed 42 epoch 30 val None
+image_only seed 42 epoch 10 val None
+image_only seed 42 epoch 20 val None
+image_only seed 42 epoch 30 val None
+concat seed 42 epoch 10 val None
+concat seed 42 epoch 20 val None
+concat seed 42 epoch 30 val None
+token_lambda0 seed 42 epoch 10 val None
+token_lambda0 seed 42 epoch 20 val None
+token_lambda0 seed 42 epoch 30 val None
+token_lambda0.1 seed 42 epoch 10 val None
+token_lambda0.1 seed 42 epoch 20 val None
+token_lambda0.1 seed 42 epoch 30 val None
+bert seed 43 epoch 10 val None
+bert seed 43 epoch 20 val None
+bert seed 43 epoch 30 val None
+clip_question seed 43 epoch 10 val None
+clip_question seed 43 epoch 20 val None
+clip_question seed 43 epoch 30 val None
+image_only seed 43 epoch 10 val None
+image_only seed 43 epoch 20 val None
+image_only seed 43 epoch 30 val None
+concat seed 43 epoch 10 val None
+concat seed 43 epoch 20 val None
+concat seed 43 epoch 30 val None
+token_lambda0 seed 43 epoch 10 val None
+token_lambda0 seed 43 epoch 20 val None
+token_lambda0 seed 43 epoch 30 val None
+token_lambda0.1 seed 43 epoch 10 val None
+token_lambda0.1 seed 43 epoch 20 val None
+token_lambda0.1 seed 43 epoch 30 val None
+bert seed 44 epoch 10 val None
+bert seed 44 epoch 20 val None
+bert seed 44 epoch 30 val None
+clip_question seed 44 epoch 10 val None
+clip_question seed 44 epoch 20 val None
+clip_question seed 44 epoch 30 val None
+image_only seed 44 epoch 10 val None
+image_only seed 44 epoch 20 val None
+image_only seed 44 epoch 30 val None
+concat seed 44 epoch 10 val None
+concat seed 44 epoch 20 val None
+concat seed 44 epoch 30 val None
+token_lambda0 seed 44 epoch 10 val None
+token_lambda0 seed 44 epoch 20 val None
+token_lambda0 seed 44 epoch 30 val None
+token_lambda0.1 seed 44 epoch 10 val None
+token_lambda0.1 seed 44 epoch 20 val None
+token_lambda0.1 seed 44 epoch 30 val None
+
+Exported /kaggle/working/10_completion_outputs.zip
+
+=== Stage: online ===
+ONLINE 2 layers 42 1 0.6097
+ONLINE 2 layers 42 2 0.6591
+ONLINE 2 layers 42 3 0.7028
+ONLINE 2 layers 42 4 0.7284
+ONLINE 2 layers 42 5 0.7369
+ONLINE 2 layers 42 6 0.7407
+ONLINE 2 layers 42 7 0.7749

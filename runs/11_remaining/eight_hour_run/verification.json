@@ -1,0 +1,206 @@
+{
+  "completed_frozen_fits_verified": 216,
+  "prediction_tables_verified": 240,
+  "frozen_training_seconds": 12218.639281190997,
+  "summaries": {
+    "slake_cv": [
+      {
+        "method": "bert",
+        "mean": 54.75367622145423,
+        "std": 0.8543965968301466
+      },
+      {
+        "method": "clip_question",
+        "mean": 54.88242867791556,
+        "std": 0.37613848577292586
+      },
+      {
+        "method": "concat",
+        "mean": 71.4576133360439,
+        "std": 0.36138216781116644
+      },
+      {
+        "method": "image_only",
+        "mean": 19.02148133089381,
+        "std": 0.3615727199824921
+      },
+      {
+        "method": "token_lambda0",
+        "mean": 72.73158501050348,
+        "std": 1.4623467990811891
+      },
+      {
+        "method": "token_lambda0.1",
+        "mean": 73.17205394050282,
+        "std": 0.6416903490498111
+      }
+    ],
+    "rad_cv": [
+      {
+        "method": "bert",
+        "mean": 36.53176675369887,
+        "std": 0.6659349844561723
+      },
+      {
+        "method": "clip_question",
+        "mean": 36.37946040034812,
+        "std": 0.3893718487418052
+      },
+      {
+        "method": "concat",
+        "mean": 36.73846823324631,
+        "std": 0.32691425590332057
+      },
+      {
+        "method": "image_only",
+        "mean": 32.21279373368146,
+        "std": 0.6226757189405632
+      },
+      {
+        "method": "token_lambda0",
+        "mean": 34.10574412532637,
+        "std": 1.4755423701641428
+      },
+      {
+        "method": "token_lambda0.1",
+        "mean": 34.2254134029591,
+        "std": 1.3222379986282402
+      }
+    ],
+    "grid": [
+      {
+        "grid": 7,
+        "lambda": 0.0,
+        "mean": 76.03672048116493,
+        "std": 2.2798616752175733
+      },
+      {
+        "grid": 7,
+        "lambda": 0.1,
+        "mean": 76.92307692307692,
+        "std": 0.9059251675374667
+      },
+      {
+        "grid": 7,
+        "lambda": 0.5,
+        "mean": 76.13168724279835,
+        "std": 0.46845991095121436
+      },
+      {
+        "grid": 7,
+        "lambda": 1.0,
+        "mean": 76.41658752769864,
+        "std": 0.3052754276984147
+      },
+      {
+        "grid": 14,
+        "lambda": 0.0,
+        "mean": 76.32162076606521,
+        "std": 1.689056229433885
+      },
+      {
+        "grid": 14,
+        "lambda": 0.1,
+        "mean": 76.89142133586579,
+        "std": 0.6670246123996619
+      },
+      {
+        "grid": 14,
+        "lambda": 0.5,
+        "mean": 77.39791073124405,
+        "std": 1.688166081161558
+      },
+      {
+        "grid": 14,
+        "lambda": 1.0,
+        "mean": 77.01804368471036,
+        "std": 0.9353141312246988
+      }
+    ],
+    "domain": [
+      {
+        "encoder_variant": "openai_b32",
+        "lambda": 0.0,
+        "mean": 75.53023108578664,
+        "std": 1.8666062662621798
+      },
+      {
+        "encoder_variant": "openai_b32",
+        "lambda": 0.1,
+        "mean": 76.16334283000951,
+        "std": 0.7773364455719294
+      },
+      {
+        "encoder_variant": "pubmed_b32",
+        "lambda": 0.0,
+        "mean": 77.90440012662233,
+        "std": 0.3335123061998337
+      },
+      {
+        "encoder_variant": "pubmed_b32",
+        "lambda": 0.1,
+        "mean": 77.87274453941122,
+        "std": 1.0575051021519475
+      }
+    ]
+  },
+  "online": [
+    {
+      "folder": "online/seed42/layers2",
+      "epochs": 30,
+      "best_epoch": 17,
+      "validation_accuracy": 0.8072174738841406,
+      "complete": true
+    },
+    {
+      "folder": "online/seed42/layers4",
+      "epochs": 30,
+      "best_epoch": 16,
+      "validation_accuracy": 0.7948717948717948,
+      "complete": true
+    },
+    {
+      "folder": "online/seed43/layers2",
+      "epochs": 30,
+      "best_epoch": 27,
+      "validation_accuracy": 0.8024691358024691,
+      "complete": true
+    },
+    {
+      "folder": "online/seed43/layers4",
+      "epochs": 6,
+      "best_epoch": 6,
+      "validation_accuracy": 0.7502374169040835,
+      "complete": false,
+      "resume_epoch": 7,
+      "elapsed_seconds": 1146.8783860069998
+    }
+  ],
+  "queue_status": {
+    "diagnostics": {
+      "status": "complete"
+    },
+    "grid": {
+      "status": "complete"
+    },
+    "domain": {
+      "status": "complete"
+    },
+    "slake_cv": {
+      "status": "complete"
+    },
+    "rad_cv": {
+      "status": "complete"
+    },
+    "online": {
+      "status": "paused_at_budget",
+      "message": "Soft runtime budget reached; resume this notebook with the output ZIP."
+    }
+  },
+  "scope": "Artifact verification; no full encoder inference or GPU resume rerun locally.",
+  "diagnostics_recomputed": {
+    "calibrations": 24,
+    "paired_cluster_comparisons": 18,
+    "localisation_ious": 132
+  }
+}

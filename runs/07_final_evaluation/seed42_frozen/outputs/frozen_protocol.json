@@ -1,0 +1,25 @@
+{
+  "protocol_version": 1,
+  "primary_endpoint": "English test QA accuracy: lambda0p1 minus lambda0",
+  "arms": {
+    "lambda0": {
+      "validation_selected_epoch": 24
+    },
+    "lambda0p1": {
+      "validation_selected_epoch": 27
+    }
+  },
+  "asset_sha256": {
+    "answers.json": "759214daf78e87c773369b0c31864f05201d5862bd195b06ae0df4ffdcb6d6c2",
+    "config.json": "842e2c43cd099da94f594bf20340bc3bf551be8bd7a534d517cb8e659d911abf",
+    "attention_model.py": "a54b2ba57224edb8dad207a72f810701c6fbdcc1106dbf6ff3b5e27b5de7046c",
+    "lambda0/best_head.pt": "92102e1c941f399ac9901f2eb8a7ea965ce35c71fe657633515c7084e1948e59",
+    "lambda0p1/best_head.pt": "d3a74c0e0775f5de5b4bdd1a32190bfcf2458b0cc4f9d1ba32b6117cd1d5a88b"
+  },
+  "selection": "Frozen notebook06 validation-selected weights. No retraining or test-based selection.",
+  "secondary": "open/closed accuracy, macro F1, category accuracy; descriptive automatic mask localisation using unchanged rules and top40 IoU",
+  "uncertainty": "5000 paired image-cluster bootstrap; 10000 two-sided image-cluster sign flips; seed1042; conditional on these two trained models, no seed variance",
+  "unknown_answers": "Count as incorrect; never expand the training vocabulary.",
+  "plot_selection": "First three eligible test rows in original order",
+  "limitations": "Single seed; automatic small organ subset; contextual attention is not causal grounding. Test findings must not drive retuning."
+}

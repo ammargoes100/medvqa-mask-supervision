@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "epochs": 30,
+  "methods": [
+    "lambda0",
+    "lambda0p1",
+    "uniform_trained",
+    "image_only"
+  ],
+  "status": "Follow-up protocol designed after inspecting notebook07 test outcomes. Not a new untouched-test confirmation.",
+  "selection": "Earliest maximum validation accuracy per run; all seeds reported; no test-based selection or tuning.",
+  "paired_primary": "lambda0p1 minus lambda0 correct counts; exact sign-enumerated Wilcoxon over five paired seeds; zeros dropped, average tied ranks; minimum two-sided p with five nonzero pairs is 0.0625.",
+  "other_controls": "Uniform from training isolates adaptive patch weighting in this head. Image-only uses mean contextual CLIP patches without question features. Both run all five seeds.",
+  "intervention": "Replace attention in already-trained lambda0p1 with uniform weights, keeping all other parameters fixed; both original frozen42 and repeated seeds. Sensitivity test, not proof of faithful grounding.",
+  "localisation": "Top40 IoU versus exact per-mask random40 expectation. KL retained only as training diagnostic, not main results.",
+  "legacy_benchmarks": "02/03 original weights unavailable; validation scores only, no fabricated or retrained replacement test scores.",
+  "assets_sha256": {
+    "initial_head.pt": "ae91d6f1aa134be40ce22411ec9aeb7d29dccb8535ccf98cdb762d10ca362341",
+    "training_config.json": "842e2c43cd099da94f594bf20340bc3bf551be8bd7a534d517cb8e659d911abf",
+    "lambda0/validation_predictions.csv": "a81a1064ce837290c5657ece61c5a09f735469c3feb25ad642eb7e54d862c392",
+    "lambda0/test_predictions.csv": "f51a1251c9f67c8dcf794eae7f44601a924a87c941b68585618b19b23b6fa485",
+    "lambda0/best_head.pt": "92102e1c941f399ac9901f2eb8a7ea965ce35c71fe657633515c7084e1948e59",
+    "lambda0p1/validation_predictions.csv": "113ba97f2f63cf4eee56e7716cb0e753d0c1158f010ee3d566ebe1334b8485d5",
+    "lambda0p1/test_predictions.csv": "6cf9ac15ee350d3be9146c66207f9695d39a944bf9a64fb8b42adab1e729951f",
+    "lambda0p1/best_head.pt": "d3a74c0e0775f5de5b4bdd1a32190bfcf2458b0cc4f9d1ba32b6117cd1d5a88b"
+  }
+}
